@@ -568,3 +568,4 @@
 - 2026-11-29 ホーム：Travel Planning＋Sample Itinerariesを<div id="plan-sec">で囲み、薄い空色#d9efff＋白い光のにじみ背景に変更（<style id="plan-sky">、見出し金#d9a400、区切り線は藍がかった水色。カードはピンクのまま）。【未対応】Cloudflareパージ
 - 2026-11-29 ホーム：フッター直下に全幅イラスト（龍と鳳凰×ドット絵の東京、道路を明るいターコイズに加工。images/footer-art.webp 1600px／footer-art-sm.webp 800px、#end-art、幅はmin(100%,80vh×1.792)で最下部で1画面に収まる）。フッターのメニューリンクは削除、Privacy/Contact/Terms/Sitemapの4つのみ残置（AdSense審査のため）。【未対応】Cloudflareパージ
 - 2026-11-29 ホーム：Emergency Guide（#emergency-sec）の背景を薄いラベンダー#e6dcfa＋白い光のにじみに変更（<style id="emergency-lav">、見出し金・区切り線は紫がかった色）。【未対応】Cloudflareパージ
+- 2026-11-30 ホーム：宿泊予約ボックス（Find your perfect Japan accommodation）が背景と同色で目立たなかったため、白背景＋紺の左ライン＋影に変更。
