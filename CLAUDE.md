@@ -569,3 +569,4 @@
 - 2026-11-29 ホーム：フッター直下に全幅イラスト（龍と鳳凰×ドット絵の東京、道路を明るいターコイズに加工。images/footer-art.webp 1600px／footer-art-sm.webp 800px、#end-art、幅はmin(100%,80vh×1.792)で最下部で1画面に収まる）。フッターのメニューリンクは削除、Privacy/Contact/Terms/Sitemapの4つのみ残置（AdSense審査のため）。【未対応】Cloudflareパージ
 - 2026-11-29 ホーム：Emergency Guide（#emergency-sec）の背景を薄いラベンダー#e6dcfa＋白い光のにじみに変更（<style id="emergency-lav">、見出し金・区切り線は紫がかった色）。【未対応】Cloudflareパージ
 - 2026-11-30 ホーム予約ボタンを統一（ユーザー選択パターンC）：Viator＝オレンジ／Expedia＝紫／Agoda＝緑の光沢グラデ＋白文字、表記は全て「Search on Viator／Expedia／Agoda」（「Book a Tour」「Find Hotels」を廃止）。対象＝宿泊予約ボックス（白背景＋シャンパンゴールド枠#e3c878、Viator追加、trackEvent viator_japan_main）、モデルコース3カード、宿カード10か所（カード内は12px・1行3つ）。ホームのJS内のヒーロー「Find Hotels」ボタンは未変更。新しい予約ボタンはこの配色に合わせること
+- 2026-11-30 ホーム予約ボタンを拡大・左寄せ（ユーザーOK）：宿泊ボックスは左寄せ（flex-start・gap48px）でボタン18px・padding14px 28px、カード内（モデルコース3＋宿10）は15px・padding11px 14px。新しい予約ボタンはこのサイズに合わせること
