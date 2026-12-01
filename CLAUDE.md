@@ -572,3 +572,4 @@
 - 2026-11-30 ホーム予約ボタンを拡大・左寄せ（ユーザーOK）：宿泊ボックスは左寄せ（flex-start・gap48px）でボタン18px・padding14px 28px、カード内（モデルコース3＋宿10）は15px・padding11px 14px。新しい予約ボタンはこのサイズに合わせること
 - 2026-12-01 culture/kamidana：写真1枚＋解説を#offerings末に追加（ことひめ／写真AC「神棚」26279465、1200px。【要確認】写真ACの規約＝サイト掲載・商用・クレジット要否）。写真は計3枚。Lucky Sun Shineの神棚記事で使った他2枚（お札 Immanuelle CC BY-SA 4.0／神具の店頭 Nesnad CC BY 4.0）は元ファイルがこの環境に無く未追加。PHOTO-CREDITS.csv追記済み。【未対応】Cloudflareパージ、インデックス登録（culture/kamidana/）
 - 2026-12-01 guides/fushimi-inari-taisha：写真15枚＋解説を追加（犬夜叉記事・best-time・shrine-architectureの既存写真と作者・ライセンスを再利用：狐6／千本鳥居・金の額・前面・氏名の柱・静かな区間／楼門の昼と夜／本殿と流造の屋根。計18枚）。dateModified・sitemap・PHOTO-CREDITS.csv更新。ホーム7日間カードの伏見稲荷タイルを千本鳥居のトンネルに変更。【未対応】ユーザー新規写真（奥社奉拝所・四ツ辻・お塚など）待ち、インデックス登録
+- 2026-12-01 guides/fushimi-inari-taisha：写真2枚＋解説を追加（楼門を階段下から chee.hong CC BY 2.0・2013-11-12／夜の鳥居トンネル Carbonium CC BY 3.0・2014-02-03）。計20枚。DuckMaestroの夜の楼門は掲載済みの重複で不使用。Commons URLは検索リンクで代用。PHOTO-CREDITS.csv追記済み。【未対応】インデックス登録
