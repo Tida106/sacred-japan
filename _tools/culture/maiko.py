@@ -15,6 +15,13 @@ VI_C = viator('Kyoto+cultural+experience')
 VI_T = viator('Kyoto+tea+ceremony')
 EX = 'https://expedia.com/affiliate?siteid=1&amp;landingPage=https%3A%2F%2Fwww.expedia.com%2FHotel-Search%3Fdestination%3DKyoto&amp;camref=1101l5JmFa&amp;creativeref=1011l87782&amp;adref=PZf6lQ77e8'
 
+CAPST='font-size:13px;color:var(--enshu);margin-top:10px;text-align:center;line-height:1.6;'
+def pfig(src,alt,desc,cred,mw=760):
+    return (f'<figure style="margin:36px auto;max-width:{mw}px;">\n      <picture><source srcset="/culture/maiko/images/{src}.webp" type="image/webp"><img src="/culture/maiko/images/{src}.jpg" alt="{alt}" loading="lazy" style="width:100%;height:auto;border-radius:4px;display:block;"></picture>\n      <figcaption style="{CAPST}">{desc}<br>{cred}</figcaption>\n    </figure>')
+BYSA2=ext("https://creativecommons.org/licenses/by-sa/2.0/","CC BY-SA 2.0","maiko_lic")
+def cm(q): return ext("https://commons.wikimedia.org/w/index.php?search="+q+"&title=Special:MediaSearch&type=image","Wikimedia Commons","maiko_src_commons")
+f_dance=pfig('two-maiko-dance','Two maiko dancing side by side in a tatami room that opens onto a green garden, the one on the left in a bright green kimono with grey pine patterns fading to white at the hem, the one on the right in a deep red kimono with water and autumn-leaf patterns, both with arms raised, flower hair ornaments and a long trailing obi','Two maiko dancing in a tatami room open to the garden (Commons file title: <em>Two young maiko in Seirai-in Temple</em>). Look at the long sleeves, the long dangling obi and the flower hair ornaments: these are the signs the list above describes.',f'Takaaki Kawai (posted on Flickr by Maiko &amp; Geiko), {BYSA2}, via {cm("Two+young+maiko+in+Seirai-in+Temple")} (resized)')
+
 faqs = [
 ("What is the difference between a maiko and a geiko?",
  "A maiko is an apprentice and a geiko is a fully qualified professional. Sources agree on the visible signs: a maiko wears a red collar, long sleeves, a long trailing obi, tall wooden sandals and her own hair, while a geiko wears a white collar, a shorter obi, ordinary sandals and a wig. The change of collar from red to white is called <em>erikae</em>. Ages vary by source, but maiko are teenagers up to about twenty."),
@@ -76,6 +83,8 @@ main = f'''<main>
       <li><strong>Makeup:</strong> maiko wear heavier white makeup and more colorful ornaments; geiko wear it more sparingly.</li>
     </ul>
     <p>I would not try to be sure from a distance. If you want to know, ask a guide who works in Gion.</p>
+
+    {f_dance}
 
     <h2 id="path">From Girl to Geiko<span class="h2-jp">修業の道</span></h2>
     <p>Sources describe a training that runs through stages: a house trainee (<em>shikomi</em>), a probationary stage (<em>minarai</em>), then maiko for roughly two to six years, then geiko. There is no exam; the decision to promote is made within the house. Because the details are reported differently by different tours and sites, I give the shape of the path and not exact ages or years. If a number matters to you, ask the people you meet on a tour.</p>
