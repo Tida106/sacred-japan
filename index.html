@@ -2518,12 +2518,21 @@ linear-gradient(#b4f2e5,#b4f2e5);box-shadow:0 0 0 100vmax #b4f2e5;clip-path:inse
 #siteNavMap > div > p{color:#0d4a6b!important;font-weight:600}
 #siteNavMap a{border-color:#fff!important;box-shadow:0 4px 14px rgba(20,110,170,.22)}
 </style><style id="plan-sky">
-/* Travel Planning: pale sky blue + white glows */
-#plan-sec{background:radial-gradient(ellipse 55% 14% at 50% 0%,rgba(255,255,255,.95),transparent 72%),radial-gradient(ellipse 50% 14% at 50% 100%,rgba(255,255,255,.85),transparent 72%),radial-gradient(ellipse 35% 22% at 0% 50%,rgba(255,255,255,.6),transparent 70%),radial-gradient(ellipse 35% 22% at 100% 50%,rgba(255,255,255,.6),transparent 70%),linear-gradient(#d9efff,#d9efff);box-shadow:0 0 0 100vmax #d9efff;clip-path:inset(0 -100vmax);padding:40px 0 48px;margin:40px 0;}
+/* Travel Planning: hanamaru kimono pattern on pale sky blue; pink/mint cards + deep heading bars (2026-12-06) */
+#plan-sec{position:relative;isolation:isolate;box-shadow:none;clip-path:inset(0 -100vmax);padding:40px 24px 48px;margin:40px 0}
+#plan-sec::before{content:'';position:absolute;inset:0 -100vmax;z-index:-1;background:linear-gradient(rgba(255,255,255,.5),rgba(255,255,255,.5)),url(/images/plan-hanamaru.webp) 0 0/1100px 1100px repeat #d9efff}
+#plan-sec .wa-divider{background:rgba(255,255,255,.88);border-radius:10px;padding-inline:18px}
 #plan-sec .wa-divider-mark{color:#0d4a6b!important}
 #plan-sec .wa-divider-line{background:rgba(13,74,107,.35)!important}
-#plan-sec .section-h2{color:#d9a400!important}
-#plan-sec .section-head{border-bottom-color:rgba(13,74,107,.3)!important}
+#plan-sec .section-head{border-bottom-color:rgba(13,74,107,.3)!important;border-radius:10px;padding-inline:18px}
+#plan-sec .section-h2{color:#fff!important}
+#plan-sec .section-h2-jp{color:#fff!important;opacity:.95}
+#plan-sec #planning{background:linear-gradient(#d8506f,#b93358)!important;border:3px solid #fff;box-shadow:0 8px 22px rgba(160,60,90,.2)}
+#plan-sec #itinerary{background:linear-gradient(#3aa07a,#237d5c)!important;border:3px solid #fff;box-shadow:0 8px 22px rgba(30,110,80,.2)}
+#plan-sec #planning+.etiquette-section .etiquette-card{background:#f7c9d6!important;box-shadow:0 8px 22px rgba(160,60,90,.2);border-color:#fff!important}
+#plan-sec #itinerary+.etiquette-section .etiquette-grid{gap:14px!important;background:none!important}
+#plan-sec #itinerary+.etiquette-section .etiquette-card{background:#c9efdc!important;box-shadow:0 8px 22px rgba(30,110,80,.2);border:3px solid #fff!important}
+@media(max-width:768px){#plan-sec .wa-divider{padding-inline:0}#plan-sec{padding-inline:12px}#plan-sec::before{background-size:700px 700px}}
 </style>
 <style id="emergency-lav">
 /* Emergency Guide: pale lavender + white glows */
