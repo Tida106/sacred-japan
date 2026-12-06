@@ -2758,11 +2758,15 @@ linear-gradient(#b4f2e5,#b4f2e5);box-shadow:0 0 0 100vmax #b4f2e5;clip-path:inse
    var imgs=[].slice.call(box.querySelectorAll('img'));
    imgs.forEach(function(im){var c=document.createElement('div');c.className='hc-cell';box.replaceChild(c,im);c.appendChild(im);});
    if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-   var ALT={kiyomizu:'Kiyomizu-dera in autumn',himeji:'Himeji Castle behind cherry blossoms',itsukushima:'Itsukushima Shrine torii at low tide',nikko:'Yomeimon gate at Nikko Toshogu',fushimi:'Torii gate at Fushimi Inari under autumn maples',kinkakuji:'Kinkaku-ji Golden Pavilion in autumn',tofukuji:'Tofuku-ji autumn leaves',kasuga:'Kasuga Taisha vermilion corridor',izumo:'Izumo Taisha shimenawa rope',todaiji:'Todai-ji Great Buddha Hall',meiji:'Meiji Jingu torii',matsumoto:'Matsumoto Castle and its moat',inuyama:'Inuyama Castle among cherry blossoms',hikone:'Hikone Castle in autumn colour',osaka:'Osaka Castle keep',okayama:'Okayama Castle, the black Crow Castle',hirosaki:'Hirosaki Castle at dusk with cherry blossoms',kanazawa:'Kanazawa Castle stone wall and cherry trees'};
+   var ALT={'warriors-1':'Samurai helmet with a gilded dragon crest','warriors-2':'Ninja performer at Iga','warriors-3':'Three suits of samurai armor','warriors-4':'Yabusame mounted archery at Meiji Jingu','warriors-5':'Kendo practice in a dojo','warriors-6':'Sumo wrestler performing the ring-entering ceremony','arts-1':'The Great Wave off Kanagawa by Hokusai','arts-2':'Kabuki kumadori makeup','arts-3':'Three Noh masks','arts-4':'Matcha and Japanese sweets at a tea ceremony','arts-5':'Ikebana flower arrangement','arts-6':'Ukiyo-e actor portrait by Sharaku','food1-1':'Sushi set','food1-2':'Tempura with shrimp','food1-3':'Sukiyaki hot pot','food1-4':'Tonkatsu pork cutlet','food1-5':'Miso ramen','food1-6':'Yakitori skewers','food2-1':'Ichigo daifuku strawberry mochi','food2-2':'Anmitsu dessert','food2-3':'Tendon tempura rice bowl','food2-4':'Tonkotsu ramen','food2-5':'Cold soba noodles','food2-6':'Katsudon pork cutlet rice bowl',kiyomizu:'Kiyomizu-dera in autumn',himeji:'Himeji Castle behind cherry blossoms',itsukushima:'Itsukushima Shrine torii at low tide',nikko:'Yomeimon gate at Nikko Toshogu',fushimi:'Torii gate at Fushimi Inari under autumn maples',kinkakuji:'Kinkaku-ji Golden Pavilion in autumn',tofukuji:'Tofuku-ji autumn leaves',kasuga:'Kasuga Taisha vermilion corridor',izumo:'Izumo Taisha shimenawa rope',todaiji:'Todai-ji Great Buddha Hall',meiji:'Meiji Jingu torii',matsumoto:'Matsumoto Castle and its moat',inuyama:'Inuyama Castle among cherry blossoms',hikone:'Hikone Castle in autumn colour',osaka:'Osaka Castle keep',okayama:'Okayama Castle, the black Crow Castle',hirosaki:'Hirosaki Castle at dusk with cherry blossoms',kanazawa:'Kanazawa Castle stone wall and cherry trees'};
    var SETS=[['kiyomizu','himeji','itsukushima','nikko','fushimi','kinkakuji'],
+             ['warriors-1','warriors-2','warriors-3','warriors-4','warriors-5','warriors-6'],
+             ['food1-1','food1-2','food1-3','food1-4','food1-5','food1-6'],
              ['tofukuji','kasuga','izumo','todaiji','meiji','matsumoto'],
+             ['arts-1','arts-2','arts-3','arts-4','arts-5','arts-6'],
+             ['food2-1','food2-2','food2-3','food2-4','food2-5','food2-6'],
              ['inuyama','hikone','osaka','okayama','hirosaki','kanazawa']];
-   var cells=[].slice.call(box.querySelectorAll('.hc-cell')),cur=0,timer=null,ready=[true,false,false];
+   var cells=[].slice.call(box.querySelectorAll('.hc-cell')),cur=0,timer=null,ready=[true,false,false,false,false,false,false];
    function load(k){SETS[k].forEach(function(n,i){var p=new Image();p.src='images/hero-collage/'+n+'.webp';});
      var left=SETS[k].length;SETS[k].forEach(function(n){var p=new Image();p.onload=p.onerror=function(){if(--left===0)ready[k]=true;};p.src='images/hero-collage/'+n+'.webp';});}
    function swap(){
@@ -2778,7 +2782,7 @@ linear-gradient(#b4f2e5,#b4f2e5);box-shadow:0 0 0 100vmax #b4f2e5;clip-path:inse
    }
    function start(){if(!timer)timer=setInterval(swap,3000);}
    document.addEventListener('visibilitychange',function(){if(document.hidden){clearInterval(timer);timer=null;}else start();});
-   function go(){load(1);load(2);setTimeout(start,2500);}
+   function go(){for(var k=1;k<SETS.length;k++)load(k);setTimeout(start,2500);}
    if(document.readyState==='complete')setTimeout(go,800);else addEventListener('load',function(){setTimeout(go,800);});
  })();
 </script>
