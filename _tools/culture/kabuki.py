@@ -24,8 +24,17 @@ KAN='https://www.kanpai-japan.com/japanese-arts-and-history/kabuki'
 FAD='https://factsanddetails.com/japan/cat20/sub131/item715.html'
 SHI='https://en.shinohara-engeki.jp/?p=1898'
 KWEB='https://www.kabukiweb.net/'
+HR='https://www.hollywoodreporter.com/movies/movie-features/oscars-kokuho-director-lee-sang-il-japan-box-office-sensation-1236444484/'
+STAR='https://www.thestar.com.my/lifestyle/entertainment/2026/07/25/039kokuho039-star-ryo-yoshizawa-on-the-jealousy-and-self-doubt-felt-by-kabuki-artistes'
+TW='https://www.tokyoweekender.com/?p=282023'
+AOL='https://www.aol.com/news/kabuki-film-kokuho-box-office-103709967.html'
+JTK='https://www.japantimes.co.jp/culture/2025/09/18/film/kokuho-box-office-expectations'
+TRIP='https://www.tripadvisor.com/1759601'
+HJG='https://hiddenjapan-gems.com/minamiza-kabuki-kyoto-2026/'
+
 
 faqs=[
+("Do I need to see the film Kokuho before watching kabuki?","No. The film is about the world behind the stage, and you can enjoy kabuki without it. If you have seen it, you will recognize the onnagata, the white makeup and the frozen pose called <em>mie</em>. See the section above for what the sources say about the film."),
 ("Do I need to understand Japanese to enjoy kabuki?","No, but you will want help. The Gate (a Tokyo tourism site) says kabuki's old-style Japanese is hard even for many native speakers, and that Kabukiza offers an English caption guide on a small screen, like an airplane seatback. GLTJP and the National Theatre also mention English guides. Please check the day's availability before you go."),
 ("Can I watch just one act?","At Kabukiza, yes. These single-act tickets are called <em>hitomakumi</em> or <em>makumi</em>. The Gate says the seats are on the fourth floor, about 90 seats plus standing room for about 60, and that an act runs from about 30 minutes to 1.5 hours. Prices are reported as roughly &yen;1,000 to &yen;3,000, depending on the source."),
 ("How much do full tickets cost?","Sources disagree a little. The Gate gives &yen;3,000 to &yen;20,000 per session; other guides give up to &yen;25,000 for the best seats. Prices depend on the seat and the program, so check the official ticket site for your date."),
@@ -89,6 +98,7 @@ main=f"""<main>
       <li><a href="#stage">The Stage and What to Watch</a></li>
       <li><a href="#makeup">Makeup and the Colors</a></li>
       <li><a href="#plays">Three Kinds of Play</a></li>
+      <li><a href="#kokuho">Kabuki on Screen: The Film Kokuho</a></li>
       <li><a href="#where">Where to See Kabuki</a></li>
       <li><a href="#tickets">Tickets and Single Acts</a></li>
       <li><a href="#manners">Manners and Kakegoe</a></li>
@@ -133,7 +143,7 @@ main=f"""<main>
     
 
     <h2 id="makeup">Makeup and the Colors<span class="h2-jp">隈取</span></h2>
-    <p>The painted faces are called <em>kumadori</em>. {ext(KYO,'Kyoto Travel','kabuki_kyoto_makeup')} says the face is painted white, with thick red or blue lines on top, that the lines depend on the role, and that all the makeup is applied by the actors themselves. The Web Japan introduction says there are about a hundred styles.</p>
+    <p>The painted faces are called <em>kumadori</em>. {ext(JTK,'Japan Times, Kokuho','kabuki_src_jt2')}, {ext(STAR,'The Star','kabuki_src_star2')}, {ext(HR,'Hollywood Reporter','kabuki_src_thr2')} and {ext(TW,'Tokyo Weekender','kabuki_src_tw2')} (the film Kokuho: box office, nomination, story); {ext(KYO,'Kyoto Travel','kabuki_kyoto_makeup')} says the face is painted white, with thick red or blue lines on top, that the lines depend on the role, and that all the makeup is applied by the actors themselves. The Web Japan introduction says there are about a hundred styles.</p>
     <ul>
       <li><strong>Red:</strong> heroes, courage, justice and strength (Kyoto Travel, Web Japan, JAPN).</li>
       <li><strong>Blue or indigo:</strong> villains, jealousy, cold cunning or vengeful spirits. GLTJP specifically says blue is for powerful villains or vengeful spirits.</li>
@@ -165,11 +175,17 @@ main=f"""<main>
     {f_neko1}
     {f_neko2}
 
+    <h2 id="kokuho">Kabuki on Screen: The Film <em>Kokuho</em><span class="h2-jp">映画『国宝』</span></h2>
+    <p>If you have heard about kabuki recently, there is a good chance it was because of a film. <em>Kokuho</em> (国宝, "National Treasure"), released in Japan in June 2025, follows two <em>onnagata</em>, the men who play women's roles, who become friends and rivals over decades. {ext(JTK,'The Japan Times','kabuki_src_japantimes')} describes them as teenagers in postwar Osaka and notes that the film runs nearly three hours, a length usually considered poison at the box office.</p>
+    <p>It was not poison. {ext(STAR,'The Star','kabuki_src_star')} reports that it has earned more than &yen;20 billion, making it the top-earning Japanese live-action film of all time, and that in January 2026 it became the first Japanese-produced film nominated for an Oscar for Best Makeup and Hairstyling. {ext(HR,'The Hollywood Reporter','kabuki_src_thr')} adds that major kabuki venues across the country have reported surges in attendance, even among younger audiences.</p>
+    <p>The story comes from a two-volume novel by Shuichi Yoshida, who, according to the Hollywood Reporter, spent several years backstage as a kabuki stagehand while researching it. Ryo Yoshizawa plays Kikuo, a young man orphaned after his yakuza father's death and taken in by a kabuki star played by Ken Watanabe; Ryusei Yokohama plays his rival Shunsuke. The title comes into focus through an aging onnagata played by Min Tanaka, as {ext(TW,'Tokyo Weekender','kabuki_src_tokyoweekender')} explains, meaning a "living national treasure," the official honor for the greatest masters of the traditional arts. The same article says both lead actors trained for two years to play onnagata.</p>
+    <p>As a guide, my advice is simple. You do not need to see the film to enjoy kabuki, but if you have, the stage will feel familiar in a good way: the women's voices and gestures created by men, the white makeup, the freeze of the <em>mie</em>. It also explains why the single-act ticket at Kabukiza is such a good first step. If the film made you curious, go and see the real thing for an hour.</p>
+
     <h2 id="where">Where to See Kabuki<span class="h2-jp">劇場ガイド</span></h2>
     {f_kz}
     <ul>
       <li><strong>Kabukiza, Ginza, Tokyo:</strong> the main venue. The Gate says the first Kabukiza opened in 1889 and the fifth, current one in 2013, with quakeproof construction and barrier-free access. Seating is reported at roughly 1,800 (JAPN) or 1,900 (Facts and Details), so I give no exact figure. Higashi-Ginza Station Exit 3 connects to the theater directly.</li>
-      <li><strong>Minami-za, Kyoto:</strong> described as the oldest kabuki theater in Japan and the only one left in Kyoto, in the Gion area and near the Kamo River; Kanpai Japan says it was renovated in 2016. Both it and Kabukiza are run by Shochiku.</li>
+      <li><strong>Minami-za, Kyoto:</strong> described as the oldest kabuki theater in Japan and the only one left in Kyoto, in the Gion area and near the Kamo River; Kanpai Japan says it was renovated in 2016. Both it and Kabukiza are run by Shochiku. Every December it hosts the <em>Kichirei Kaomise</em>, a big year-end showcase with top actors from east and west; {ext(TRIP,'Tripadvisor','kabuki_src_tripadvisor')} lists the 2026 run as December 1 to 24, with a morning and an afternoon show, and {ext(HJG,'Hidden Japan Gems','kabuki_src_hjg')} gives the same dates. Check the official Shochiku schedule before you plan around them. If you are in Gion at other times of year, our {link('/culture/maiko/','maiko and geiko guide','kabuki_to_maiko')} covers the dancers who work a few minutes' walk from the theater.</li>
       <li><strong>Shochikuza, Osaka:</strong> shows run less often, according to GetNomad.</li>
       <li><strong>National Theatre, Tokyo:</strong> GetNomad says it has "discovery" shows aimed at beginners, with English synopses, and Japan Travel says audio guides are provided for selected performances.</li>
       <li><strong>Others:</strong> Shinbashi Enbujo in Tokyo and Hakataza in Fukuoka also host kabuki runs, according to several guides.</li>
@@ -235,6 +251,11 @@ main=f"""<main>
           <div class="related-card-title">&#9961;&#65039; Izumo Taisha →</div>
           <div class="related-card-desc">The shrine at the root of Okuni's story.</div>
         </a>
+        <a class="related-card" href="/culture/maiko/" onclick="trackEvent('click','internal','related_kabuki_to_maiko')">
+          <div class="related-card-label">SACRED JAPAN ／ GUIDE</div>
+          <div class="related-card-title">&#128143; Maiko &amp; Geiko Guide →</div>
+          <div class="related-card-desc">Kyoto's dancers, a few steps from Minamiza.</div>
+        </a>
       </div>
     </section>
 
@@ -253,5 +274,5 @@ tail=tail.replace('What Happens, What to Do as a Guest, and Where to Try It','Hi
 tail=tail.replace('Tea Ceremony Guide','Kabuki Guide')
 tail=tail.replace('guide_tea','guide_kabuki').replace('viator_guide_tea_sticky','viator_guide_kabuki_sticky').replace('japanese+tea+ceremony','kabuki')
 tail=re.sub(r'(<meta name="keywords" content=")[^"]*(")',r'\1kabuki, kabuki guide, Kabukiza, kabuki tickets, single act kabuki, onnagata, kumadori, Izumo no Okuni, kabuki makeup\2',tail)
-tail=tail.replace('"datePublished":"2026-11-08","dateModified":"2026-11-08"','"datePublished":"2026-11-15","dateModified":"2026-11-15"')
+tail=tail.replace('"datePublished":"2026-11-08","dateModified":"2026-11-08"','"datePublished":"2026-11-15","dateModified":"2026-12-06"')
 exec(tail)
