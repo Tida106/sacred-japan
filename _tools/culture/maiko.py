@@ -11,6 +11,8 @@ MK = 'https://mai-ko.com/tour/geisha-makeover-experience-kyoto/'
 LJ1 = 'https://livejapan.com/en/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/activity-local_tours/vt21490P132'
 VI_G = viator('Kyoto+geisha+maiko')
 VI_M = viator('Kyoto+maiko+makeover')
+VI_C = viator('Kyoto+cultural+experience')
+VI_T = viator('Kyoto+tea+ceremony')
 EX = 'https://expedia.com/affiliate?siteid=1&amp;landingPage=https%3A%2F%2Fwww.expedia.com%2FHotel-Search%3Fdestination%3DKyoto&amp;camref=1101l5JmFa&amp;creativeref=1011l87782&amp;adref=PZf6lQ77e8'
 
 faqs = [
@@ -94,6 +96,10 @@ main = f'''<main>
     <p>For a lighter way into the subject, watch <em>Maiko Haaaan!!!</em> (舞妓Haaaan!!!). According to {ext(WH,'Wikipedia','maiko_src_wiki_film')}, it is a 2007 Japanese comedy released on 16 June 2007, directed by Nobuo Mizuta and running 120 minutes. Sadao Abe plays Kimihiko Onizuka, a salaryman at a food company who is obsessed with maiko; Shinichi Tsutsumi plays a baseball star he meets, and Kou Shibasaki plays Fujiko, the girlfriend who becomes a maiko. The title plays on the Kyoto way of saying &ldquo;san&rdquo; as &ldquo;haaan&rdquo;; as a guide, I would take it as a joke about the accent.</p>
     <p>The film is a farce, and the Gion in it is an exaggeration. But it captures something true: the mystique, the rules that outsiders do not understand, and the fact that this world is, to most visitors, closed. A good place to start is to watch it, then take a real walk through Gion.</p>
 
+    <div class="key-callout" style="background:#fff8e6;border-left:4px solid var(--kin);padding:16px 20px;margin:28px 0;border-radius:2px;">
+      <strong>The easiest way to meet a maiko:</strong> book a guided Gion tour that includes a maiko or geiko at a teahouse. {aff(VI_G,'See geisha and maiko tours on Viator','maiko_cta_tours')}. Prefer to be the maiko for a day? {aff(VI_M,'Maiko makeovers on Viator','maiko_cta_makeover')}. Check the language, what is included and the cancellation terms on each page.
+    </div>
+
     <h2 id="see">How to See Maiko Respectfully<span class="h2-jp">マナーと撮影ルール</span></h2>
     <p>Gion's private roads have signs in several languages, and the city has reported fines of up to &yen;10,000 for photography there since 2019. The Kyoto prefecture's visitor leaflet also asks people not to stop, touch, follow or photograph maiko and geiko, and warns that pulling at their clothes can be a crime. So:</p>
     <ul>
@@ -110,7 +116,7 @@ main = f'''<main>
       <li><strong>Dinner or lunch with a maiko.</strong> Similar tours add a meal and traditional party games; listings I saw ranged from about &yen;45,000 to far higher for private versions. Read what is included before booking.</li>
       <li><strong>Maiko makeover.</strong> Studios in Kyoto dress and make up visitors as maiko or geiko for a photo session; see {ext(MK,'Maikoya','maiko_src_makeover')} for an example. {aff(VI_M,'Find maiko makeovers on Viator','maiko_viator_makeover')}.</li>
     </ul>
-    <p>If you are planning a stay, the Gion and Higashiyama area is the most convenient base. {aff(EX,'Search Kyoto hotels on Expedia','maiko_expedia_kyoto')}.</p>
+    <p>If you are planning a stay, the Gion and Higashiyama area is the most convenient base. {aff(EX,'Search Kyoto hotels on Expedia','maiko_expedia_kyoto')}. For more Kyoto culture, browse {aff(VI_C,'cultural experiences','maiko_viator_culture')} or {aff(VI_T,'tea ceremony experiences','maiko_viator_tea')} on Viator.</p>
 
     <h2 id="faq">Frequently Asked Questions<span class="h2-jp">よくあるご質問</span></h2>
 

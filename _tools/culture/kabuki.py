@@ -30,6 +30,9 @@ TW='https://www.tokyoweekender.com/?p=282023'
 AOL='https://www.aol.com/news/kabuki-film-kokuho-box-office-103709967.html'
 JTK='https://www.japantimes.co.jp/culture/2025/09/18/film/kokuho-box-office-expectations'
 TRIP='https://www.tripadvisor.com/1759601'
+VI_KY='https://www.viator.com/search/Kyoto+kabuki?pid=P00298374&amp;mcid=42383&amp;medium=link&amp;campaign=sacred-japan'
+VI_TK='https://www.viator.com/search/Tokyo+kabuki?pid=P00298374&amp;mcid=42383&amp;medium=link&amp;campaign=sacred-japan'
+EX_KY='https://expedia.com/affiliate?siteid=1&amp;landingPage=https%3A%2F%2Fwww.expedia.com%2FHotel-Search%3Fdestination%3DKyoto&amp;camref=1101l5JmFa&amp;creativeref=1011l87782&amp;adref=PZf6lQ77e8'
 HJG='https://hiddenjapan-gems.com/minamiza-kabuki-kyoto-2026/'
 
 
@@ -179,7 +182,7 @@ main=f"""<main>
     <p>If you have heard about kabuki recently, there is a good chance it was because of a film. <em>Kokuho</em> (国宝, "National Treasure"), released in Japan in June 2025, follows two <em>onnagata</em>, the men who play women's roles, who become friends and rivals over decades. {ext(JTK,'The Japan Times','kabuki_src_japantimes')} describes them as teenagers in postwar Osaka and notes that the film runs nearly three hours, a length usually considered poison at the box office.</p>
     <p>It was not poison. {ext(STAR,'The Star','kabuki_src_star')} reports that it has earned more than &yen;20 billion, making it the top-earning Japanese live-action film of all time, and that in January 2026 it became the first Japanese-produced film nominated for an Oscar for Best Makeup and Hairstyling. {ext(HR,'The Hollywood Reporter','kabuki_src_thr')} adds that major kabuki venues across the country have reported surges in attendance, even among younger audiences.</p>
     <p>The story comes from a two-volume novel by Shuichi Yoshida, who, according to the Hollywood Reporter, spent several years backstage as a kabuki stagehand while researching it. Ryo Yoshizawa plays Kikuo, a young man orphaned after his yakuza father's death and taken in by a kabuki star played by Ken Watanabe; Ryusei Yokohama plays his rival Shunsuke. The title comes into focus through an aging onnagata played by Min Tanaka, as {ext(TW,'Tokyo Weekender','kabuki_src_tokyoweekender')} explains, meaning a "living national treasure," the official honor for the greatest masters of the traditional arts. The same article says both lead actors trained for two years to play onnagata.</p>
-    <p>As a guide, my advice is simple. You do not need to see the film to enjoy kabuki, but if you have, the stage will feel familiar in a good way: the women's voices and gestures created by men, the white makeup, the freeze of the <em>mie</em>. It also explains why the single-act ticket at Kabukiza is such a good first step. If the film made you curious, go and see the real thing for an hour.</p>
+    <p>As a guide, my advice is simple. You do not need to see the film to enjoy kabuki, but if you have, the stage will feel familiar in a good way: the women's voices and gestures created by men, the white makeup, the freeze of the <em>mie</em>. It also explains why the single-act ticket at Kabukiza is such a good first step. If the film made you curious, go and see the real thing for an hour; the <a href="#tickets" class="inline-link">ticket section</a> below shows how.</p>
 
     <h2 id="where">Where to See Kabuki<span class="h2-jp">劇場ガイド</span></h2>
     {f_kz}
@@ -191,6 +194,10 @@ main=f"""<main>
       <li><strong>Others:</strong> Shinbashi Enbujo in Tokyo and Hakataza in Fukuoka also host kabuki runs, according to several guides.</li>
     </ul>
     <p>Kabukiza also has a gallery where, GLTJP says, you can try a carriage used in actual performances and touch the props. It is a good fallback if the schedule does not suit you.</p>
+
+    <div class="key-callout" style="background:#fff8e6;border-left:4px solid var(--kin);padding:16px 20px;margin:28px 0;border-radius:2px;">
+      <strong>Plan your kabuki trip.</strong> Tickets for Kabukiza and Minami-za are sold by the theaters, so I do not link them. For the rest of the trip: <a href="{VI_TK}" target="_blank" rel="noopener sponsored" onclick="trackEvent('click','affiliate','kabuki_viator_tokyo')">Tokyo kabuki-related tours and experiences on Viator</a>, <a href="{VI_KY}" target="_blank" rel="noopener sponsored" onclick="trackEvent('click','affiliate','kabuki_viator_kyoto')">the same for Kyoto</a>, and hotels in <a href="{EX}" target="_blank" rel="noopener sponsored" onclick="trackEvent('click','affiliate','kabuki_expedia_tokyo')">Tokyo</a> or <a href="{EX_KY}" target="_blank" rel="noopener sponsored" onclick="trackEvent('click','affiliate','kabuki_expedia_kyoto')">Kyoto</a>. I have not tried the listings; check what each includes. Many Kyoto visitors pair Minami-za with a Gion evening, as in our {link('/culture/maiko/','maiko and geiko guide','kabuki_to_maiko_box')}.
+    </div>
 
     <h2 id="tickets">Tickets and Single Acts<span class="h2-jp">チケットと一幕見</span></h2>
     <p>A normal Kabukiza program has a day and an evening session, each about 3 to 4 hours with intermissions of about 25 to 30 minutes, according to The Gate. That is a long time for a first visit, which is why the single act is so useful.</p>
