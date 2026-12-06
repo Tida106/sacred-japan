@@ -2569,6 +2569,17 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
 #season-sec .season-grid{box-shadow:0 14px 34px rgba(120,60,40,.22);border-color:#fff;background:#fff}
 @media(max-width:768px){#season-sec{background-size:560px 560px}}
 </style>
+<style id="etq-kikko">
+#etq-sec{position:relative;isolation:isolate;clip-path:inset(0 -100vmax);padding:40px 0 48px;margin:40px 0}
+#etq-sec::before{content:'';position:absolute;inset:0 -100vmax;z-index:-1;background:linear-gradient(rgba(255,255,255,.25),rgba(255,255,255,.25)),url(/images/etq-kikko.jpg) 0 0/360px 360px repeat #fff8e6}
+#etq-sec .section-head{background:rgba(255,255,255,.93);border-radius:12px;padding:10px 18px;width:fit-content;max-width:100%}
+#etq-sec .etiquette-card{background:#fff!important;box-shadow:0 8px 24px rgba(120,30,40,.28);border:3px solid #fff}
+@media(max-width:768px){#etq-sec::before{background-size:240px 240px}}
+#etq-sec .etiquette-grid{gap:18px!important;background:none!important;padding:0 14px}
+#etq-sec .etiquette-card{border-radius:10px}
+#etq-sec .section-h2{color:#3b2f3a!important}
+#etq-sec .section-h2-jp{color:#c0392b!important}
+</style>
 </head>
 <body>
 
@@ -3276,6 +3287,7 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
 </div><!-- /stay-sec -->
 
   <!-- ETIQUETTE -->
+  <div id="etq-sec">
   <div class="section-head" id="etiquette">
     <div class="section-head-left">
       <h2 class="section-h2">Visitor Etiquette</h2>
@@ -3323,6 +3335,7 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
       </div>
     </div>
   </div>
+  </div><!-- /etq-sec -->
 
 
 
