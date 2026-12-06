@@ -1057,16 +1057,27 @@ article ul li, article ol li { font-size: 19px; }
 }
 </style>
 <style id="nav-prominent">
-/* Nav: darker, larger links; gold underline for current page; beni on hover (2026-11-28) */
+/* Nav B: wisteria-to-sakura gradient bar, white text, gold JP sub-labels (2026-12-06) */
+nav{background:linear-gradient(90deg,#8e3a8f,#b5479a 50%,#d9608f)!important;border-bottom:2px solid #ffe45c!important;box-shadow:0 4px 14px rgba(142,58,143,.3)}
+.nav-logo-text{color:#fff!important;white-space:nowrap}
+.nav-logo-jp{color:#ffe9f3!important;font-weight:400!important}
+.nav-hamburger span{background:#fff!important}
 @media(min-width:769px){
-.nav-links{gap:clamp(16px,2.2vw,28px)!important}
-.nav-links>li>a{color:var(--sumi)!important;font-size:15.5px!important;font-weight:600!important;letter-spacing:1.4px!important;padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
-.nav-links>li>a:hover{color:var(--beni)!important;border-bottom-color:var(--beni)}
-.nav-links>li>a.current{color:var(--sumi)!important;border-bottom-color:var(--kin)}
-.nav-logo-jp{color:var(--sumi)!important;font-weight:400!important}
-.nav-logo-text{white-space:nowrap}
+nav{height:78px!important}
+.nav-links{gap:clamp(16px,2.2vw,30px)!important}
+.nav-links>li>a{color:#fff!important;font-size:15px!important;font-weight:600!important;letter-spacing:.16em!important;padding:6px 0 5px;border-bottom:2px solid transparent;text-align:center;transition:color .2s,border-color .2s}
+.nav-links>li>a::after{display:block;font:400 11px 'Noto Serif JP',serif;letter-spacing:.3em;margin-top:5px;color:#ffe9a0;text-transform:none}
+.nav-links>li>a[href="/"]::after{content:"ホーム"}
+.nav-links>li>a[href="/#spots"]::after{content:"神社仏閣"}
+.nav-links>li>a[href="/guides/"]::after{content:"ガイド"}
+.nav-links>li>a[href="/festivals/"]::after{content:"祭り"}
+.nav-links>li>a[href="/culture/"]::after{content:"文化"}
+.nav-links>li>a[href="/about/"]::after{content:"案内人"}
+.nav-links>li>a:hover{color:#ffe45c!important;border-bottom-color:#ffe45c}
+.nav-links>li>a.current{color:#fff!important;border-bottom-color:#ffe45c}
+.nav-caret{opacity:.9!important}
 }
-@media(min-width:769px) and (max-width:1000px){.nav-links>li>a{font-size:13.5px!important;letter-spacing:.8px!important}.nav-links{gap:14px!important}}
+@media(min-width:769px) and (max-width:1000px){.nav-links>li>a{font-size:13px!important;letter-spacing:.08em!important}.nav-links{gap:12px!important}.nav-links>li>a::after{letter-spacing:.15em}}
 </style></head>
 <body>
 
