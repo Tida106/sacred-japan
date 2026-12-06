@@ -4,7 +4,11 @@ from shinobi_common import *
 
 S = 'shichi-go-san'
 SRC = '/mnt/user-data/uploads/da1344e0-image.jpg'
-if os.path.exists(SRC): copy_photos(S, {'girl-back': SRC}, maxw=1200)
+SRC2 = '/mnt/user-data/uploads/e4d6b411-image.jpg'
+_ph = {}
+if os.path.exists(SRC): _ph['girl-back'] = SRC
+if os.path.exists(SRC2): _ph['chitose-ame'] = SRC2
+if _ph: copy_photos(S, _ph, maxw=1200)
 
 NP1 = 'https://www.nippon.com/en/articles/-/19483'
 NP2 = 'https://www.nippon.com/en/features/jg00043/shichi-go-san.html'
@@ -31,6 +35,13 @@ CMQ = ext("https://commons.wikimedia.org/w/index.php?search=A+Japanese+girl+wear
 f_hero = f'''<figure style="margin:0 auto 48px;max-width:900px;">
       <picture><source srcset="/culture/{S}/images/girl-back.webp" type="image/webp"><img src="/culture/{S}/images/girl-back.jpg" alt="A young girl seen from behind in a magenta kimono with a red hair ornament and a large white obi bow patterned in red and purple stars, tied with a green and white tassel cord and a red sash, standing on gravel in front of a wooden shrine gate and tall trees" loading="eager" width="1200" height="674" style="width:100%;height:auto;border-radius:4px;display:block;"></picture>
       <figcaption style="{CAPST}">A girl in a magenta kimono, seen from behind, in front of a wooden gate and tall trees (Commons file title: <em>A Japanese girl wearing kimono for Shichi-go-san, September 2015</em>). Look at the large padded obi bow, the tassel cord and the red sash: this is full festival dress, and the child is the whole point of the day.<br><a href="https://www.flickr.com/photos/7940758@N07/22578252683" target="_blank" rel="noopener">MIKI Yoshihito (#mikiyoshihito)</a> (Flickr), {BY2L}, via {CMQ} (resized)</figcaption>
+    </figure>'''
+
+BY4L = ext("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0", "ssg_lic4")
+CMQ2 = ext("https://commons.wikimedia.org/w/index.php?search=Chitose-ame+2018+11+23&title=Special:MediaSearch&type=image", "Wikimedia Commons", "ssg_src_commons2")
+f_candy = f'''<figure style="margin:36px auto;max-width:420px;">
+      <picture><source srcset="/culture/{S}/images/chitose-ame.webp" type="image/webp"><img src="/culture/{S}/images/chitose-ame.jpg" alt="Close-up of a girl in a pink floral kimono and pink platform sandals with white tabi socks, holding a long red and white chitose ame bag printed with the characters for thousand-year candy, a rainbow and pine, bamboo and plum motifs" loading="lazy" width="1200" height="1360" style="width:100%;height:auto;border-radius:4px;display:block;"></picture>
+      <figcaption style="{CAPST}">A girl holding her chitose ame bag on a November path. The bag reads 千歳飴 (&ldquo;thousand-year candy&rdquo;) and is printed with pine, bamboo, plum and a rainbow; the corner seems to carry a photo studio's name, which I read as &ldquo;Studio Alice.&rdquo; Her pink kimono has large roses and daisies, with a frilled hem, white <em>tabi</em> socks and platform sandals. The Commons description places it on the approach to a temple in Matsudo, 23 November 2018.<br><a href="https://commons.wikimedia.org/w/index.php?search=Nesnad+Chitose-ame&amp;title=Special:MediaSearch&amp;type=image" target="_blank" rel="noopener">Nesnad</a>, 23 November 2018, {BY4L}, via {CMQ2} (resized)</figcaption>
     </figure>'''
 
 faqs = [
@@ -112,6 +123,10 @@ main = f'''<main>
 
     <h2 id="candy">Chitose Ame: The Thousand-Year Candy<span class="h2-jp">千歳飴</span></h2>
     <p>Chitose ame is long, thin, red and white candy given in a bag decorated with a crane and a turtle, both symbols of long life. The name means &ldquo;thousand-year candy.&rdquo; Wikipedia says it symbolizes healthy growth and longevity and that it is wrapped in an edible rice-paper film. Where it began is disputed: {ext(MTK,'More Than Tokyo','ssg_c1')} says it began at Kanda Shrine in Tokyo, while {ext(KPJ,'Kanpai Japan','ssg_c2')} says it was created in the middle of the Edo period in Asakusa. The candy is the one part you can easily try yourself: shrine shops and department stores sell it in November.</p>
+
+    {f_candy}
+
+    <p>Bag designs vary: the one above is printed with pine, bamboo and plum, and not the crane and turtle that the older descriptions mention, so do not expect every bag to match.</p>
 
     <h2 id="see">Where to See It, and How to Do It Respectfully<span class="h2-jp">見学のマナー</span></h2>
     <p>Large shrines are the easiest places to see the festival, on the weekends nearest 15 November:</p>
