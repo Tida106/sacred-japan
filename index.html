@@ -2537,6 +2537,21 @@ linear-gradient(#b4f2e5,#b4f2e5);box-shadow:0 0 0 100vmax #b4f2e5;clip-path:inse
 </style>
 <style id="kamidana-compact">.kamidana-intro{min-height:0!important}.kamidana-intro-visual{max-height:300px}.kamidana-intro-text{padding:28px 36px!important}.kamidana-intro-body{font-size:16px!important;line-height:1.7!important}.kamidana-offering{padding:14px 12px!important}.kamidana-offering-icon{font-size:22px!important;margin-bottom:2px!important}.kamidana-offering-desc{font-size:14px!important;line-height:1.5!important;margin:4px 0 0!important}@media(max-width:768px){.kamidana-intro-visual{max-height:240px}.kamidana-intro-text{padding:20px!important}}</style>
 <style id="itin-photos">.it-ph{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:0 0 18px}.it-ph a{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;border-radius:3px}.it-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.it-ph a:hover img{transform:scale(1.05)}.it-ph span{position:absolute;left:0;right:0;bottom:0;padding:14px 6px 4px;font-size:12px;color:#fff;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,.7);background:linear-gradient(transparent,rgba(0,0,0,.6))}</style>
+<style id="hero-art">
+/* Hero: Rinpa-style gold screen painting behind a borderless photo strip (2026-12-06) */
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0 auto 0 50%;width:100vw;margin-left:-50vw;z-index:-1;background:url(/images/hero-art.webp) center/cover no-repeat}
+.hero-collage{background:none!important;border:0!important;grid-template-columns:repeat(6,1fr)!important;gap:10px!important;width:min(1380px,calc(100vw - 72px))!important;max-width:none!important;margin:0 0 18px calc(50% - min(690px,50vw - 36px))!important;padding:0!important}
+.hero-collage .hc-cell{outline:0!important;border-radius:2px;aspect-ratio:4/5;box-shadow:0 10px 24px rgba(60,40,0,.35)!important}
+.hero-collage-credit{display:block;width:fit-content;background:rgba(255,255,255,.82);color:#6a5a20!important;opacity:1!important;padding:2px 10px;border-radius:10px;font-size:11px}
+@media(min-width:769px){.hero{padding-top:46px!important;padding-bottom:30px!important}}
+@media(max-width:768px){
+.hero::before{background-image:url(/images/hero-art-sm.webp);background-size:cover}
+.hero-collage{grid-template-columns:repeat(2,1fr)!important;gap:8px!important;width:calc(100vw - 28px)!important;margin-left:calc(50% - 50vw + 14px)!important}
+.hero-collage .hc-cell{aspect-ratio:560/408}
+.hero{padding-top:18px!important}
+}
+</style>
 </head>
 <body>
 
