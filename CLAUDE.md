@@ -596,3 +596,4 @@
 - 2026-12-07 ホーム Temple Stays（#stay-sec）の宿カード6枚を色分け（ユーザー選択C）：白→パステルのグラデ＋同系色の3px枠（桃/黄/薄紫/ミント/水色/ピンク、枠は朱/黄/紫/緑/青/桃）。CSSは <style id="stay-teal"> 末尾の nth-child ルール。【未対応】Cloudflareパージ
 - 2026-12-07 全176ページのメニューバーを縦に拡大（PC 769px以上のみ）：高さ78→132px（約1.7倍）、ロゴ84px、サイト名24px、項目18px、日本語サブ13px。<style id="nav-prominent"> の @media(min-width:769px) 内。スマホは変更なし。新規ページも同じブロックを使うこと。【未対応】Cloudflareパージ
 - 2026-12-07 ホーム Kamidana Guide：記事（culture/kamidana）と重複するお供え5種・ルール3枚・毎日のお参り4枚を削除し、紹介＋写真＋金ボタン『Read the Kamidana Guide』（→/culture/kamidana/、GA4 home_kamidana_to_guide）と動画のみに。【未対応】Cloudflareパージ
+- 2026-12-07 ホーム神棚セクション（<div id="kamidana-sec">で見出し＋紹介カードを囲む、<style id="kamidana-matsu">）に松文様の着物柄背景を設置（試用・ユーザー指示「一回試そう」）：Gemini生成（元写真の配色を維持）を反転2×2タイル化（images/kamidana-matsu.webp 1600px・約530KB、800px周期・スマホ520px）。見出しとdividerは白90%の下地、カードは不透明のまま。経緯：菊柄（3案）は却下、パステル化は「言ってない」と却下。【経過観察】見た目（濃い色・大きい柄がお好みか）。【未対応】Cloudflareパージ
