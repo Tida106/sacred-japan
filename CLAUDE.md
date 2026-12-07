@@ -591,3 +591,4 @@
 - 2026-12-06 culture/shichi-go-san：千歳飴の写真1枚＋解説を#candyに追加（Nesnad CC BY 4.0・2018-11-23、GFDL併記でCC BY 4.0採用、Commons説明『本土寺の参道・松戸市』、縦長420px、顔は写らない）。袋の隅のスタジオ名は『Studio Alice と私は読む』と表記。PHOTO-CREDITS.csv追記済み。計2枚。【保留】現代の振袖（青地・蝶と花の吊り下げ展示、Modern_furisode_kimono_with_printed_pattern.jpg、約2,600×2,900）：送られたライセンスのスクショは千歳飴の重複で作者・ライセンス不明＝作者/ライセンス欄のスクショ待ち（届いたらkimono記事の#furisodeに追加）。【未対応】インデックス登録、Cloudflareパージ
 - 2026-12-06 ホーム Temple Stays（#stay-sec、<style id="stay-teal">）：背景を矢絣（緑×クリーム、PILで生成した images/stay-yagasuri.jpg、タイル232×116px・スマホ160×80px）に変更（ユーザー承認済み）。見出し・説明は白い半透明の下地＋墨色の文字、カードは影つき。旧：薄いミント#b4f2e5。【未対応】Cloudflareパージ
 - 2026-12-07 ホーム「Everyday Japanese Food」カードの写真をすき焼き→味噌ラーメン（culture/ramen の毒島みるく CC0・2019-11-20、サッポロラーメン味の時計台）に差し替え（images/home-cards/everyday-food.*、640×400の中央トリミング）。【未対応】Cloudflareパージ
+- 2026-12-07 ホーム Sample Itineraries の3カードを色分け（ユーザー選択A）：桃#ffd9c2／黄#fff3a8／薄紫#e2d4ff（<style id="plan-sky"> の nth-child ルール）。Checklistカードはピンクのまま。【未対応】Cloudflareパージ
