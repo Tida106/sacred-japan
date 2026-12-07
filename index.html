@@ -2591,6 +2591,20 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
 #etq-sec .section-h2{color:#3b2f3a!important}
 #etq-sec .section-h2-jp{color:#c0392b!important}
 </style>
+<style id="essentials-photo">
+.amazon-grid{gap:22px;background:none;border:0}
+.amazon-card{background:#fff;border:1px solid #ecd9a0;border-radius:6px;overflow:hidden;padding:0;gap:0;box-shadow:0 2px 10px rgba(120,80,90,.1)}
+.amazon-card:hover{background:#fff}
+.amazon-card-photo{width:100%;height:190px;object-fit:cover;display:block}
+.amazon-card-body-wrap{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}
+.amazon-card-title{font-family:'EB Garamond','Shippori Mincho',serif;font-size:22px}
+.amazon-card-title-en{font-family:'Shippori Mincho',serif;font-style:normal;font-size:14px;color:#8a6a5a;margin:2px 0 8px}
+.amazon-card-body{font-size:15px;line-height:1.6;margin:0 0 14px}
+.amazon-section .amazon-btn{border:0;border-radius:4px;color:#2a2228;font-family:sans-serif;font-weight:700;font-size:14px;letter-spacing:0;text-transform:none;padding:10px 20px;background:linear-gradient(180deg,#fff3b0,#f0c63a);box-shadow:0 1px 3px rgba(0,0,0,.2);margin-top:auto}
+.amazon-section .amazon-btn:hover{background:linear-gradient(180deg,#fff8c8,#f5d452);color:#2a2228}
+@media(max-width:1000px){.amazon-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.amazon-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -3428,79 +3442,69 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
 
   <div class="amazon-section">
     <div class="amazon-grid">
-
       <div class="amazon-card">
-        <div class="amazon-card-icon">📖</div>
-        <div class="amazon-card-title">御朱印帳</div>
-        <div class="amazon-card-title-en">Goshuin-cho Stamp Book</div>
-        <p class="amazon-card-body">The essential companion for any shrine or temple visit. An accordion-fold book in thick washi paper where priests hand-brush unique calligraphy seals recording each sacred site you visit.</p>
-        <a class="amazon-btn" href="https://www.amazon.com/s?k=goshuin+stamp+book&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_goshuin')" target="_blank" rel="noopener sponsored">View on Amazon →</a>
+        <img class="amazon-card-photo" src="images/essentials/goshuin.webp" alt="Goshuin-cho Stamp Book" loading="lazy" width="760" height="507">
+        <div class="amazon-card-body-wrap">
+          <div class="amazon-card-title">Goshuin-cho Stamp Book</div>
+          <div class="amazon-card-title-en">御朱印帳</div>
+          <p class="amazon-card-body">Where priests hand-brush a calligraphy seal for every sacred site you visit.</p>
+          <a class="amazon-btn" href="https://www.amazon.com/s?k=goshuin+stamp+book&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_goshuin')" target="_blank" rel="noopener sponsored">View on Amazon</a>
+        </div>
       </div>
-
       <div class="amazon-card">
-        <div class="amazon-card-icon">🎋</div>
-        <div class="amazon-card-title">御朱印帳ケース</div>
-        <div class="amazon-card-title-en">Goshuin-cho Cover & Case</div>
-        <p class="amazon-card-body">Protect your precious stamp book with a traditional cloth cover or zippered case. Available in silk, brocade, and washi fabric — many featuring shrine motifs, seasonal flowers, or classic Japanese patterns.</p>
-        <a class="amazon-btn" href="https://www.amazon.com/s?k=goshuin+book+cover+case&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_goshuin_case')" target="_blank" rel="noopener sponsored">View on Amazon →</a>
+        <img class="amazon-card-photo" src="images/essentials/kamidana.webp" alt="Kamidana Home Shrine Set" loading="lazy" width="760" height="507">
+        <div class="amazon-card-body-wrap">
+          <div class="amazon-card-title">Kamidana Home Shrine Set</div>
+          <div class="amazon-card-title-en">神棚セット</div>
+          <p class="amazon-card-body">A hinoki cypress shrine box and everything to begin daily practice at home.</p>
+          <a class="amazon-btn" href="https://www.amazon.com/s?k=kamidana+home+shrine+altar&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon</a>
+        </div>
       </div>
-
       <div class="amazon-card">
-        <div class="amazon-card-icon">🏮</div>
-        <div class="amazon-card-title">神棚セット</div>
-        <div class="amazon-card-title-en">Kamidana Home Shrine Set</div>
-        <p class="amazon-card-body">A complete home shrine set in natural hinoki cypress — shrine box, offering stands, sakaki vases, and candle holders. Everything you need to begin a daily kamidana practice at home.</p>
-        <a class="amazon-btn" href="https://www.amazon.com/s?k=kamidana+home+shrine+altar&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon →</a>
+        <img class="amazon-card-photo" src="images/essentials/bag.webp" alt="Pilgrimage Tote Bag" loading="lazy" width="760" height="507">
+        <div class="amazon-card-body-wrap">
+          <div class="amazon-card-title">Pilgrimage Tote Bag</div>
+          <div class="amazon-card-title-en">巡礼バッグ</div>
+          <p class="amazon-card-body">A kinchaku or furoshiki-style bag for your book, charms and visit essentials.</p>
+          <a class="amazon-btn" href="https://www.amazon.com/s?k=japanese+kinchaku+drawstring+bag&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_goshuin')" target="_blank" rel="noopener sponsored">View on Amazon</a>
+        </div>
       </div>
-
       <div class="amazon-card">
-        <div class="amazon-card-icon">🎒</div>
-        <div class="amazon-card-title">巡礼バッグ</div>
-        <div class="amazon-card-title-en">Pilgrimage Tote Bag</div>
-        <p class="amazon-card-body">A traditional Japanese tote bag (kinchaku or furoshiki style) — perfect for carrying your goshuin-cho, omamori charms, and shrine visit essentials. A beautiful and practical companion for any pilgrimage.</p>
-        <a class="amazon-btn" href="https://www.amazon.com/s?k=japanese+kinchaku+drawstring+bag&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_goshuin')" target="_blank" rel="noopener sponsored">View on Amazon →</a>
+        <img class="amazon-card-photo" src="images/essentials/guide.webp" alt="Shrines &amp; Temples of Japan" loading="lazy" width="760" height="507">
+        <div class="amazon-card-body-wrap">
+          <div class="amazon-card-title">Shrines &amp; Temples of Japan</div>
+          <div class="amazon-card-title-en">Japan Travel Guidebook</div>
+          <p class="amazon-card-body">English guidebooks on history, architecture and legends of Japan's sacred sites.</p>
+          <a class="amazon-btn" href="https://www.amazon.com/s?k=japan+shrines+temples+guidebook&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon</a>
+        </div>
       </div>
-
       <div class="amazon-card">
-        <div class="amazon-card-icon">📚</div>
-        <div class="amazon-card-title">Japan Travel Guidebook</div>
-        <div class="amazon-card-title-en">Shrines &amp; Temples of Japan</div>
-        <p class="amazon-card-body">In-depth English guidebooks covering Japan's most sacred sites — history, architecture, legends, and practical visitor information. The ideal reading companion before and during your spiritual journey through Japan.</p>
-        <a class="amazon-btn" href="https://www.amazon.com/s?k=japan+shrines+temples+guidebook&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon →</a>
+        <img class="amazon-card-photo" src="images/essentials/offer.webp" alt="Kamidana Offering Supplies" loading="lazy" width="760" height="507">
+        <div class="amazon-card-body-wrap">
+          <div class="amazon-card-title">Kamidana Offering Supplies</div>
+          <div class="amazon-card-title-en">神棚 お供え用品</div>
+          <p class="amazon-card-body">Offering stands, sakaki vases and candle holders for your home shrine.</p>
+          <a class="amazon-btn" href="https://www.amazon.com/s?k=kamidana+offering+supplies&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon</a>
+        </div>
       </div>
-
       <div class="amazon-card">
-        <div class="amazon-card-icon">🕯️</div>
-        <div class="amazon-card-title">神棚 お供え用品</div>
-        <div class="amazon-card-title-en">Kamidana Offering Supplies</div>
-        <p class="amazon-card-body">White candles, sake cups, water vessels, and salt dishes for daily kamidana offerings. Authentic ritual items to honour the kami each morning — a centuries-old Japanese home tradition.</p>
-        <a class="amazon-btn" href="https://www.amazon.com/s?k=kamidana+offering+supplies&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon →</a>
+        <img class="amazon-card-photo" src="images/essentials/beads.webp" alt="Omamori &amp; Prayer Beads" loading="lazy" width="760" height="507">
+        <div class="amazon-card-body-wrap">
+          <div class="amazon-card-title">Omamori &amp; Prayer Beads</div>
+          <div class="amazon-card-title-en">お守り・念珠</div>
+          <p class="amazon-card-body">Protective charms and prayer beads for everyday good fortune.</p>
+          <a class="amazon-btn" href="https://www.amazon.com/s?k=japanese+prayer+beads&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon</a>
+        </div>
       </div>
-
       <div class="amazon-card">
-        <div class="amazon-card-icon">🌸</div>
-        <div class="amazon-card-title">和風ポストカード</div>
-        <div class="amazon-card-title-en">Japanese Shrine Art Prints</div>
-        <p class="amazon-card-body">Beautiful art prints and postcards featuring Japan's most iconic shrines and temples — Fushimi Inari, Itsukushima, Kinkaku-ji. Frame them as wall art or send as unforgettable keepsakes from Japan.</p>
-        <a class="amazon-btn" href="https://www.amazon.com/s?k=japanese+shrine+art+print&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon →</a>
+        <img class="amazon-card-photo" src="images/essentials/tea.webp" alt="Japanese Matcha &amp; Tea Set" loading="lazy" width="760" height="507">
+        <div class="amazon-card-body-wrap">
+          <div class="amazon-card-title">Japanese Matcha &amp; Tea Set</div>
+          <div class="amazon-card-title-en">茶道セット</div>
+          <p class="amazon-card-body">A bowl, whisk and matcha to bring the tea ceremony home.</p>
+          <a class="amazon-btn" href="https://www.amazon.com/s?k=matcha+tea+ceremony+set&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon</a>
+        </div>
       </div>
-
-      <div class="amazon-card">
-        <div class="amazon-card-icon">📿</div>
-        <div class="amazon-card-title">お守り・念珠</div>
-        <div class="amazon-card-title-en">Omamori &amp; Prayer Beads</div>
-        <p class="amazon-card-body">Authentic Japanese omamori protective charms and juzu prayer beads. Carry the blessing of Japan's sacred sites in your daily life — popular souvenirs and meaningful spiritual keepsakes.</p>
-        <a class="amazon-btn" href="https://www.amazon.com/s?k=japanese+prayer+beads&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon →</a>
-      </div>
-
-      <div class="amazon-card">
-        <div class="amazon-card-icon">🍵</div>
-        <div class="amazon-card-title">茶道セット</div>
-        <div class="amazon-card-title-en">Japanese Matcha &amp; Tea Set</div>
-        <p class="amazon-card-body">Premium ceremonial matcha powder and traditional tea sets — the perfect way to continue the spirit of your shrine visit at home. Many temples in Japan serve tea after prayer; recreate that peaceful ritual yourself.</p>
-        <a class="amazon-btn" href="https://www.amazon.com/s?k=matcha+tea+ceremony+set&tag=sacredjapan-20" onclick="trackEvent('click','affiliate','amazon_product')" target="_blank" rel="noopener sponsored">View on Amazon →</a>
-      </div>
-
     </div>
     <p class="amazon-note">当サイトはAmazonアソシエイト・プログラムの参加者です。上記リンクからご購入いただいた場合、当サイトは紹介料を受け取ることがあります（お客様のご負担は一切ありません）。<br>Sacred Japan is a participant in the Amazon Services LLC Associates Program. Purchases made through these links may earn us a small referral fee at no extra cost to you.</p>
   </div>
