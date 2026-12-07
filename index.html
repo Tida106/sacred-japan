@@ -2605,6 +2605,7 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
 @media(max-width:1000px){.amazon-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.amazon-grid{grid-template-columns:1fr}}
 </style>
+<style id="offerings-patterns">#ess-sec{position:relative;padding:36px 0 8px;margin-bottom:40px}#ess-sec::before{content:"";position:absolute;top:0;bottom:0;left:-100vmax;right:-100vmax;background:#b5081a url(/images/essentials-temari.webp) 0 0/800px auto;z-index:-1}#ess-sec .wa-divider{background:rgba(255,255,255,.9);padding:6px 16px;border-radius:4px}#ess-sec .section-head{display:inline-block;background:rgba(255,255,255,.93);padding:10px 22px;border-radius:4px;margin-bottom:18px}#ess-sec .amazon-note{background:rgba(255,255,255,.92);padding:10px 14px;border-radius:4px}#off-sec{position:relative;padding:36px 0 8px;margin-bottom:40px}#off-sec::before{content:"";position:absolute;top:0;bottom:0;left:-100vmax;right:-100vmax;background:#12a012 url(/images/offerings-green.webp) 0 0/800px auto;z-index:-1}#off-sec .section-head{background:rgba(255,255,255,.93);padding:14px 22px;border-radius:4px;margin-bottom:18px}#not-sec{position:relative;padding:36px 0 8px;margin-bottom:40px}#not-sec::before{content:"";position:absolute;top:0;bottom:0;left:-100vmax;right:-100vmax;background:#fbe9a0 url(/images/essentials-bamboo.webp) 0 0/800px auto;z-index:-1}#not-sec .section-head{display:inline-block;background:rgba(255,255,255,.93);padding:12px 22px;border-radius:4px;margin-top:0!important;margin-bottom:18px}#not-sec .wa-divider{display:none}#not-sec div[style*="rgba(155,35,53,0.05)"]{background:#fff!important}@media(max-width:768px){#ess-sec::before,#off-sec::before,#not-sec::before{background-size:520px auto}}</style>
 </head>
 <body>
 
@@ -3422,7 +3423,8 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
     </div>
   </div>
 
-  <!-- AMAZON AFFILIATE -->
+  <div id="ess-sec">
+<!-- AMAZON AFFILIATE -->
   <div class="wa-divider">
     <div class="wa-divider-line"></div>
     <div class="wa-divider-mark">おすすめ商品 — RECOMMENDED ITEMS</div>
@@ -3509,7 +3511,10 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
     <p class="amazon-note">当サイトはAmazonアソシエイト・プログラムの参加者です。上記リンクからご購入いただいた場合、当サイトは紹介料を受け取ることがあります（お客様のご負担は一切ありません）。<br>Sacred Japan is a participant in the Amazon Services LLC Associates Program. Purchases made through these links may earn us a small referral fee at no extra cost to you.</p>
   </div>
 
-  <!-- OMAMORI GUIDE -->
+  </div>
+
+  <div id="off-sec">
+<!-- OMAMORI GUIDE -->
   <div class="section-head" id="omamori">
     <div class="section-head-left">
       <h2 class="section-h2">Sacred Offerings at Japan's Shrines & Temples</h2>
@@ -3566,7 +3571,9 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
       </div>
   </div>
 
-  <!-- Spot-specific offerings -->
+  </div>
+<div id="not-sec">
+<!-- Spot-specific offerings -->
   <div class="wa-divider" style="margin:56px 0 0;">
     <div class="wa-divider-line"></div>
   </div>
@@ -3637,6 +3644,7 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
     </div>
   </div>
 
+</div>
 <div id="emergency-sec">
   <!-- EMERGENCY GUIDE -->
   <div class="wa-divider">
