@@ -593,3 +593,4 @@
 - 2026-12-07 ホーム「Everyday Japanese Food」カードの写真をすき焼き→味噌ラーメン（culture/ramen の毒島みるく CC0・2019-11-20、サッポロラーメン味の時計台）に差し替え（images/home-cards/everyday-food.*、640×400の中央トリミング）。【未対応】Cloudflareパージ
 - 2026-12-07 ホーム Sample Itineraries の3カードを色分け（ユーザー選択A）：桃#ffd9c2／黄#fff3a8／薄紫#e2d4ff（<style id="plan-sky"> の nth-child ルール）。Checklistカードはピンクのまま。【未対応】Cloudflareパージ
 - 2026-12-07 ホーム Temple Stays（#stay-sec）の背景を矢絣から忍冬唐草（Gemini生成→反転2×2タイル images/stay-nindo.webp 1600px、1000px周期・スマホ640px、白25%ヴェール、地#fffdf2）に変更（ユーザー承認）。旧 stay-yagasuri.jpg は残置。【未対応】Cloudflareパージ
+- 2026-12-07 ホーム Temple Stays（#stay-sec）の宿カード6枚を色分け（ユーザー選択C）：白→パステルのグラデ＋同系色の3px枠（桃/黄/薄紫/ミント/水色/ピンク、枠は朱/黄/紫/緑/青/桃）。CSSは <style id="stay-teal"> 末尾の nth-child ルール。【未対応】Cloudflareパージ
