@@ -609,3 +609,4 @@
 - 2026-12-08 ホーム文化ハブカードのタイトルを「Tea, Flower Arranging & Kimono」に変更（旧：Tea, Ikebana & Etiquette。ikebanaが英語圏で通じにくく、Etiquetteをkimonoに）、説明文に flower arranging (ikebana)・kimono を追加。【未対応】Cloudflareパージ
 - 2026-12-08 文化ハブカードのタイトルを「Tea Ceremony, Flower Arranging & Kimono」に修正（Tea だけでは茶道と伝わらないため）。【未対応】Cloudflareパージ
 - 2026-12-08 Sacred Essentials（#ess-sec）：兎柄の上で見出しが読みにくいため、見出し（.section-head）とおすすめ商品ラベル（.wa-divider-mark）に白92%の下地を追加。【未対応】Cloudflareパージ
+- 2026-12-08 ホーム Temple Stays（#stay-sec）の導入文を3行に短縮し文字を16px→22px（太め・墨色）に拡大（ユーザー指示：小さくて長いと読まれない）。【未対応】Cloudflareパージ
