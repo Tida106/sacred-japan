@@ -604,3 +604,4 @@
 - 2026-12-08 ホーム Sacred Essentials の御朱印帳カード写真を、平等院で僧侶が筆で御朱印帳に書く写真（Chris Gladis CC BY 2.0、御朱印ガイドと同じ写真をトリミング）に差し替え（images/essentials/goshuin.webp）。PHOTO-CREDITS.csv追記済み。【未対応】Cloudflareパージ
 - 2026-12-08 ホーム Sacred Essentials のガイドブックカードの小見出しが英語（Japan Travel Guidebook）で他カードと不揃いだったため「神社仏閣ガイドブック」に統一
 - 2026-12-08 同カードのタイトルを「Japan Shrine & Temple Guidebooks」に変更（旧：サイト名のような Shrines & Temples of Japan）
+- 2026-12-08 ホーム Sacred Essentials の茶道セットカード写真を、抹茶2碗と和菓子（浜離宮、WorldContributor CC BY-SA 4.0、茶道ガイドと同じ写真をトリミング）に差し替え（images/essentials/tea.webp）。PHOTO-CREDITS.csv追記済み。【未対応】Cloudflareパージ
