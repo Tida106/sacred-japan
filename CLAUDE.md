@@ -630,3 +630,4 @@
 - 2026-12-09 festivals/：ボタン（.affil-btn 21px）・目次（.toc：見出し30px・項目23px・番号20px）・見出し下の日本語ラベル（.h2-jp 18px）をPCで拡大（ユーザー「やってみて実際に見ないとわからん」。試験継続、承認後に全記事へ）。【未対応】Cloudflareパージ
 - 2026-12-09 festivals/：日付・場所の帯（.festival-meta）をPCで20px（試験継続）。【未対応】Cloudflareパージ
 - 2026-12-09 festivals/：関連ガイドカード（.related-card：ラベル14px・タイトル28px・説明21px）をPCで拡大（試験継続）。【未対応】Cloudflareパージ
+- 2026-12-09 festivals/：残りの小さい文字も一括でPC拡大（tips見出し28/項目22・FAQ質問23/回答22・pull-quote25・closing24・関連見出し30・出典16・site-card21。写真クレジットは対象外）。試験継続。【未対応】Cloudflareパージ
