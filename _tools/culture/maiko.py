@@ -22,6 +22,10 @@ BYSA2=ext("https://creativecommons.org/licenses/by-sa/2.0/","CC BY-SA 2.0","maik
 def cm(q): return ext("https://commons.wikimedia.org/w/index.php?search="+q+"&title=Special:MediaSearch&type=image","Wikimedia Commons","maiko_src_commons")
 f_dance=pfig('two-maiko-dance','Two maiko dancing side by side in a tatami room that opens onto a green garden, the one on the left in a bright green kimono with grey pine patterns fading to white at the hem, the one on the right in a deep red kimono with water and autumn-leaf patterns, both with arms raised, flower hair ornaments and a long trailing obi','Two maiko dancing in a tatami room open to the garden (Commons file title: <em>Two young maiko in Seirai-in Temple</em>). Look at the long sleeves, the long dangling obi and the flower hair ornaments: these are the signs the list above describes.',f'Takaaki Kawai (posted on Flickr by Maiko &amp; Geiko), {BYSA2}, via {cm("Two+young+maiko+in+Seirai-in+Temple")} (resized)')
 
+f_fan=pfig('maiko-fan-dance','Two maiko in a tatami room, the one on the left in a green and black kimono holding out a red folding fan toward the other, who wears a deep red kimono with a green obi','Another moment from the same Seirai-in Temple session: one maiko offers an open red fan to the other. Fans are a basic prop of Kyoto dance, and watching how the sleeves and the long obi move with them is part of the pleasure of a stage performance.',f'Takaaki Kawai (posted on Flickr by Maiko &amp; Geiko), {BYSA2}, via {cm("Two+young+maiko+in+Seirai-in+Temple")} (resized)')
+f_hina=pfig('maiko-hina-back','A maiko seen from behind in a purple kimono with a gold obi, her hair in a high style with red and white ornaments, autumn maple leaves blurred in the background','A maiko seen from behind (Commons file title: <em>Gion Higashi maiko Hinayu in Seirai-in Temple</em>). The Commons description says her hairstyle is the <em>sakko</em>, the style worn just before a maiko becomes a geiko, with several tortoiseshell-looking ornaments, and that the nape shows three lines of bare skin. The photo is from 2018.',f'Kumi Yasukawa (posted on Flickr by Maiko &amp; Geiko), {BYSA2}, via {cm("Gion+Higashi+maiko+Hinayu+in+Seirai-in+Temple")} (resized)',mw=620)
+f_walk=pfig('maiko-walking','The lower half of two maiko walking away on a stone-paved street, in green and cream kimono with gold patterns and orange hems, wearing tall wooden sandals','Two maiko walking away on a paved street, seen from the waist down (Commons file title: <em>Walking Maiko</em>). The tall wooden sandals, long obi and trailing hems are all visible here. This is the view most visitors get, and it is a good reason to keep a respectful distance and not block the way.',f'rumpleteaser (Nagoya, Japan; posted on Flickr), {BY2}, via {cm("Walking+Maiko")} (resized)',mw=620)
+
 faqs = [
 ("What is the difference between a maiko and a geiko?",
  "A maiko is an apprentice and a geiko is a fully qualified professional. Sources agree on the visible signs: a maiko wears a red collar, long sleeves, a long trailing obi, tall wooden sandals and her own hair, while a geiko wears a white collar, a shorter obi, ordinary sandals and a wig. The change of collar from red to white is called <em>erikae</em>. Ages vary by source, but maiko are teenagers up to about twenty."),
@@ -86,6 +90,10 @@ main = f'''<main>
 
     {f_dance}
 
+    {f_fan}
+
+    {f_hina}
+
     <h2 id="path">From Girl to Geiko<span class="h2-jp">修業の道</span></h2>
     <p>Sources describe a training that runs through stages: a house trainee (<em>shikomi</em>), a probationary stage (<em>minarai</em>), then maiko for roughly two to six years, then geiko. There is no exam; the decision to promote is made within the house. Because the details are reported differently by different tours and sites, I give the shape of the path and not exact ages or years. If a number matters to you, ask the people you meet on a tour.</p>
 
@@ -110,6 +118,7 @@ main = f'''<main>
     </div>
 
     <h2 id="see">How to See Maiko Respectfully<span class="h2-jp">マナーと撮影ルール</span></h2>
+    {f_walk}
     <p>Gion's private roads have signs in several languages, and the city has reported fines of up to &yen;10,000 for photography there since 2019. The Kyoto prefecture's visitor leaflet also asks people not to stop, touch, follow or photograph maiko and geiko, and warns that pulling at their clothes can be a crime. So:</p>
     <ul>
       <li>Do not block a maiko's way or chase one for a photo.</li>
