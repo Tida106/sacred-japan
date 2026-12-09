@@ -694,6 +694,18 @@ main { max-width: 1100px; }
 #gf .cnt:empty{display:none;}
 #gf .cnt{margin-top:10px;font:14px 'EB Garamond',serif;color:var(--enshu);}
 @media(min-width:900px){#gf{position:sticky;top:64px;}}
+#gf .lab{font-size:17px!important;width:84px!important;letter-spacing:.14em!important;color:#d9a000!important;font-weight:700}
+#gf .row{margin-top:26px!important;gap:16px 14px!important}
+#gf .row>span:not(.lab){gap:14px 10px!important}
+#gf .chip,#gf .chip.on{color:#1a1416!important;background:linear-gradient(#fdf0f3,#fdf0f3) padding-box,linear-gradient(135deg,#ff6b7f 0%,#c4203c 35%,#e84860 55%,#a3122c 100%) border-box!important;}
+#gf #regs .chip,#gf #regs .chip.on{background:linear-gradient(#fdf0f3,#fdf0f3) padding-box,linear-gradient(135deg,#8fd0ff 0%,#2f7fd8 35%,#6cb4f5 55%,#1c58b0 100%) border-box!important;}
+#gf .chip.on:before{display:none}
+#gf .chip.on:after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='-7 -7 14 14'%3E%3Cpath d='M0-7C.6-2 2 -.6 7 0 2 .6 .6 2 0 7-.6 2-2 .6-7 0-2-.6-.6-2 0-7Z' fill='%23f0b800'/%3E%3C/svg%3E") center/contain no-repeat!important}
+#gf .chip{padding:8px 12px!important}#gf .row>span:not(.lab){gap:14px 8px!important}
+
+.region-label{font-size:17px!important;font-weight:700;letter-spacing:.14em!important;color:#d9a000!important;padding-bottom:8px!important;}
+@media(max-width:720px){#gf .lab{width:100%!important}}
+
 .hub-card.hide,.region-label.hide,.group-head.hide{display:none!important}
 </style><style id="nav-prominent">
 /* Nav B: wisteria-to-sakura gradient bar, white text, gold JP sub-labels (2026-12-06) */
