@@ -616,3 +616,4 @@
 - 2026-12-09 culture/maiko：写真3枚＋解説を追加（扇の舞 Takaaki Kawai CC BY-SA 2.0／雛優の後ろ姿 Kumi Yasukawa CC BY-SA 2.0・2018-11-23／歩く舞妓 rumpleteaser CC BY 2.0・2008-04-05）。計4枚。写真本体は12/6のアップロード内に既にあったのを見落としていた（教訓：「写真本体待ち」と書く前に uploads を必ず検索）。【写真本体なし（スクショのみ受領）】Fumitsuru＋舞妓（Kawai 2021）／仕込みさん（Conveyor belt sushi 2010）／都をどり（Joi Ito 2003）／南座（Tomomarusan 2007）／祇園の夜（Joli Rumi 2025）／祇園甲部歌舞練場（663highland 2017）。【未対応】Cloudflareパージ、インデックス登録
 - 2026-12-09 /guides/・/culture/ ハブの maiko カード写真を、雛優の後ろ姿（Kumi Yasukawa CC BY-SA 2.0、culture/maiko 掲載と同じ写真）に差し替え（images/hub/maiko.*、左上基準で人物を残すトリミング）。【未対応】Cloudflareパージ
 - 2026-12-09 ホーム文化ハブカードのタイトルを「Tea Ceremony, Flower Arranging, Maiko & Kimono」に変更し、説明文に maiko and geiko を追加。【未対応】Cloudflareパージ
+- 2026-12-09 ガイドハブ・文化ハブの tea-ceremony カード写真を、露地の茶室（旧）から茶碗を客に出す写真（KuboBella CC BY-SA 4.0、茶道ガイドの bowl-served と同じ写真、中央トリミング）に差し替え（images/hub/tea-ceremony.*）。【未対応】Cloudflareパージ
