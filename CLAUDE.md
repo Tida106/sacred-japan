@@ -631,3 +631,4 @@
 - 2026-12-09 festivals/：日付・場所の帯（.festival-meta）をPCで20px（試験継続）。【未対応】Cloudflareパージ
 - 2026-12-09 festivals/：関連ガイドカード（.related-card：ラベル14px・タイトル28px・説明21px）をPCで拡大（試験継続）。【未対応】Cloudflareパージ
 - 2026-12-09 festivals/：残りの小さい文字も一括でPC拡大（tips見出し28/項目22・FAQ質問23/回答22・pull-quote25・closing24・関連見出し30・出典16・site-card21。写真クレジットは対象外）。試験継続。【未対応】Cloudflareパージ
+- 2026-12-09 全ページのPC本文を拡大（festivals/の試験が承認されたため）：164ページの</head>直前に <style id="readable-desktop">（900px以上のみ：本文・リスト24px、目次、関連カード、FAQ、引用、結び等。クレジットは対象外）を追加。再ビルドで消える場合は `python3 _tools/readable_desktop.py`（冪等）を再実行。【未反映】個別CSSのページ：ホーム、castles／crafts／anime／regional-food／about の各ハブ（festivalsは対応済み）。スマホ幅は変更なし（anime/your-nameの390pxはみ出し19件は以前から）。【未対応】Cloudflareパージ（全体）
