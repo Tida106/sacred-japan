@@ -611,3 +611,4 @@
 - 2026-12-08 Sacred Essentials（#ess-sec）：兎柄の上で見出しが読みにくいため、見出し（.section-head）とおすすめ商品ラベル（.wa-divider-mark）に白92%の下地を追加。【未対応】Cloudflareパージ
 - 2026-12-08 ホーム Temple Stays（#stay-sec）の導入文を3行に短縮し文字を16px→22px（太め・墨色）に拡大（ユーザー指示：小さくて長いと読まれない）。【未対応】Cloudflareパージ
 - 2026-12-09 ホーム Notable Offerings の太宰府カードの写真を梅ヶ枝餅→青銅の牛（Immanuelle CC BY 4.0、太宰府ガイドと同じ写真、images/offerings/notable-dazaifu-ox.*）に差し替え、説明文も牛に。PHOTO-CREDITS.csv追記済み。【未対応】Cloudflareパージ
+- 2026-12-09 culture/unique-omamori：写真1枚＋ガイドハブのカード写真を追加（野球のお守り＝ホームベース型と球型、素盞嗚神社〈西宮市・甲子園〉。FlipTable CC BY-SA 3.0・2006-07-07、Commons説明に基づく。甲子園球場ではない。ユーザー指示で明るく補正：ホワイトバランス＋ガンマ0.55）。#designs節の冒頭段落の後。ハブのサムネイル（images/hub/unique-omamori.*）を「守」文字タイルから差し替え。【要確認】星条旗柄など他のお守り写真は未入手（見つかれば3枚構成にできる）。PHOTO-CREDITS.csv追記済み。ビルダー _tools/culture/unique_omamori.py。【未対応】Cloudflareパージ、インデックス登録（culture/unique-omamori/、/guides/）

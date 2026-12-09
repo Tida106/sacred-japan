@@ -99,6 +99,10 @@ main=f'''<main>
 {cards_w}
     <h2 id="designs">Unusual Designs<span class="h2-jp">個性的なお守り</span></h2>
     <p>These shrines have built charms around a local tree, an animal, a hobby or the neighborhood. Prices are as reported by {TO} where noted, and I could not see a date on that page, so check before you go.</p>
+    <figure style="margin:36px auto;max-width:760px;">
+      <picture><source srcset="/images/unique-omamori-koshien.webp" type="image/webp"><img src="/images/unique-omamori-koshien.jpg" alt="Two white silk charms on cords with red beads: one shaped like a baseball home plate with an orange crest and the characters 御守, the other a round baseball with brown stitching and the same characters in purple" loading="lazy" width="1200" height="900" style="width:100%;height:auto;border-radius:4px;display:block;"></picture>
+      <figcaption style="font-size:13px;color:var(--enshu);margin-top:10px;text-align:center;line-height:1.6;">Baseball-themed omamori from Susanoo Shrine in Koshien, Nishinomiya (Hyogo): one shaped like home plate, one like a baseball. The Commons description gives the shrine and place; the photo is from July 2006, so the designs on sale now may differ. Brightened for this page.<br>Photo: FlipTable, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/w/index.php?search=Omamori+Koshien+Shrine&amp;title=Special:MediaSearch&amp;type=image" target="_blank" rel="noopener">Wikimedia Commons</a> (resized, brightened)</figcaption>
+    </figure>
 {cards_q}
     <p style="font-size:14px;color:var(--enshu);">{ATT}'s information was current as of November 2025, so limited editions may have changed.</p>
 
