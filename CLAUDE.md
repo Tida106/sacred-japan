@@ -621,3 +621,4 @@
 - 2026-12-09 culture/maiko：残り5枚を追加し、手元のスクショ分は全て掲載（計9枚）。仕込み・芸妓・舞妓 Conveyor belt sushi CC BY 2.0・2010（#path末、提灯の『小田本』は「appears to read」）／都をどり Joi Ito CC BY 2.0・2003／祇園甲部歌舞練場 663highland CC BY-SA 4.0・2017／南座 Tomomarusan CC BY-SA 3.0・2007（GFDL併記でBY-SA 3.0採用、看板は平成19年と読める＝古い写真と明記）／祇園の夜 Joli Rumi CC BY-SA 4.0・2025-11（#see末、花見小路とは断定せず）。雛優の高解像度版は掲載済みの重複で不使用。【写真本体なし】Fumitsuru＋舞妓（Kawai 2021）のみ。ビルダー _tools/culture/maiko.py。PHOTO-CREDITS.csv追記済み。【未対応】Cloudflareパージ、インデックス登録
 - 2026-12-09 ガイドハブ・文化ハブの three-sacred-treasures カード写真を、伊勢の鳥居（旧）から素戔嗚と八岐大蛇の錦絵（Yoshitoshi、PD、三種の神器ガイドの #serpent と同じ絵、上下の黒帯を除いて中央トリミング）に差し替え（images/hub/three-sacred-treasures.*）。【未対応】Cloudflareパージ
 - 2026-12-09 ホーム #spots（地方から探す）：小さい見出し帯（BY REGION）を、大見出し『Find Guides by Region』＋説明文21px（地方を選ぶと神社・寺院・城のガイド一覧が開く旨）に変更。地図下の注記も21px・太字『▼ Click a colored button…』に。【未対応】Cloudflareパージ
+- 2026-12-09 ホーム #spots（Find Guides by Region）の見出しブロックを、Browse Allボタンと同じ明るい金グラデの額縁（白50%ヴェール・金枠・内側の白縁、文字は黒）に変更。【未対応】Cloudflareパージ
