@@ -3022,11 +3022,17 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
 #spots .rg-btn b{font-weight:500;display:block;}#spots .rg-btn i{font-style:normal;font-size:13px;opacity:.9;}
 #spots .rg-note{text-align:center;color:var(--enshu);font-family:'EB Garamond',serif;font-size:16px;margin:0 0 6px;}
 @media(max-width:700px){#spots .rg-grid{grid-template-columns:repeat(2,1fr);}}
+#spots .rg-head{text-align:center;max-width:760px;margin:0 auto 18px;}
+#spots .rg-head h2{font-family:'Cormorant Garamond','EB Garamond',serif;font-size:36px;font-weight:600;color:#2a1f2d;margin:0;line-height:1.2;}
+#spots .rg-head .rg-jp{display:block;font-size:17px;color:#b03a48;letter-spacing:.2em;margin:6px 0 12px;}
+#spots .rg-head p{font-family:'EB Garamond',serif;font-size:21px;line-height:1.6;color:#3b2f3a;margin:0;}
+#spots .rg-note{font-size:21px!important;font-weight:600;color:#2a1f2d!important;margin:8px 0 14px!important;}
+@media(max-width:700px){#spots .rg-head h2{font-size:28px;}#spots .rg-head p,#spots .rg-note{font-size:18px!important;}}
 </style>
 <section id="spots" class="region-sec">
-<div class="wa-divider"><div class="wa-divider-line"></div><div class="wa-divider-mark">地方から探す — BY REGION</div><div class="wa-divider-line"></div></div>
+<div class="rg-head"><h2>Find Guides by Region</h2><span class="rg-jp">地方から探す</span><p>Planning a trip to one area? Choose a region below. You will see every shrine, temple and castle guide for that area, with photos and visiting tips.</p></div>
 <div class="map-wrap"><picture><source srcset="images/japan-map.webp" type="image/webp"><img src="images/japan-map.png" alt="Japan regions map — color coded by area" style="max-width:650px;width:100%;height:auto;" loading="lazy"></picture></div>
-<p class="rg-note">Tap a region to see its shrine, temple and castle guides</p>
+<p class="rg-note">&#9660; Click a colored button to open that region's guides</p>
 <div class="rg-grid"><a class="rg-btn" href="/guides/#kanto" onclick="trackEvent('click','internal','home_map_region_kanto')" style="background:#e8928a;"><b>Kanto 関東</b><i>East</i></a><a class="rg-btn" href="/guides/#kansai" onclick="trackEvent('click','internal','home_map_region_kansai')" style="background:#8b5fa8;"><b>Kansai 関西</b><i>West</i></a><a class="rg-btn" href="/guides/#chubu" onclick="trackEvent('click','internal','home_map_region_chubu')" style="background:#c9a84c;"><b>Chubu 中部</b><i>Central</i></a><a class="rg-btn" href="/guides/#chugoku" onclick="trackEvent('click','internal','home_map_region_chugoku')" style="background:#6a9e6a;"><b>Chugoku 中国</b><i>W. Honshu</i></a><a class="rg-btn" href="/guides/#shikoku" onclick="trackEvent('click','internal','home_map_region_shikoku')" style="background:#a393c8;"><b>Shikoku 四国</b><i>S. Island</i></a><a class="rg-btn" href="/guides/#kyushu" onclick="trackEvent('click','internal','home_map_region_kyushu')" style="background:#e07840;"><b>Kyushu 九州</b><i>SW Island</i></a><a class="rg-btn" href="/guides/#tohoku" onclick="trackEvent('click','internal','home_map_region_tohoku')" style="background:#3a9e7e;"><b>Tohoku 東北</b><i>Northeast</i></a><a class="rg-btn" href="/guides/#hokkaido" onclick="trackEvent('click','internal','home_map_region_hokkaido')" style="background:#5bacd4;"><b>Hokkaido 北海道</b><i>North</i></a></div>
 </section>
 
