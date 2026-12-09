@@ -625,3 +625,4 @@
 - 2026-12-09 /guides/ ハブの絞り込み：Type が Culture／Food／Travel Tips のときは Region を無視し（Regionの行は薄く無効化）、カードが消えないよう修正。Type=All で地方を選んだ場合は従来どおり神社・寺院・城のみ該当。【未対応】Cloudflareパージ
 - 2026-12-09 culture/omamori-guide：漢字表の読み・意味を15px→20px（案B、サンプル承認済み。漢字は据え置き）、スマホは17px。【未対応】Cloudflareパージ
 - 2026-12-09 festivals/（祭りハブ）：PC本文22px・リスト22px（試験。仕上がり確認後に全記事へ展開予定）。【未対応】Cloudflareパージ
+- 2026-12-09 festivals/：冒頭段落（.opening、19px固定でarticle pより優先されていた）も22pxに。全記事展開時は .opening も同じ指定にすること（157ページが使用）。【未対応】Cloudflareパージ
