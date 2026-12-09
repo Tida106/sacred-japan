@@ -623,3 +623,4 @@
 - 2026-12-09 ホーム #spots（地方から探す）：小さい見出し帯（BY REGION）を、大見出し『Find Guides by Region』＋説明文21px（地方を選ぶと神社・寺院・城のガイド一覧が開く旨）に変更。地図下の注記も21px・太字『▼ Click a colored button…』に。【未対応】Cloudflareパージ
 - 2026-12-09 ホーム #spots（Find Guides by Region）の見出しブロックを、Browse Allボタンと同じ明るい金グラデの額縁（白50%ヴェール・金枠・内側の白縁、文字は黒）に変更。【未対応】Cloudflareパージ
 - 2026-12-09 /guides/ ハブの絞り込み：Type が Culture／Food／Travel Tips のときは Region を無視し（Regionの行は薄く無効化）、カードが消えないよう修正。Type=All で地方を選んだ場合は従来どおり神社・寺院・城のみ該当。【未対応】Cloudflareパージ
+- 2026-12-09 culture/omamori-guide：漢字表の読み・意味を15px→20px（案B、サンプル承認済み。漢字は据え置き）、スマホは17px。【未対応】Cloudflareパージ
