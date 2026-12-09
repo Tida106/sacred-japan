@@ -622,3 +622,4 @@
 - 2026-12-09 ガイドハブ・文化ハブの three-sacred-treasures カード写真を、伊勢の鳥居（旧）から素戔嗚と八岐大蛇の錦絵（Yoshitoshi、PD、三種の神器ガイドの #serpent と同じ絵、上下の黒帯を除いて中央トリミング）に差し替え（images/hub/three-sacred-treasures.*）。【未対応】Cloudflareパージ
 - 2026-12-09 ホーム #spots（地方から探す）：小さい見出し帯（BY REGION）を、大見出し『Find Guides by Region』＋説明文21px（地方を選ぶと神社・寺院・城のガイド一覧が開く旨）に変更。地図下の注記も21px・太字『▼ Click a colored button…』に。【未対応】Cloudflareパージ
 - 2026-12-09 ホーム #spots（Find Guides by Region）の見出しブロックを、Browse Allボタンと同じ明るい金グラデの額縁（白50%ヴェール・金枠・内側の白縁、文字は黒）に変更。【未対応】Cloudflareパージ
+- 2026-12-09 /guides/ ハブの絞り込み：Type が Culture／Food／Travel Tips のときは Region を無視し（Regionの行は薄く無効化）、カードが消えないよう修正。Type=All で地方を選んだ場合は従来どおり神社・寺院・城のみ該当。【未対応】Cloudflareパージ
