@@ -617,3 +617,4 @@
 - 2026-12-09 /guides/・/culture/ ハブの maiko カード写真を、雛優の後ろ姿（Kumi Yasukawa CC BY-SA 2.0、culture/maiko 掲載と同じ写真）に差し替え（images/hub/maiko.*、左上基準で人物を残すトリミング）。【未対応】Cloudflareパージ
 - 2026-12-09 ホーム文化ハブカードのタイトルを「Tea Ceremony, Flower Arranging, Maiko & Kimono」に変更し、説明文に maiko and geiko を追加。【未対応】Cloudflareパージ
 - 2026-12-09 ガイドハブ・文化ハブの tea-ceremony カード写真を、露地の茶室（旧）から茶碗を客に出す写真（KuboBella CC BY-SA 4.0、茶道ガイドの bowl-served と同じ写真、中央トリミング）に差し替え（images/hub/tea-ceremony.*）。【未対応】Cloudflareパージ
+- 2026-12-09 文化ハブの ninja カード写真を、伊賀の家（旧）から忍者ショーの演者（John Gillespie CC BY-SA 2.0・2012-05-17、忍者ガイドの performer と同じ写真、中央トリミング）に差し替え（images/hub/ninja.*。ガイドハブには ninja カードなし）。【未対応】Cloudflareパージ
