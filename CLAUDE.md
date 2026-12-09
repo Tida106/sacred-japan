@@ -628,3 +628,4 @@
 - 2026-12-09 festivals/：冒頭段落（.opening、19px固定でarticle pより優先されていた）も22pxに。全記事展開時は .opening も同じ指定にすること（157ページが使用）。【未対応】Cloudflareパージ
 - 2026-12-09 festivals/：本文・リスト・冒頭を22px→24pxに（ユーザー「もう少し大きく」。試験継続、承認後に全記事へ）。【未対応】Cloudflareパージ
 - 2026-12-09 festivals/：ボタン（.affil-btn 21px）・目次（.toc：見出し30px・項目23px・番号20px）・見出し下の日本語ラベル（.h2-jp 18px）をPCで拡大（ユーザー「やってみて実際に見ないとわからん」。試験継続、承認後に全記事へ）。【未対応】Cloudflareパージ
+- 2026-12-09 festivals/：日付・場所の帯（.festival-meta）をPCで20px（試験継続）。【未対応】Cloudflareパージ
