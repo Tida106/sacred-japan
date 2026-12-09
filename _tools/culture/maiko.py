@@ -26,6 +26,15 @@ f_fan=pfig('maiko-fan-dance','Two maiko in a tatami room, the one on the left in
 f_hina=pfig('maiko-hina-back','A maiko seen from behind in a purple kimono with a gold obi, her hair in a high style with red and white ornaments, autumn maple leaves blurred in the background','A maiko seen from behind (Commons file title: <em>Gion Higashi maiko Hinayu in Seirai-in Temple</em>). The Commons description says her hairstyle is the <em>sakko</em>, the style worn just before a maiko becomes a geiko, with several tortoiseshell-looking ornaments, and that the nape shows three lines of bare skin. The photo is from 2018.',f'Kumi Yasukawa (posted on Flickr by Maiko &amp; Geiko), {BYSA2}, via {cm("Gion+Higashi+maiko+Hinayu+in+Seirai-in+Temple")} (resized)',mw=620)
 f_walk=pfig('maiko-walking','The lower half of two maiko walking away on a stone-paved street, in green and cream kimono with gold patterns and orange hems, wearing tall wooden sandals','Two maiko walking away on a paved street, seen from the waist down (Commons file title: <em>Walking Maiko</em>). The tall wooden sandals, long obi and trailing hems are all visible here. This is the view most visitors get, and it is a good reason to keep a respectful distance and not block the way.',f'rumpleteaser (Nagoya, Japan; posted on Flickr), {BY2}, via {cm("Walking+Maiko")} (resized)',mw=620)
 
+BYSA3=ext("https://creativecommons.org/licenses/by-sa/3.0/","CC BY-SA 3.0","maiko_lic")
+BYSA4=ext("https://creativecommons.org/licenses/by-sa/4.0/","CC BY-SA 4.0","maiko_lic")
+BY2L=ext("https://creativecommons.org/licenses/by/2.0/","CC BY 2.0","maiko_lic")
+f_shikomi=pfig('geiko-maiko-shikomi','Two women in yellow and peach kimono at the wooden door of a teahouse in Kyoto with a red lantern, and a younger woman in a black top standing in the doorway','A geiko in a peach <em>irotomesode</em>, a maiko in a yellow <em>furisode</em> and, in the doorway, a <em>shikomi</em> in jeans and a black T-shirt (Commons file title: <em>Geisha, maiko, shikomi in Kyoto</em>; the identification follows the Commons description). It shows the stages from the list above side by side: the trainee in everyday clothes, the maiko in long sleeves, the geiko in a shorter-sleeved formal kimono. The red lantern appears to read Odamoto, which I take to be the house name.',f'Conveyor belt sushi (posted on Flickr), {BY2L}, 2010, via {cm("Geisha,+maiko,+shikomi+in+Kyoto")} (resized)',mw=520)
+f_miyako=pfig('miyako-odori','A wide stage hung with a canopy of pink cherry blossoms, with dozens of performers in blue, green and orange kimono and court dress holding fans, and a painted backdrop of mountains and a pagoda-roofed hall','The stage of the Miyako Odori, with its hanging cherry blossoms and rows of dancers holding fans (Commons file title: <em>Miyako Odori</em>). The photo is from 2003, so the staging in a given year will differ.',f'Joi Ito (posted on Flickr), {BY2L}, 2003, via {cm("Miyako+Odori")} (resized)',mw=900)
+f_kobu=pfig('kobu-kaburenjo','The pale brick Gion Kobu Kaburenjo theater with green tiled roofs, seen from the street under a blue sky with a long vapor trail','The Gion Kobu Kaburenjo (Commons file title: <em>Gion Kobu Kaburenjo, Kyoto</em>), the theater where the Miyako Odori is held according to the official site. It looks like a stately public building from the street, so it is easy to walk past. The photo is from 2017.',f'663highland, {BYSA4}, 2017, via {cm("Gion+Kobu+Kaburenjo+Kyoto")} (resized)')
+f_minami=pfig('minamiza','The Minamiza theater in Kyoto at dusk, a cream and gold building with a gabled roof, red paper lanterns marked with the character for south and a blue and white banner above the entrance','The Minami-za in Kyoto at dusk (Commons file title: <em>Minamiza Kyoto</em>). The banner shows a date in Heisei 19, which is 2007, so the photo is old; check how the theater looks now. This is the theater of the December <em>kaomise</em> kabuki festival mentioned above.',f'Tomomarusan, {BYSA3}, 2007, via {cm("Minamiza+Kyoto")} (resized)')
+f_ginight=pfig('gion-night','A wide street in Gion at night, lined with dark wooden teahouses with lit lanterns and lattice windows, with people walking and a sign with a blue arrow','A street in Gion after dark (Commons file title: <em>A view of Gion corner in Geisha district, Kyoto, Japan</em>), taken in November 2025. The paving and lamps are what you see on the public lanes; the wooden lattice fronts are the teahouses and houses where maiko and geiko work. I would keep to streets like this one, at a distance.',f'Joli Rumi, {BYSA4}, 2025, via {cm("A+view+of+Gion+corner+in+Geisha+district")} (resized)')
+
 faqs = [
 ("What is the difference between a maiko and a geiko?",
  "A maiko is an apprentice and a geiko is a fully qualified professional. Sources agree on the visible signs: a maiko wears a red collar, long sleeves, a long trailing obi, tall wooden sandals and her own hair, while a geiko wears a white collar, a shorter obi, ordinary sandals and a wig. The change of collar from red to white is called <em>erikae</em>. Ages vary by source, but maiko are teenagers up to about twenty."),
@@ -97,6 +106,8 @@ main = f'''<main>
     <h2 id="path">From Girl to Geiko<span class="h2-jp">修業の道</span></h2>
     <p>Sources describe a training that runs through stages: a house trainee (<em>shikomi</em>), a probationary stage (<em>minarai</em>), then maiko for roughly two to six years, then geiko. There is no exam; the decision to promote is made within the house. Because the details are reported differently by different tours and sites, I give the shape of the path and not exact ages or years. If a number matters to you, ask the people you meet on a tour.</p>
 
+    {f_shikomi}
+
     <h2 id="districts">Kyoto's Five Districts<span class="h2-jp">五花街</span></h2>
     <p>Maiko and geiko live and work in districts called <em>hanamachi</em> or <em>kagai</em>. Kyoto has five:</p>
     <ul>
@@ -107,7 +118,13 @@ main = f'''<main>
       <li><strong>Kamishichiken:</strong> the oldest, near the Kitano shrine.</li>
     </ul>
     <p>Each district has its own spring dance. The best known is the <strong>Miyako Odori</strong> of Gion Kobu, which the official site lists for 1 to 30 April 2027 at the Gion Kobu Kaburenjo theater, three shows a day at 12:30, 14:30 and 16:30. Ticket prices on the page are &yen;8,000 (with tea), &yen;7,000 and &yen;5,000, on sale from 10 am on 6 January 2027. See the {ext(MO,'official Miyako Odori page','maiko_src_miyako')} before you plan around it, since the site says details can change.</p>
+    {f_miyako}
+
+    {f_kobu}
+
     <p>If you are going to Kyoto in December instead, the <em>kaomise</em> kabuki festival at the Minami-za theater is a few minutes from Gion; see our {link('/culture/kabuki/','kabuki guide','maiko_to_kabuki')} for the dates and the film <em>Kokuho</em> that made kabuki famous again.</p>
+
+    {f_minami}
 
     <h2 id="film">Maiko Haaaan!!! The Film<span class="h2-jp">映画『舞妓Haaaan!!!』</span></h2>
     <p>For a lighter way into the subject, watch <em>Maiko Haaaan!!!</em> (舞妓Haaaan!!!). According to {ext(WH,'Wikipedia','maiko_src_wiki_film')}, it is a 2007 Japanese comedy released on 16 June 2007, directed by Nobuo Mizuta and running 120 minutes. Sadao Abe plays Kimihiko Onizuka, a salaryman at a food company who is obsessed with maiko; Shinichi Tsutsumi plays a baseball star he meets, and Kou Shibasaki plays Fujiko, the girlfriend who becomes a maiko. The title plays on the Kyoto way of saying &ldquo;san&rdquo; as &ldquo;haaan&rdquo;; as a guide, I would take it as a joke about the accent.</p>
@@ -126,6 +143,8 @@ main = f'''<main>
       <li>Walk the public streets such as Hanamikoji in the early evening, and keep your distance.</li>
       <li>For a photo, book an experience, or watch a stage performance such as the Miyako Odori.</li>
     </ul>
+
+    {f_ginight}
 
     <h2 id="try">Experiences You Can Book<span class="h2-jp">体験・ツアー</span></h2>
     <p>These are the types of experience I found listed. I have not tried them, so check each page for what is included, the language, the cancellation terms and recent reviews. Prices change.</p>

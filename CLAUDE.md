@@ -618,3 +618,4 @@
 - 2026-12-09 ホーム文化ハブカードのタイトルを「Tea Ceremony, Flower Arranging, Maiko & Kimono」に変更し、説明文に maiko and geiko を追加。【未対応】Cloudflareパージ
 - 2026-12-09 ガイドハブ・文化ハブの tea-ceremony カード写真を、露地の茶室（旧）から茶碗を客に出す写真（KuboBella CC BY-SA 4.0、茶道ガイドの bowl-served と同じ写真、中央トリミング）に差し替え（images/hub/tea-ceremony.*）。【未対応】Cloudflareパージ
 - 2026-12-09 文化ハブの ninja カード写真を、伊賀の家（旧）から忍者ショーの演者（John Gillespie CC BY-SA 2.0・2012-05-17、忍者ガイドの performer と同じ写真、中央トリミング）に差し替え（images/hub/ninja.*。ガイドハブには ninja カードなし）。【未対応】Cloudflareパージ
+- 2026-12-09 culture/maiko：残り5枚を追加し、手元のスクショ分は全て掲載（計9枚）。仕込み・芸妓・舞妓 Conveyor belt sushi CC BY 2.0・2010（#path末、提灯の『小田本』は「appears to read」）／都をどり Joi Ito CC BY 2.0・2003／祇園甲部歌舞練場 663highland CC BY-SA 4.0・2017／南座 Tomomarusan CC BY-SA 3.0・2007（GFDL併記でBY-SA 3.0採用、看板は平成19年と読める＝古い写真と明記）／祇園の夜 Joli Rumi CC BY-SA 4.0・2025-11（#see末、花見小路とは断定せず）。雛優の高解像度版は掲載済みの重複で不使用。【写真本体なし】Fumitsuru＋舞妓（Kawai 2021）のみ。ビルダー _tools/culture/maiko.py。PHOTO-CREDITS.csv追記済み。【未対応】Cloudflareパージ、インデックス登録
