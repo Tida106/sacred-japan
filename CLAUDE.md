@@ -642,3 +642,4 @@
 - 2026-12-10 ホーム：ニュースレターセクション（.newsletter-section、購読ボタンは配信サービス未接続で入力が送信されず、「Subscribed!」と表示するだけだった）と nlSignup() を削除（ユーザー指示）。CSSは残置。【未対応】Cloudflareパージ
 - 2026-12-10 ホーム Temple Stays：日光カード（2枚目、薄い黄）が背景のクリーム色と同化していたため、濃い黄（#fffbe0→#ffe14d）＋枠#d9a400に変更し、6枚すべての枠を4pxに（<style id="stay-teal">）。【未対応】Cloudflareパージ
 - 2026-12-10 ホーム Temple Stays（#stay-sec）の宿カード6枚の色を、隣り合うカードが同系色にならない配色に変更（ユーザーOK）：上段＝赤（#ffc9bd/#f0553c）・緑（#c9efae/#4aa51f）・紫（#dcc8ff/#8a4fd8）／下段＝青（#bfe0ff/#2f8fe0）・橙（#ffd59a/#e08a00）・ターコイズ（#b6ece6/#12a39a）、枠4px。背景のクリームに近い黄色は廃止（先の濃い黄の変更を置換）。教訓：デザイン変更はサンプル→OK後に反映。【未対応】Cloudflareパージ
+- 2026-12-10 ホーム神棚セクション（#kamidana-sec、<style id="kamidana-readable">）の上の帯と見出しを不透明の白＋濃い墨色・大きめ・ピンク枠に変更。festival-tenjin-real（天神祭の船渡御、festivals/・summer-festivals/で使用）を明るく補正（ガンマ0.62・彩度1.1、jpg/webp上書き）。【未対応】Cloudflareパージ
