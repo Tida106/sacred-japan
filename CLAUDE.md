@@ -639,3 +639,4 @@
 - 2026-12-10 ホーム Seasonal Guide 見出し（#season-sec）：柄に埋もれて見えなかったため、白93%の下地（角丸）＋英語見出しを墨色#3b2f3a・日本語サブを朱#c0392bに変更（<style id="season-head">、Visitor Etiquetteと同じ型）。【未対応】Cloudflareパージ
 - 2026-12-10 ホーム Seasonal Guide：「All year round」カードが半透明で読みにくいため不透明の白に（.season-wide）、文字を拡大・濃色化（ラベル17／タイトル30太字／説明21／ボタン19太字）。4季節カードの説明文も18px・濃色、日付ラベル17px（<style id="season-readable">）。【未対応】Cloudflareパージ
 - 2026-12-10 ホーム Seasonal Guide：「All year round」カードを上の4枚との間隔44pxに広げ、枠を4px（#e3a0b5）に太くした。【未対応】Cloudflareパージ
+- 2026-12-10 ホーム：ニュースレターセクション（.newsletter-section、購読ボタンは配信サービス未接続で入力が送信されず、「Subscribed!」と表示するだけだった）と nlSignup() を削除（ユーザー指示）。CSSは残置。【未対応】Cloudflareパージ

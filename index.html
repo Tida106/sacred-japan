@@ -3192,30 +3192,6 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
 
   </div><!-- /season-sec -->
 
-  <!-- NEWSLETTER -->
-  <div class="newsletter-section">
-    <div>
-      <div class="newsletter-label">無料ニュースレター — FREE NEWSLETTER</div>
-      <div class="newsletter-title">聖地巡礼の<br>旅へ</div>
-      <div class="newsletter-title-en">Your Guide to Sacred Japan</div>
-      <p class="newsletter-body">Join thousands of Japan lovers. Get seasonal shrine guides, hidden gem recommendations, and Japan travel tips — delivered to your inbox.</p>
-    </div>
-    <div>
-      <div class="newsletter-perks">
-        <div class="newsletter-perk">⛩ Monthly shrine &amp; temple spotlight</div>
-        <div class="newsletter-perk">🗓 Seasonal festival calendar</div>
-        <div class="newsletter-perk">📖 Goshuin collecting tips &amp; routes</div>
-        <div class="newsletter-perk">🎌 Hidden gems off the tourist trail</div>
-      </div>
-      <div class="newsletter-form">
-        <input class="newsletter-input" type="email" placeholder="your@email.com" id="nlEmail" autocomplete="email">
-        <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off">
-        <button class="newsletter-submit" onclick="nlSignup()">Subscribe Free →</button>
-        <div class="newsletter-note">No spam. Unsubscribe anytime. Your email stays private.</div>
-      </div>
-    </div>
-  </div>
-
 <div id="plan-sec">
   <!-- TRAVEL PLANNING GUIDE -->
   <div class="wa-divider">
@@ -4116,21 +4092,6 @@ function clearSearch() {
   document.getElementById('spotSearch').value = '';
   searchSpots('');
   document.getElementById('searchCount').textContent = '';
-}
-
-function nlSignup() {
-  var email = document.getElementById('nlEmail').value.trim();
-  if (!email || !email.includes('@')) {
-    alert('Please enter a valid email address.');
-    return;
-  }
-  // TODO: Connect to Mailchimp / ConvertKit / your email provider
-  // For now show confirmation
-  var btn = document.querySelector('.newsletter-submit');
-  btn.textContent = '✓ Subscribed! Check your inbox.';
-  btn.style.background = '#4a5e3a';
-  btn.disabled = true;
-  document.getElementById('nlEmail').value = '';
 }
 
 function shareSpot(el, platform) {
