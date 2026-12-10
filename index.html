@@ -2693,6 +2693,17 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
 #season-sec .section-h2{color:#3b2f3a!important}
 #season-sec .section-h2-jp{color:#c0392b!important}
 </style>
+<style id="season-readable">
+/* Seasonal Guide: opaque cards, darker + larger text (2026-12-10) */
+#season-sec .season-wide{background:#fff!important}
+#season-sec .season-wide .sw-label{font-size:17px!important;font-weight:700;color:#8a6a00!important}
+#season-sec .season-wide .sw-title{font-size:30px!important;font-weight:700!important;color:#1f1a24!important}
+#season-sec .season-wide .sw-desc{font-size:21px!important;color:#2a2230!important}
+#season-sec .season-wide .season-btn{font-size:19px!important;font-weight:700!important;color:#1f1a24!important}
+#season-sec .season-tip{color:#2a2230!important;font-size:18px!important;line-height:1.7!important}
+#season-sec .season-num{color:#8a7a86!important}
+#season-sec .season-name-jp{color:#3b2f3a!important;font-size:17px!important;font-weight:600}
+</style>
 </head>
 <body>
 
@@ -3169,11 +3180,11 @@ border-top:3px solid #fff;border-bottom:3px solid #fff;margin-bottom:56px}
         </div>
       </div>
     </div>
-    <div style="margin-top:16px;background:rgba(255,255,255,.75);border:1px solid #d9c3c3;padding:26px 30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:18px 48px;">
+    <div class="season-wide" style="margin-top:16px;background:#fff;border:1px solid #d9c3c3;padding:26px 30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:18px 48px;">
       <div style="flex:0 1 380px;min-width:0;">
-        <p style="font-family:'EB Garamond',serif;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--kin);margin:0 0 6px;">All year round</p>
-        <h3 style="font-family:'Shippori Mincho',serif;font-size:22px;font-weight:400;color:var(--kon);margin:0 0 6px;line-height:1.4;">Rituals and Sweets Through the Year</h3>
-        <p style="font-size:17px;line-height:1.7;color:var(--kon);margin:0;">Food and rituals, season by season.</p>
+        <p class="sw-label" style="font-family:'EB Garamond',serif;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--kin);margin:0 0 6px;">All year round</p>
+        <h3 style="font-family:'Shippori Mincho',serif;font-size:22px;font-weight:400;color:var(--kon);margin:0 0 6px;line-height:1.4;" class="sw-title">Rituals and Sweets Through the Year</h3>
+        <p class="sw-desc" style="font-size:17px;line-height:1.7;color:var(--kon);margin:0;">Food and rituals, season by season.</p>
       </div>
       <div style="display:flex;flex-direction:column;align-items:flex-start;gap:10px;"><a class="season-btn sc-peach" href="/guides/shrine-temple-sweets/" onclick="trackEvent('click','internal','home_season_sweets')">Shrine and temple sweets worth the detour</a><a class="season-btn sc-mauve" href="/guides/seasonal-traditions/" onclick="trackEvent('click','internal','home_season_all_traditions')">Seasonal rituals and the foods that go with them</a></div>
     </div>
