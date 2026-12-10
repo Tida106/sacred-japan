@@ -640,3 +640,4 @@
 - 2026-12-10 ホーム Seasonal Guide：「All year round」カードが半透明で読みにくいため不透明の白に（.season-wide）、文字を拡大・濃色化（ラベル17／タイトル30太字／説明21／ボタン19太字）。4季節カードの説明文も18px・濃色、日付ラベル17px（<style id="season-readable">）。【未対応】Cloudflareパージ
 - 2026-12-10 ホーム Seasonal Guide：「All year round」カードを上の4枚との間隔44pxに広げ、枠を4px（#e3a0b5）に太くした。【未対応】Cloudflareパージ
 - 2026-12-10 ホーム：ニュースレターセクション（.newsletter-section、購読ボタンは配信サービス未接続で入力が送信されず、「Subscribed!」と表示するだけだった）と nlSignup() を削除（ユーザー指示）。CSSは残置。【未対応】Cloudflareパージ
+- 2026-12-10 ホーム Temple Stays：日光カード（2枚目、薄い黄）が背景のクリーム色と同化していたため、濃い黄（#fffbe0→#ffe14d）＋枠#d9a400に変更し、6枚すべての枠を4pxに（<style id="stay-teal">）。【未対応】Cloudflareパージ
