@@ -810,6 +810,12 @@ footer a{color:#8a2f5e!important;font-weight:700!important}
 footer a:hover{color:#d6336c!important}
 footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50%,#f5b400 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;filter:drop-shadow(0 1px 1px rgba(110,50,60,.45))}
 </style>
+<style id="gf-regions">
+#gf #regs .chip.rg{display:flex!important;flex-direction:column;align-items:center;gap:2px;width:80px;padding:5px 3px 4px!important;font-size:13.5px!important;line-height:1.2}
+#gf #regs .chip.rg img{width:70px;height:auto;display:block}
+#gf #regs .chip:not(.rg){display:flex;align-items:center;justify-content:center;width:50px}
+#gf #regs{gap:8px!important}
+</style>
 </head>
 <body>
 
@@ -1981,7 +1987,7 @@ cards.forEach(function(c){c.dataset.txt=(c.textContent+' '+(c.getAttribute('data
 var S={cat:'All',reg:'All',q:''},qi=document.getElementById('q');
 qi.placeholder='Search '+cards.length+' guides \u2014 try \u201ccastle\u201d, \u201cKyoto\u201d, \u201cramen\u201d\u2026';
 function ev(l){try{trackEvent('click','guides_filter',l);}catch(e){}}
-function mk(id,arr,key){var el=document.getElementById(id);arr.forEach(function(a){var b=document.createElement('button');b.type='button';b.className='chip'+(a==='All'?' on':'');b.textContent=a;b.onclick=function(){S[key]=a;[].forEach.call(el.children,function(x){x.classList.toggle('on',x===b)});ev(key+'_'+a);run();};el.appendChild(b);});}
+function mk(id,arr,key){var el=document.getElementById(id);arr.forEach(function(a){var b=document.createElement('button');b.type='button';b.className='chip'+(a==='All'?' on':'');if(id==='regs'&&a!=='All'){var im=document.createElement('img');im.src='/images/regions/'+a.toLowerCase()+'.webp';im.alt='';im.width=80;im.height=46;im.loading='lazy';b.appendChild(im);b.className+=' rg';}b.appendChild(document.createTextNode(a));b.onclick=function(){S[key]=a;[].forEach.call(el.children,function(x){x.classList.toggle('on',x===b)});ev(key+'_'+a);run();};el.appendChild(b);});}
 mk('cats',CATS,'cat');mk('regs',REG,'reg');
 var tm;qi.oninput=function(){S.q=this.value.toLowerCase().trim();run();clearTimeout(tm);if(S.q)tm=setTimeout(function(){ev('search_'+S.q);},1200);};
 function run(){var n=0;var rr=document.getElementById('regs'),rw=rr&&rr.parentNode;if(rw){var d=(S.cat==='Culture'||S.cat==='Food'||S.cat==='Travel Tips');rw.style.opacity=d?'.35':'';rw.style.pointerEvents=d?'none':'';}cards.forEach(function(c){var np=(S.cat==='Culture'||S.cat==='Food'||S.cat==='Travel Tips');var ok=(S.cat==='All'||c.dataset.cat===S.cat)&&(np||S.reg==='All'||c.dataset.reg===S.reg)&&(!S.q||c.dataset.txt.indexOf(S.q)>-1);c.classList.toggle('hide',!ok);if(ok)n++;});
