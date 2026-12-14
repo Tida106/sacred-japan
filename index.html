@@ -2974,13 +2974,13 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
              ['food2-1','food2-2','food2-3','food2-4','food2-5','food2-6'],
              ['inuyama','hikone','osaka','okayama','hirosaki','kanazawa']];
    var cells=[].slice.call(box.querySelectorAll('.hc-cell')),cur=0,timer=null,ready=[true,false,false,false,false,false,false];
-   function load(k){SETS[k].forEach(function(n,i){var p=new Image();p.src='images/hero-collage/'+n+'.webp';});
-     var left=SETS[k].length;SETS[k].forEach(function(n){var p=new Image();p.onload=p.onerror=function(){if(--left===0)ready[k]=true;};p.src='images/hero-collage/'+n+'.webp';});}
+   function load(k){SETS[k].forEach(function(n,i){var p=new Image();p.src='images/hero-collage/'+n+'.webp'+(/^arts-[26]$/.test(n)?'?v=2':'');});
+     var left=SETS[k].length;SETS[k].forEach(function(n){var p=new Image();p.onload=p.onerror=function(){if(--left===0)ready[k]=true;};p.src='images/hero-collage/'+n+'.webp'+(/^arts-[26]$/.test(n)?'?v=2':'');});}
    function swap(){
      var nx=(cur+1)%SETS.length;if(!ready[nx])return;
      cells.forEach(function(c,i){
        var n=SETS[nx][i],old=c.querySelector('img');
-       var im=new Image();im.width=560;im.height=408;im.alt=ALT[n];im.src='images/hero-collage/'+n+'.webp';im.style.cssText='position:absolute;inset:0;opacity:0';
+       var im=new Image();im.width=560;im.height=408;im.alt=ALT[n];im.src='images/hero-collage/'+n+'.webp'+(/^arts-[26]$/.test(n)?'?v=2':'');im.style.cssText='position:absolute;inset:0;opacity:0';
        c.appendChild(im);
        requestAnimationFrame(function(){requestAnimationFrame(function(){im.style.opacity=1;if(old)old.style.opacity=0;});});
        setTimeout(function(){if(old&&old.parentNode)old.parentNode.removeChild(old);},1000);
