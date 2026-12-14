@@ -688,3 +688,4 @@
 - 2026-12-14 ホーム季節ガイドの枠を10px→7pxに（4枚＋All year round、ユーザー指示）。飾り枠の太さは7pxが基準
 - 2026-12-14 ホーム旅行計画カードを薄いクリームピンク#fff1ecに。濃い赤の四角ボタン（Read the Full Guide／About the author／Return to Sacred Japan）を立体の白×エメラルド（.jade-btn、<style id="jade-btn">、矢印なし）に統一（ユーザー選択C、サンプル承認後）
 - 2026-12-14 ホームのモデルコース3枚：Day表記を1日ずつ改行し左端をそろえた（.itin-days、<style id="itin-days">、ユーザー指示）。締めの文は区切り線の下
+- 2026-12-14 ホーム神棚セクション：レイアウトA（文字3：写真2、PC本文26px、枠7pxエメラルド#00ad84）。解説動画も#kamidana-sec内に入れて松柄の背景を続け、白下敷き＋同じ枠（<style id="kamidana-a">、サンプル承認後）
