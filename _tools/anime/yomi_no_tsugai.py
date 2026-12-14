@@ -86,23 +86,35 @@ def fig(k,hero=False):
 '''
 TD='padding:10px 12px;border:1px solid #d9c9cd;vertical-align:top;'
 TH='padding:10px 12px;border:1px solid #d9c9cd;background:#f6e3e8;text-align:left;'
-rows=[
-("Left and Right","Guardian statues, komainu","The series shows them as stone statues at the village entrance"),
-("Oshira (Oshirasama)","Oshirasama of northern Japan","Same name; a woman and a horse in both"),
-("Namomihagi","Namahage of Oga, Akita","Name and idea; read by Japanese media as Namahage"),
-("Magatsuhi","Magatsuhi, kami of misfortune in the Kojiki","Same name"),
-("Tenaga-Ashinaga","The long-armed and long-legged yokai","Same name"),
-("Yamanokami","The mountain deity of folk belief","Same name"),
-("Zashiki-warashi","The house child spirit","Same name"),
-("Gozu and Mezu","Ox-head and horse-head guards of Buddhist hell","Same name"),
-("Fujin and Raijin","Wind and thunder gods","Same name"),
-("Kin'u Gyokuto","The golden crow of the sun and jade rabbit of the moon","Same name, an idea from China"),
-("Hyakki Yagyo","The night parade of a hundred demons","Same name"),
-("Zenko Koro","The saying about a tiger at the front gate and a wolf at the back","An idiom, not a yokai"),
+def more(a,t): return f' <a class="inline-link" href="#{a}">{t}</a>'
+GLOSS=[
+('Gods and guardians',[
+ ('Left and Right','左右様 (Sayu-sama)','Sayu is simply "left and right". They start as stone guardians like the komainu at a shrine gate.'+more('guardians','More on komainu')),
+ ('Oshirasama','オシラサマ','A household god of northern Japan, born from the sad tale of a girl and her horse.'+more('oshira','Read the legend')),
+ ('Magatsuhi','マガツヒ','Kami of misfortune in the Kojiki, born when Izanagi washed off the dirt of the underworld.'+more('magatsuhi','Read the myth')),
+ ('Yamanokami','ヤマノカミ, "god of the mountain"','In farming villages the mountain god was often said to come down in spring to watch over the rice fields, then go back up in autumn.'),
+ ('Zashiki-warashi','ザシキワラシ, "child of the tatami room"','A child spirit of northern Japan. A house it lives in prospers, and one it leaves declines.'),
+ ('Fujin and Raijin','風神雷神, "wind god, thunder god"','The pair with a bag of winds and a ring of drums. You can meet them at the Kaminarimon gate of <a class="inline-link" href="/guides/sensoji/">Senso-ji</a> in Tokyo.'),
+ ('Gozu and Mezu','牛頭馬頭, "ox-head, horse-head"','Jailers of the Buddhist hells, one with the head of an ox and one with the head of a horse.'),
+]),
+('Folk tales and yokai',[
+ ('Namomihagi','なもみはぎ','The idea behind the Namahage: visitors who peel away laziness at New Year.'+more('namahage','Meet the Namahage')),
+ ('Tenaga-Ashinaga','手長足長, "long arms, long legs"','A pair who combine one reach with the other.'+more('yokai','Read the legend')),
+ ('Kori Henge','狐狸変化, "shape-shifting fox and tanuki"','Folk tales make the fox and the tanuki Japan\'s great tricksters. A saying gives the fox seven disguises and the tanuki eight.'),
+ ('Hyakki Yagyo','百鬼夜行, "night parade of a hundred demons"','Medieval tales warn of demons marching through the streets of Kyoto at night. Picture scrolls made the parade famous.'),
+]),
+('Fables, sayings and ideas',[
+ ('Usagi to Kame','兎と亀, "the rabbit and the turtle"','This one is Aesop\'s fable of the hare and the tortoise, not a Japanese tale. Japanese children know it well from a song.'),
+ ('Zenko Koro','前虎後狼, "tiger in front, wolf behind"','A saying of Chinese origin: you chase the tiger from the front gate, and a wolf comes in at the back. It means one trouble after another.'),
+ ('Kin\'u Gyokuto','金烏玉兎, "golden crow, jade rabbit"','Old poetic names for the sun and the moon, from the Chinese idea of a crow living in the sun and a rabbit in the moon.'),
+ ('In\'yo','陰陽, "yin and yang"','The Chinese idea of dark and light as two halves of one whole. In Japan it grew into Onmyodo, the art of court diviners such as <a class="inline-link" href="/shrines/seimei-shrine/">Abe no Seimei</a>.'),
+ ('Enma-cho','閻魔帳, "King Enma\'s ledger"','Enma, judge of the dead, records each life in a book. In everyday Japanese the word can also mean a teacher\'s notebook of marks.'),
+ ('Kairo Doketsu','偕老同穴, "grow old together, share one grave"','A wish for a lasting marriage taken from an ancient Chinese poetry classic. It is also the Japanese name of a glass sponge in which a pair of shrimp live.'),
+]),
 ]
-table=('<div style="overflow-x:auto;margin:20px 0;"><table style="border-collapse:collapse;width:100%;min-width:620px;font-size:16px;line-height:1.6;"><thead><tr>'
- +''.join(f'<th style="{TH}">{c}</th>' for c in ['In the series','In Japanese tradition','How they connect'])+'</tr></thead><tbody>'
- +''.join('<tr>'+''.join(f'<td style="{TD}">{c}</td>' for c in r)+'</tr>' for r in rows)+'</tbody></table></div>')
+table=''
+for g,items in GLOSS:
+    table+=f'    <h3>{g}</h3>\n    <ul>\n'+''.join(f'      <li style="margin-bottom:14px;"><strong>{n}</strong> <span lang="ja">{j}</span><br>{t}</li>\n' for n,j,t in items)+'    </ul>\n'
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
           <div class="related-card-label">{label}</div>
@@ -110,7 +122,7 @@ def card(href,label,title,desc):
           <div class="related-card-desc">{desc}</div>
         </a>
 '''
-toc=[('opening','Introduction'),('yomi','Yomi: The Land in the Title'),('list','The Tsugai and Their Names'),('guardians','Left and Right'),('oshira','Oshirasama and Tono'),('namahage','Namomihagi and the Namahage'),('magatsuhi','Magatsuhi'),('yokai','Tenaga-Ashinaga and Other Yokai'),('visit','Places to Visit'),('faq','FAQ')]
+toc=[('opening','Introduction'),('tsugai','What Tsugai Means'),('yomi','Yomi: The Land in the Title'),('list','The Tsugai and Their Names'),('guardians','Left and Right'),('oshira','Oshirasama and Tono'),('namahage','Namomihagi and the Namahage'),('magatsuhi','Magatsuhi'),('yokai','Tenaga-Ashinaga and Other Yokai'),('visit','Places to Visit'),('faq','FAQ')]
 main=f'''<!-- ── MAIN ── -->
 <main>
 {fig('komainu',True)}
@@ -133,12 +145,15 @@ main=f'''<!-- ── MAIN ── -->
       </ul>
     </div>
 
+    <h2 id="tsugai">What Does "Tsugai" Mean?</h2>
+    <p><em>Tsugai</em> (<span lang="ja">番</span>) means a pair that belongs together, most often a male and female animal, such as a pair of birds. The same word is used for a joint where two parts meet, and it survives in <em>chotsugai</em> (<span lang="ja">蝶番</span>), a hinge, literally a "butterfly joint". So <em>Yomi no Tsugai</em> is something like "pairs of the underworld". In the story, every Tsugai comes in two.</p>
+
     <h2 id="yomi">Yomi: The Land in the Title</h2>
     <p>In the oldest Japanese chronicles, <em>Yomi</em> is the land of the dead. The goddess Izanami dies after giving birth to the fire god, and her husband Izanagi goes down to bring her back. He breaks his promise not to look, flees from what he sees, and seals the slope between the two worlds with a great rock. It is a story about a pair that is split apart, which is worth remembering when you watch a series about pairs and a brother and sister kept apart. That link is my own reading.</p>
 {fig('izanagi')}    <p>For the full story, see my <a class="inline-link" href="/culture/japanese-mythology/">Japanese mythology guide</a>.</p>
 
     <h2 id="list">The Tsugai and Their Names</h2>
-    <p>Here are the names with a tradition behind them. "Same name" means just that: the character in the series can look and behave very differently.</p>
+    <p>Here is where the names come from, in short. These explain the tradition behind each name; the Tsugai in the series can look and behave very differently. Not every one is Japanese in origin, and names such as Gabriel come from outside these traditions altogether.</p>
 {table}
 
     <h2 id="guardians">Left and Right: The Guardians at the Entrance</h2>
