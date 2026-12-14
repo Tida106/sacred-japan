@@ -686,3 +686,4 @@
 - 2026-12-14 ホームの見出し10か所（.section-head）：元のB案「赤グラデのリボン型（両端が燕尾）＋白文字」に変更（<style id="head-frame">、サンプル承認後）。文字は全見出し共通でPC 32/17px・スマホ24/13px（英語の下に日本語の2段）
 - 2026-12-14 ホーム#aboutの右のエメラルド枠を、左の6ボックスと同じ太さ（7px・角飾り22×7px）に変更（ユーザー指示）。<style id="about-frame">
 - 2026-12-14 ホーム季節ガイドの枠を10px→7pxに（4枚＋All year round、ユーザー指示）。飾り枠の太さは7pxが基準
+- 2026-12-14 ホーム旅行計画カードを薄いクリームピンク#fff1ecに。濃い赤の四角ボタン（Read the Full Guide／About the author／Return to Sacred Japan）を立体の白×エメラルド（.jade-btn、<style id="jade-btn">、矢印なし）に統一（ユーザー選択C、サンプル承認後）

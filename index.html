@@ -2537,7 +2537,7 @@ padding-top:56px!important;padding-bottom:48px!important;}
 #plan-sec .section-h2-jp{color:#fff!important;opacity:.95}
 #plan-sec #planning{background:linear-gradient(#d8506f,#b93358)!important;border:3px solid #fff;box-shadow:0 8px 22px rgba(160,60,90,.2)}
 #plan-sec #itinerary{background:linear-gradient(#3aa07a,#237d5c)!important;border:3px solid #fff;box-shadow:0 8px 22px rgba(30,110,80,.2)}
-#plan-sec #planning+.etiquette-section .etiquette-card{background:#f7c9d6!important;box-shadow:0 8px 22px rgba(160,60,90,.2);border-color:#fff!important}
+#plan-sec #planning+.etiquette-section .etiquette-card{background:#fff1ec!important;box-shadow:0 8px 22px rgba(160,60,90,.2);border-color:#fff!important}
 #plan-sec #itinerary+.etiquette-section .etiquette-grid{gap:14px!important;background:none!important}
 #plan-sec #itinerary+.etiquette-section .etiquette-card{background:#c9efdc!important;box-shadow:0 8px 22px rgba(30,110,80,.2);border:3px solid #fff!important}
 #plan-sec #itinerary+.etiquette-section .etiquette-card:nth-child(1){background:#ffd9c2!important;box-shadow:0 8px 22px rgba(220,110,60,.25)}
@@ -2775,6 +2775,11 @@ main{padding-bottom:0!important}
 #stay-sec .book-box>div:first-child>div:nth-child(2){font-size:24px!important;font-weight:700}
 #stay-sec .book-box>div:last-child{flex:1;justify-content:center;align-items:center;padding:28px}
 @media(max-width:1000px){#stay-sec .book-box{flex-direction:column;flex-wrap:nowrap!important}#stay-sec .book-box>div:first-child{padding:22px 18px;text-align:center}#stay-sec .book-box>div:last-child{padding:22px 16px}}
+</style>
+<style id="jade-btn">
+html body .jade-btn.jade-btn.jade-btn{display:inline-block!important;margin:16px 0 8px!important;padding:13px 38px!important;background:#fff!important;color:#00664f!important;border:4px solid #00ad84!important;border-radius:12px!important;box-shadow:0 6px 0 #00ad84!important;font-family:'EB Garamond',serif!important;font-size:19px!important;font-weight:700!important;letter-spacing:.5px!important;text-transform:none!important;text-decoration:none!important;cursor:pointer}
+html body .jade-btn.jade-btn.jade-btn:hover{background:#e6fbf4!important}
+html body .jade-btn.jade-btn.jade-btn:active{transform:translateY(4px);box-shadow:0 2px 0 #00ad84!important}
 </style>
 </head>
 <body>
@@ -3060,7 +3065,7 @@ main{padding-bottom:0!important}
    <div style="font-family:'Noto Serif JP',serif;font-size:14px;letter-spacing:3px;color:#9b2335;margin-bottom:10px;">全国通訳案内士 — GOVERNMENT-LICENSED GUIDE</div>
    <h1 style="font-family:'Cormorant Garamond','EB Garamond',serif;font-size:34px;font-weight:500;color:#1a1a1a;margin:0 0 14px;line-height:1.25;">All articles are written by a Licensed National Tour Guide</h1>
    <p style="font-size:17px;line-height:1.85;color:#333;margin:0 0 18px;">Sacred Japan is run by a Japanese national certified by the government as a <strong>National Government Licensed Guide Interpreter (English)</strong>, specializing in art and culture. Every guide here is written to carry the depth and context a guidebook can't.</p>
-   <a href="/about/" onclick="trackEvent('click','internal','home_teaser_to_about')" style="display:inline-block;padding:12px 26px;background:#9b2335;color:#fff;text-decoration:none;font-size:14px;letter-spacing:2px;text-transform:uppercase;border-radius:2px;">About the author →</a>
+   <a href="/about/" onclick="trackEvent('click','internal','home_teaser_to_about')" class="jade-btn">About the author</a>
    </div>
   </div>
   <div style="background:#fdf0f3;border-radius:6px;padding:20px 24px;align-self:stretch;display:flex;flex-direction:column;">
@@ -3291,7 +3296,7 @@ main{padding-bottom:0!important}
         <div class="etiquette-title">Japan Travel Planning: The 2026 Checklist</div>
         <span class="etiquette-title-jp">日本旅行の計画ガイド</span>
         <p class="etiquette-body">How many days to plan, when to go, visa basics, IC cards, and two time-sensitive 2026 changes — the October JR Pass price increase and the November tax-free shopping reform. Everything to settle before you book, in one guide.</p>
-        <a href="/guides/japan-travel-planning/" onclick="trackEvent('click','internal','home_planning_to_fullguide')" style="display:inline-block;margin-top:12px;padding:8px 16px;background:var(--beni);color:#fff;text-decoration:none;font-family:'EB Garamond',serif;font-size:13px;letter-spacing:1px;border-radius:2px;">Read the Full Guide →</a>
+        <a href="/guides/japan-travel-planning/" onclick="trackEvent('click','internal','home_planning_to_fullguide')" class="jade-btn">Read the Full Guide</a>
       </div>
     </div>
   </div>
@@ -3912,7 +3917,7 @@ main{padding-bottom:0!important}
     <h2 style="font-family:'Shippori Mincho',serif;font-size:36px;font-weight:400;margin-bottom:8px;">404</h2>
     <div style="font-family:'Noto Serif JP',serif;font-size:12px;letter-spacing:4px;color:var(--enshu);margin-bottom:24px;">PAGE NOT FOUND — ページが見つかりません</div>
     <p style="max-width:400px;margin:0 auto 32px;color:var(--enshu);">The page you are looking for has wandered off the path, like a pilgrim lost between torii gates.</p>
-    <button onclick="showMain()" style="padding:14px 32px;background:var(--beni);color:#fff;border:none;font-family:'EB Garamond',serif;font-size:15px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;border-radius:2px;">Return to Sacred Japan →</button>
+    <button onclick="showMain()" class="jade-btn">Return to Sacred Japan</button>
   </div>
 </div>
 
