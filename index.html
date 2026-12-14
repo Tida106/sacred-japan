@@ -2771,9 +2771,12 @@ main{padding-bottom:0!important}
 #season-sec .season-wide{border:10px solid #9b30ff!important;border-radius:14px!important;box-shadow:0 10px 24px rgba(90,40,30,.24)}
 </style>
 <style id="book-frame">
-#stay-sec .book-box{position:relative;justify-content:center!important;margin-top:56px!important;padding-top:40px!important;border:10px solid #e0103f!important;border-radius:16px!important;box-shadow:0 8px 24px rgba(0,0,0,.18)!important}
-#stay-sec .book-box>div:first-child>div:first-child{position:absolute;top:-30px;left:50%;transform:translateX(-50%);margin:0!important;padding:8px 40px;border-radius:30px;background:#e0103f;color:#fff!important;font-size:20px!important;font-weight:700;white-space:nowrap}
-@media(max-width:640px){#stay-sec .book-box{gap:20px!important;padding:36px 16px 20px!important;border-width:8px!important;text-align:center}#stay-sec .book-box>div:last-child{justify-content:center}}
+#stay-sec .book-box{margin-top:32px!important;padding:0!important;gap:0!important;align-items:stretch!important;overflow:hidden;border:6px solid #e0103f!important;border-radius:16px!important;box-shadow:0 8px 24px rgba(0,0,0,.18)!important}
+#stay-sec .book-box>div:first-child{display:flex;flex-direction:column;justify-content:center;padding:28px 40px;background:linear-gradient(135deg,#ff4d6d,#e0103f 55%,#c4002f)}
+#stay-sec .book-box>div:first-child>div{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+#stay-sec .book-box>div:first-child>div:nth-child(2){font-size:24px!important;font-weight:700}
+#stay-sec .book-box>div:last-child{flex:1;justify-content:center;align-items:center;padding:28px}
+@media(max-width:1000px){#stay-sec .book-box{flex-direction:column;flex-wrap:nowrap!important}#stay-sec .book-box>div:first-child{padding:22px 18px;text-align:center}#stay-sec .book-box>div:last-child{padding:22px 16px}}
 </style>
 </head>
 <body>
