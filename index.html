@@ -2855,8 +2855,8 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
 
 <!-- HERO -->
 <section class="hero">
-<div class="hero-collage" id="heroCollage"><img src="images/hero-collage/kiyomizu.webp" width="560" height="408" alt="Kiyomizu-dera in autumn" fetchpriority="high" loading="eager" decoding="async"><img src="images/hero-collage/himeji.webp" width="560" height="408" alt="Himeji Castle behind cherry blossoms" loading="eager" decoding="async"><img src="images/hero-collage/itsukushima.webp" width="560" height="408" alt="Itsukushima Shrine torii at low tide" loading="eager" decoding="async"><img src="images/hero-collage/nikko.webp" width="560" height="408" alt="Yomeimon gate at Nikko Toshogu" loading="eager" decoding="async"><img src="images/hero-collage/fushimi.webp" width="560" height="408" alt="Torii gate at Fushimi Inari under autumn maples" loading="eager" decoding="async"><img src="images/hero-collage/kinkakuji.webp" width="560" height="408" alt="Kinkaku-ji Golden Pavilion in autumn" loading="eager" decoding="async"></div>
-<p class="hero-collage-credit">Photos: Wikimedia Commons contributors, CC BY / CC BY-SA / CC0 — credits on each guide page.</p>
+<div class="hero-collage" id="heroCollage"><img src="images/hero-collage/kiyomizu.webp?v=3" width="560" height="408" alt="Kiyomizu-dera in autumn" fetchpriority="high" loading="eager" decoding="async"><img src="images/hero-collage/himeji.webp?v=3" width="560" height="408" alt="Himeji Castle behind cherry blossoms" loading="eager" decoding="async"><img src="images/hero-collage/itsukushima.webp?v=3" width="560" height="408" alt="Itsukushima Shrine torii at low tide" loading="eager" decoding="async"><img src="images/hero-collage/nikko.webp?v=3" width="560" height="408" alt="Yomeimon gate at Nikko Toshogu" loading="eager" decoding="async"><img src="images/hero-collage/fushimi.webp?v=3" width="560" height="408" alt="Torii gate at Fushimi Inari under autumn maples" loading="eager" decoding="async"><img src="images/hero-collage/kinkakuji.webp?v=3" width="560" height="408" alt="Kinkaku-ji Golden Pavilion in autumn" loading="eager" decoding="async"></div>
+<p class="hero-collage-credit">Photos: Wikimedia Commons contributors, CC BY / CC BY-SA / CC0, brightness adjusted — credits on each guide page.</p>
 <div class="hero-light-sweep"></div>
 <div class="hero-petals" id="heroPetals"></div>
 
@@ -2974,13 +2974,13 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
              ['food2-1','food2-2','food2-3','food2-4','food2-5','food2-6'],
              ['inuyama','hikone','osaka','okayama','hirosaki','kanazawa']];
    var cells=[].slice.call(box.querySelectorAll('.hc-cell')),cur=0,timer=null,ready=[true,false,false,false,false,false,false];
-   function load(k){SETS[k].forEach(function(n,i){var p=new Image();p.src='images/hero-collage/'+n+'.webp'+(/^arts-[26]$/.test(n)?'?v=2':'');});
-     var left=SETS[k].length;SETS[k].forEach(function(n){var p=new Image();p.onload=p.onerror=function(){if(--left===0)ready[k]=true;};p.src='images/hero-collage/'+n+'.webp'+(/^arts-[26]$/.test(n)?'?v=2':'');});}
+   function load(k){SETS[k].forEach(function(n,i){var p=new Image();p.src='images/hero-collage/'+n+'.webp'+'?v=3';});
+     var left=SETS[k].length;SETS[k].forEach(function(n){var p=new Image();p.onload=p.onerror=function(){if(--left===0)ready[k]=true;};p.src='images/hero-collage/'+n+'.webp'+'?v=3';});}
    function swap(){
      var nx=(cur+1)%SETS.length;if(!ready[nx])return;
      cells.forEach(function(c,i){
        var n=SETS[nx][i],old=c.querySelector('img');
-       var im=new Image();im.width=560;im.height=408;im.alt=ALT[n];im.src='images/hero-collage/'+n+'.webp'+(/^arts-[26]$/.test(n)?'?v=2':'');im.style.cssText='position:absolute;inset:0;opacity:0';
+       var im=new Image();im.width=560;im.height=408;im.alt=ALT[n];im.src='images/hero-collage/'+n+'.webp'+'?v=3';im.style.cssText='position:absolute;inset:0;opacity:0';
        c.appendChild(im);
        requestAnimationFrame(function(){requestAnimationFrame(function(){im.style.opacity=1;if(old)old.style.opacity=0;});});
        setTimeout(function(){if(old&&old.parentNode)old.parentNode.removeChild(old);},1000);
