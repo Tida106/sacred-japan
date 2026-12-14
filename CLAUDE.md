@@ -670,3 +670,4 @@
 - 2026-12-14 anime/yomi-no-tsugai：タイトルを「Daemons of the Shadow Realm: The Japanese Myths Behind the Tsugai」に変更（Yokaiは海外読者に伝わりにくいというユーザー指示、他の本文・FAQ・ハブのカード・OGPも言い換え）。英語版でツガイは「daemons」
 - 2026-12-14 anime/yomi-no-tsugai：公式英訳に合わせ、タイトル・見出し・本文の呼び方を「Daemons」に統一（tsugaiは言葉の意味の説明と原題のみ残す）
 - 2026-12-14 anime/yomi-no-tsugai：Daemons一覧の17組すべてに持ち主（Master）を追記（出典：英語版・日本語版Wikipediaの登場人物、アニメイトタイムズほか。偕老同穴＝桜沢は日本語資料のみで英字表記は私の読み。牛頭馬頭の主は不明）
+- 2026-12-14 全ページのヘッダー（ロゴ・サイト名・メニュー）を立体文字に変更（ユーザー選択A。<style id="nav-3d">、_tools/nav_3d.py、冪等）。ビルダーで再生成・新規作成したページには `python3 _tools/nav_3d.py` を再実行すること
