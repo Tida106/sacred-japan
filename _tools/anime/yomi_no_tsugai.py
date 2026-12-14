@@ -4,16 +4,16 @@ R='/home/claude/sacred-japan'
 T=open(R+'/anime/golden-kamuy/index.html',encoding='utf-8').read()
 SLUG='yomi-no-tsugai'
 URL=f'https://sacred-japan.net/anime/{SLUG}/'
-TITLE='Daemons of the Shadow Realm: The Japanese Myths Behind the Tsugai'
+TITLE='Daemons of the Shadow Realm: The Japanese Myths Behind the Daemons'
 DESC="A licensed guide explains the Japanese myths and folklore behind the names in Daemons of the Shadow Realm (Yomi no Tsugai): komainu, Oshirasama, Namahage, Magatsuhi and more, with places to visit."
 DATE='2026-12-14'
 def esc(s): return html.escape(s,quote=True)
 FAQ=[
 ("What does Yomi no Tsugai mean?","Yomi is the land of the dead in Japanese myth, and tsugai means a pair, especially a mated pair. The English title is Daemons of the Shadow Realm."),
-("Do the Tsugai come from real Japanese folklore?","Some share their names with gods, creatures of folklore or folk customs, such as Oshirasama, Tenaga-Ashinaga and Magatsuhi. Others come from idioms or are the author's own designs. The characters in the series are fiction and differ from the traditions."),
+("Do the daemons come from real Japanese folklore?","Some share their names with gods, creatures of folklore or folk customs, such as Oshirasama, Tenaga-Ashinaga and Magatsuhi. Others come from idioms or are the author's own designs. The characters in the series are fiction and differ from the traditions."),
 ("Are Left and Right komainu?","They begin as a pair of stone statues guarding the village entrance, and they are widely described as komainu. Their open and closed mouth idea also recalls the a-un pairs at Japanese shrines and temples."),
 ("Where can I see the folklore behind the series?","Tono in Iwate is a good place for Oshirasama and zashiki-warashi, and the Namahage Museum in Oga, Akita, introduces the Namahage. These are not official locations of the series."),
-("Does this guide contain spoilers?","It mentions Tsugai names and the basic premise, but it avoids plot twists and the fates of characters."),
+("Does this guide contain spoilers?","It mentions the daemons' names and the basic premise, but it avoids plot twists and the fates of characters."),
 ]
 # head
 head=T[:T.index('<body')]
@@ -41,7 +41,7 @@ hero='''<!-- ── HERO ── -->
   <div class="hero-bg-kanji">黄泉</div>
   <div class="hero-content">
     <div class="hero-label">SACRED JAPAN ANIME ／ アニメと神話</div>
-    <h1>Daemons of the Shadow Realm: The <em>Japanese Myths</em> Behind the Tsugai</h1>
+    <h1>Daemons of the Shadow Realm: The <em>Japanese Myths</em> Behind the Daemons</h1>
     <div class="hero-jp">黄泉のツガイ　神話と妖怪の元ネタ</div>
     <p class="hero-subtitle">Guardian statues, a horse god from Tono, the Namahage of Oga and a kami born from the land of the dead</p>
     <div class="hero-author">
@@ -122,7 +122,7 @@ def card(href,label,title,desc):
           <div class="related-card-desc">{desc}</div>
         </a>
 '''
-toc=[('opening','Introduction'),('tsugai','What Tsugai Means'),('yomi','Yomi: The Land in the Title'),('list','The Tsugai and Their Names'),('guardians','Left and Right'),('oshira','Oshirasama and Tono'),('namahage','Namomihagi and the Namahage'),('magatsuhi','Magatsuhi'),('yokai','Tenaga-Ashinaga and Other Folklore Creatures'),('visit','Places to Visit'),('faq','FAQ')]
+toc=[('opening','Introduction'),('tsugai','What "Tsugai" Means'),('yomi','Yomi: The Land in the Title'),('list','The Daemons and Their Names'),('guardians','Left and Right'),('oshira','Oshirasama and Tono'),('namahage','Namomihagi and the Namahage'),('magatsuhi','Magatsuhi'),('yokai','Tenaga-Ashinaga and Other Folklore Creatures'),('visit','Places to Visit'),('faq','FAQ')]
 main=f'''<!-- ── MAIN ── -->
 <main>
 {fig('komainu',True)}
@@ -141,19 +141,19 @@ main=f'''<!-- ── MAIN ── -->
       <ul>
         <li><strong>Spoilers:</strong> Only names and the basic premise, no plot twists.</li>
         <li><strong>What this is:</strong> My guide to the traditions behind the names. It is not an official explanation from the author.</li>
-        <li><strong>Tsugai:</strong> A pair. In the series, supernatural beings that come in twos.</li>
+        <li><strong>Daemons (<em>tsugai</em>):</strong> <em>Tsugai</em> means a pair. In the series, these are supernatural beings that come in twos.</li>
       </ul>
     </div>
 
     <h2 id="tsugai">What Does "Tsugai" Mean?</h2>
-    <p><em>Tsugai</em> (<span lang="ja">番</span>) means a pair that belongs together, most often a male and female animal, such as a pair of birds. The same word is used for a joint where two parts meet, and it survives in <em>chotsugai</em> (<span lang="ja">蝶番</span>), a hinge, literally a "butterfly joint". So <em>Yomi no Tsugai</em> is something like "pairs of the underworld". In the story, every Tsugai comes in two. In English, the Tsugai are called <em>daemons</em>, which gives the series its English title, <em>Daemons of the Shadow Realm</em>.</p>
+    <p><em>Tsugai</em> (<span lang="ja">番</span>) means a pair that belongs together, most often a male and female animal, such as a pair of birds. The same word is used for a joint where two parts meet, and it survives in <em>chotsugai</em> (<span lang="ja">蝶番</span>), a hinge, literally a "butterfly joint". So <em>Yomi no Tsugai</em> is something like "pairs of the underworld". In the story, the supernatural beings called <em>tsugai</em> each come in twos. The English edition calls them <em>daemons</em>, which gives the series its English title, <em>Daemons of the Shadow Realm</em>.</p>
 
     <h2 id="yomi">Yomi: The Land in the Title</h2>
     <p>In the oldest Japanese chronicles, <em>Yomi</em> is the land of the dead. The goddess Izanami dies after giving birth to the fire god, and her husband Izanagi goes down to bring her back. He breaks his promise not to look, flees from what he sees, and seals the slope between the two worlds with a great rock. It is a story about a pair that is split apart, which is worth remembering when you watch a series about pairs and a brother and sister kept apart. That link is my own reading.</p>
 {fig('izanagi')}    <p>For the full story, see my <a class="inline-link" href="/culture/japanese-mythology/">Japanese mythology guide</a>.</p>
 
-    <h2 id="list">The Tsugai and Their Names</h2>
-    <p>Here is where the names come from, in short. These explain the tradition behind each name; the Tsugai in the series can look and behave very differently. Not every one is Japanese in origin, and names such as Gabriel come from outside these traditions altogether.</p>
+    <h2 id="list">The Daemons and Their Names</h2>
+    <p>Here is where the names come from, in short. These explain the tradition behind each name; the daemons in the series can look and behave very differently. Not every one is Japanese in origin, and names such as Gabriel come from outside these traditions altogether.</p>
 {table}
 
     <h2 id="guardians">Left and Right: The Guardians at the Entrance</h2>
@@ -173,7 +173,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="yokai">Tenaga-Ashinaga and Other Folklore Creatures</h2>
     <p><em>Tenaga</em> means long arms and <em>Ashinaga</em> long legs. An Edo-period encyclopedia describes them as two peoples of far lands who fish as a team, the long-armed one riding on the long-legged one. In the north, a legend of Mount Chokai tells of a Tenaga-Ashinaga that preyed on people until it was subdued.</p>
-    <p>Other Tsugai borrow the fox and the tanuki, the great shape-shifters of folk tales. Shikoku is famous for its tanuki stories.</p>
+    <p>Other daemons borrow the fox and the tanuki, the great shape-shifters of folk tales. Shikoku is famous for its tanuki stories.</p>
 {fig('fox')}    <p>Japanese fan media also read the names of the Yamanokami pair, Yamakaze and Tanikaze, as a nod to two sumo wrestlers of the Edo period. See my <a class="inline-link" href="/culture/sumo/">sumo guide</a> for the sport's shrine roots.</p>
 
     <h2 id="visit">Places to Visit</h2>
@@ -220,7 +220,7 @@ im=Image.open(R+'/images/og/og-anime-golden-kamuy.jpg').convert('RGB')
 d=ImageDraw.Draw(im); d.rectangle([40,150,1170,460],fill=(252,240,242))
 f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf',48)
 j=ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc',30)
-for i,t in enumerate(['Daemons of the Shadow Realm:','The Japanese Myths','Behind the Tsugai']):
+for i,t in enumerate(['Daemons of the Shadow Realm:','The Japanese Myths','Behind the Daemons']):
     d.text((66,170+i*68),t,font=f,fill=(40,30,35))
 d.text((66,390),'黄泉のツガイ　神話と昔話',font=j,fill=(176,48,60))
 im.save(R+f'/images/og/og-anime-{SLUG}.jpg',quality=88)
