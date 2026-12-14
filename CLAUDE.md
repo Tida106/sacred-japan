@@ -650,3 +650,12 @@
 - 2026-12-11 ホーム「Tea Ceremony, Flower Arranging, Maiko & Kimono」カードの写真を、抹茶2碗と和菓子（浜離宮、WorldContributor CC BY-SA 4.0、茶道ガイドの hamarikyu-tray と同じ写真）に差し替え（images/home-cards/hub.*、640×480）。【未対応】Cloudflareパージ
 - 2026-12-11 ホーム「Major Festivals」カードの写真を、祇園祭の山鉾からねぶた（青森、663highland CC BY 2.5、祭りガイドの festival-nebuta-real と同じ写真、4:3トリミング）に差し替え（images/home-cards/festivals.*）。【未対応】Cloudflareパージ
 - 2026-12-11 ホーム「Anime Pilgrimage」カードの写真を、道後温泉本館から君の名はの須賀神社の階段（上から見下ろし、Yuet Man Lee CC BY-SA 4.0・2024-12-09、your-nameガイドと同じ写真）に差し替え（images/home-cards/anime.*、640×480）。【未対応】Cloudflareパージ
+
+## 【引き継ぎ・最新】2026-12-14（新チャット用。上の2026-11-16版より優先）
+- 直近の状態：2026-12-10〜11にフッター（薄い桜ピンク・_tools/footer_light.py）、/guides/の地方アイコン、ホームのカード写真差し替え（文化=抹茶／祭り=ねぶた／アニメ=須賀神社の階段）まで完了・push済み（最新コミット b730556）
+- 反映ルール：ビルダーで再生成したら `_tools/footer_light.py`／`readable_desktop.py`／`readable_desktop2.py`／食系は `food_nav.py` を再実行
+- デザイン変更は必ずサンプル→OK後に反映。同種の要素は指示なしで全て揃える。茶色っぽい金・紺／黒背景・細かい柄・「→」は不可
+- 返答：丁寧な日本語・簡潔・結論先・結びなし。毎回 ①公開URL ②Cloudflare全体パージ依頼 ③インデックス登録URL（フルURL）
+- 未対応（ユーザー作業）：Cloudflareパージ／インデックス登録＝ / ・/guides/・guides/munakata-taisha/・mitsumine-jinja/・togakushi-jinja/・enoshima-jinja/・culture/three-sacred-treasures/
+- 未対応（こちら）：上の各【未対応】バックログ（写真待ち、アニメ記事の巡礼プラン化、工芸記事13本、次の城候補、陰陽師ネタ、ホーム季節カードのAI画像の実写化、モバイルナビへの茶道・華道追加）
+- 注意：_tools/culture/mythology.py の再ビルドは手編集を巻き戻すため実行しない
