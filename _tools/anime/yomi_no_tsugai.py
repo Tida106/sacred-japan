@@ -13,7 +13,7 @@ FAQ=[
 ("Do the daemons come from real Japanese folklore?","Some share their names with gods, creatures of folklore or folk customs, such as Oshirasama, Tenaga-Ashinaga and Magatsuhi. Others come from idioms or are the author's own designs. The characters in the series are fiction and differ from the traditions."),
 ("Are Left and Right komainu?","They begin as a pair of stone statues guarding the village entrance, and they are widely described as komainu. Their open and closed mouth idea also recalls the a-un pairs at Japanese shrines and temples."),
 ("Where can I see the folklore behind the series?","Tono in Iwate is a good place for Oshirasama and zashiki-warashi, and the Namahage Museum in Oga, Akita, introduces the Namahage. These are not official locations of the series."),
-("Does this guide contain spoilers?","It mentions the daemons' names and the basic premise, but it avoids plot twists and the fates of characters."),
+("Does this guide contain spoilers?","It mentions the daemons' names, their masters and the basic premise, but it avoids plot twists and the fates of characters."),
 ]
 # head
 head=T[:T.index('<body')]
@@ -42,7 +42,7 @@ hero='''<!-- ── HERO ── -->
   <div class="hero-content">
     <div class="hero-label">SACRED JAPAN ANIME ／ アニメと神話</div>
     <h1>Daemons of the Shadow Realm: The <em>Japanese Myths</em> Behind the Daemons</h1>
-    <div class="hero-jp">黄泉のツガイ　神話と妖怪の元ネタ</div>
+    <div class="hero-jp">黄泉のツガイ　神話と昔話の元ネタ</div>
     <p class="hero-subtitle">Guardian statues, a horse god from Tono, the Namahage of Oga and a kami born from the land of the dead</p>
     <div class="hero-author">
       WRITTEN BY <strong>SACRED JAPAN</strong> ／ LICENSED NATIONAL TOUR GUIDE (ENGLISH)
@@ -92,7 +92,7 @@ GLOSS=[
  ('Left and Right','左右様 (Sayu-sama)','Sayu is simply "left and right". They start as stone guardians like the komainu at a shrine gate.'+more('guardians','More on komainu')),
  ('Oshirasama','オシラサマ','A household god of northern Japan, born from the sad tale of a girl and her horse.'+more('oshira','Read the legend')),
  ('Magatsuhi','マガツヒ','Kami of misfortune in the Kojiki, born when Izanagi washed off the dirt of the underworld.'+more('magatsuhi','Read the myth')),
- ('Yamanokami','ヤマノカミ, "god of the mountain"','In farming villages the mountain god was often said to come down in spring to watch over the rice fields, then go back up in autumn.'),
+ ('Mountain God (Yamanokami)','ヤマノカミ, "god of the mountain"','In farming villages the mountain god was often said to come down in spring to watch over the rice fields, then go back up in autumn.'),
  ('Zashiki-warashi','ザシキワラシ, "child of the tatami room"','A child spirit of northern Japan. A house it lives in prospers, and one it leaves declines.'),
  ('Fujin and Raijin','風神雷神, "wind god, thunder god"','The pair with a bag of winds and a ring of drums. You can meet them at the Kaminarimon gate of <a class="inline-link" href="/guides/sensoji/">Senso-ji</a> in Tokyo.'),
  ('Gozu and Mezu','牛頭馬頭, "ox-head, horse-head"','Jailers of the Buddhist hells, one with the head of an ox and one with the head of a horse.'),
@@ -101,20 +101,21 @@ GLOSS=[
  ('Namomihagi','なもみはぎ','The idea behind the Namahage: visitors who peel away laziness at New Year.'+more('namahage','Meet the Namahage')),
  ('Tenaga-Ashinaga','手長足長, "long arms, long legs"','A pair who combine one reach with the other.'+more('yokai','Read the legend')),
  ('Kori Henge','狐狸変化, "shape-shifting fox and tanuki"','Folk tales make the fox and the tanuki Japan\'s great tricksters. A saying gives the fox seven disguises and the tanuki eight.'),
- ('Hyakki Yagyo','百鬼夜行, "night parade of a hundred demons"','Medieval tales warn of demons marching through the streets of Kyoto at night. Picture scrolls made the parade famous.'),
+ ('Monster Parade (Hyakki Yagyo)','百鬼夜行, "night parade of a hundred demons"','Medieval tales warn of demons marching through the streets of Kyoto at night. Picture scrolls made the parade famous.'),
 ]),
 ('Fables, sayings and ideas',[
- ('Usagi to Kame','兎と亀, "the rabbit and the turtle"','This one is Aesop\'s fable of the hare and the tortoise, not a Japanese tale. Japanese children know it well from a song.'),
+ ('Tortoise and Hare (Usagi to Kame)','兎と亀, "the rabbit and the turtle"','This one is Aesop\'s fable of the hare and the tortoise, not a Japanese tale. Japanese children know it well from a song.'),
  ('Zenko Koro','前虎後狼, "tiger in front, wolf behind"','A saying of Chinese origin: you chase the tiger from the front gate, and a wolf comes in at the back. It means one trouble after another.'),
  ('Kin\'u Gyokuto','金烏玉兎, "golden crow, jade rabbit"','Old poetic names for the sun and the moon, from the Chinese idea of a crow living in the sun and a rabbit in the moon.'),
- ('In\'yo','陰陽, "yin and yang"','The Chinese idea of dark and light as two halves of one whole. In Japan it grew into Onmyodo, the art of court diviners such as <a class="inline-link" href="/shrines/seimei-shrine/">Abe no Seimei</a>.'),
- ('Enma-cho','閻魔帳, "King Enma\'s ledger"','Enma, judge of the dead, records each life in a book. In everyday Japanese the word can also mean a teacher\'s notebook of marks.'),
+ ("Yin and Yang (In'yo)",'陰陽, "yin and yang"','The Chinese idea of dark and light as two halves of one whole. In Japan it grew into Onmyodo, the art of court diviners such as <a class="inline-link" href="/shrines/seimei-shrine/">Abe no Seimei</a>.'),
+ ('Blacklist (Enma-cho)','閻魔帳, "King Enma\'s ledger"','Enma, judge of the dead, records each life in a book. In everyday Japanese the word can also mean a teacher\'s notebook of marks.'),
  ('Kairo Doketsu','偕老同穴, "grow old together, share one grave"','A wish for a lasting marriage taken from an ancient Chinese poetry classic. It is also the Japanese name of a glass sponge in which a pair of shrimp live.'),
 ]),
 ]
 table=''
+MASTERS={'Left and Right': 'Yuru, the hero', 'Oshirasama': "an elderly farm woman near Yuru's village", 'Magatsuhi': 'Ivan Yosano', 'Mountain God (Yamanokami)': 'Akio Kuroya, one of the Kuroya siblings, who serve the Kagemori family', 'Zashiki-warashi': 'Kyoka', 'Fujin and Raijin': 'Hayato Shingo', 'Gozu and Mezu': 'not named; they join the attack on the Kagemori house', 'Namomihagi': 'Natsuki Kuroya, one of the Kuroya siblings, who serve the Kagemori family', 'Tenaga-Ashinaga': 'Ken Tadera', 'Kori Henge': 'Makoto Tachikawa', 'Monster Parade (Hyakki Yagyo)': 'Gonzo Kagemori, head of the Kagemori family', 'Tortoise and Hare (Usagi to Kame)': 'Haruo Kuroya, one of the Kuroya siblings, who serve the Kagemori family', 'Zenko Koro': 'Hana Danno, who travels with Yuru', "Kin'u Gyokuto": 'Asuma Kagemori', "Yin and Yang (In'yo)": "Asa, Yuru's twin sister", 'Blacklist (Enma-cho)': 'Fuyuki Kuroya, one of the Kuroya siblings, who serve the Kagemori family', 'Kairo Doketsu': 'Sakurazawa'}
 for g,items in GLOSS:
-    table+=f'    <h3>{g}</h3>\n    <ul>\n'+''.join(f'      <li style="margin-bottom:14px;"><strong>{n}</strong> <span lang="ja">{j}</span><br>{t}</li>\n' for n,j,t in items)+'    </ul>\n'
+    table+=f'    <h3>{g}</h3>\n    <ul>\n'+''.join(f'      <li style="margin-bottom:14px;"><strong>{n}</strong> <span lang="ja">{j}</span><br><strong style="color:var(--beni);">Master: {MASTERS[n]}</strong><br>{t}</li>\n' for n,j,t in items)+'    </ul>\n'
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
           <div class="related-card-label">{label}</div>
@@ -139,7 +140,7 @@ main=f'''<!-- ── MAIN ── -->
     <div class="key-callout">
       <p><strong>💡 Before You Read</strong></p>
       <ul>
-        <li><strong>Spoilers:</strong> Only names and the basic premise, no plot twists.</li>
+        <li><strong>Spoilers:</strong> Only names, masters and the basic premise, no plot twists.</li>
         <li><strong>What this is:</strong> My guide to the traditions behind the names. It is not an official explanation from the author.</li>
         <li><strong>Daemons (<em>tsugai</em>):</strong> <em>Tsugai</em> means a pair. In the series, these are supernatural beings that come in twos.</li>
       </ul>
@@ -153,7 +154,7 @@ main=f'''<!-- ── MAIN ── -->
 {fig('izanagi')}    <p>For the full story, see my <a class="inline-link" href="/culture/japanese-mythology/">Japanese mythology guide</a>.</p>
 
     <h2 id="list">The Daemons and Their Names</h2>
-    <p>Here is where the names come from, in short. These explain the tradition behind each name; the daemons in the series can look and behave very differently. Not every one is Japanese in origin, and names such as Gabriel come from outside these traditions altogether.</p>
+    <p>Here is whose daemons they are and where the names come from, in short. In the series, a daemon&#39;s partner is often called its master. Masters can change as the story goes on. These explain the tradition behind each name; the daemons in the series can look and behave very differently. Not every one is Japanese in origin, and names such as Gabriel come from outside these traditions altogether.</p>
 {table}
 
     <h2 id="guardians">Left and Right: The Guardians at the Entrance</h2>
