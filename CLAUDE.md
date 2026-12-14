@@ -659,3 +659,4 @@
 - 未対応（ユーザー作業）：Cloudflareパージ／インデックス登録＝ / ・/guides/・guides/munakata-taisha/・mitsumine-jinja/・togakushi-jinja/・enoshima-jinja/・culture/three-sacred-treasures/
 - 未対応（こちら）：上の各【未対応】バックログ（写真待ち、アニメ記事の巡礼プラン化、工芸記事13本、次の城候補、陰陽師ネタ、ホーム季節カードのAI画像の実写化、モバイルナビへの茶道・華道追加）
 - 注意：_tools/culture/mythology.py の再ビルドは手編集を巻き戻すため実行しない
+- 2026-12-14 新規：anime/yomi-no-tsugai/（黄泉のツガイ 神話・妖怪の元ネタ解説。ビルダー _tools/anime/yomi_no_tsugai.py、golden-kamuyのhead/tailを流用）。作者公式の解説ではない旨・公式の聖地ではない旨を明記。ネタバレなし。アニメ画像は不使用（狛犬・西川祐信の絵・伏見稲荷の狐を再利用）。出典：Wikipedia／Oricon US／animatetimes・ciatr（元ネタの解釈）／MLIT（なまはげ）／遠野観光協会・Web Japan（オシラサマ）。anime/ハブ・sitemap・OGP反映済み。【未対応】Cloudflareパージ、インデックス登録、写真追加（遠野の伝承園、なまはげ、手長足長の浮世絵など）
