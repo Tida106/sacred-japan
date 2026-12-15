@@ -705,3 +705,4 @@
 - 2026-12-15 ホーム「Start here」の紅葉カードを「Winter & New Year」カードに差し替え（ユーザー承認A。images/home-cards/winter.*、ボタン＝Winter events & food／Hatsumode 2027）。春が近づいたら桜に入れ替える。季節ガイド上の冬特集C案（冬至→大晦日→正月→節分の4列）とトップ帯の案は未反映・保留
 - 2026-12-15 ホーム季節ガイド（#season-sec）の上に冬特集C案（冬至→大晦日→正月→節分の4列、<style id="winter-feature">）を追加。写真は既存の季節記事・初詣ガイドの画像（クレジットは各ページ）。2月中旬ごろ外すか春特集に入れ替える
 - 2026-12-15 ホーム冬特集（#season-sec .wt）の枠を変更（ユーザーOK）：外側が赤メタリック4px・内側も赤メタリック4px・その間にマットな金#ffd21f（8px）の細い二重線＋白縁。経緯：金7px枠は背景柄と同化。市松・水引・松竹梅の飾り案は不採用。<style id="winter-feature"> 内。1280/390px横はみ出しなし
+- 2026-12-15 ホーム冬特集（#season-sec .wt）にイラスト帯（Gemini生成の冬・正月アイコン12点、images/winter-icons-l/r.webp）を追加（ユーザーOK）：PCはタイトルの左右に6個ずつ（高さ72px、mix-blend-multiplyで枠のクリーム色になじませる）、900px以下は左6個をタイトル上・右6個をボタン下に分割。CSSは <style id="winter-feature"> 末尾。春特集に入れ替える時は一緒に外す
