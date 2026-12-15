@@ -5,6 +5,7 @@ exec(_src)
 IMG=R
 CS='https://commons.wikimedia.org/w/index.php?search=%s&title=Special:MediaSearch&type=image'
 photos={
+ 'nye-night':(IMG+'guides/hatsumode/images/nye-night.jpg','mizukoshi_izumi','by3',CS%'%E5%A4%A7%E6%99%A6%E6%97%A5%E3%81%AE%E5%A4%9C'),
  'sensoji-crowd':(IMG+'guides/hatsumode/images/sensoji-crowd.jpg','Dick Thomas Johnson','by2',CS%'Hatsumode%20at%20Sensoji'),
  'sensoji-omikuji':(IMG+'guides/hatsumode/images/sensoji-omikuji.jpg','Dick Thomas Johnson','by2',CS%'Hatsumode%20at%20Sensoji'),
  'kosatsu':(IMG+'guides/hatsumode/images/kosatsu.jpg','そらみみ (Soramimi)','bysa4',CS%'Kosatsu%20Osamesho'),
@@ -32,6 +33,8 @@ def body(fig,a):
 
 <h2 id="when">When to Go<span class="h2-jp">いつ行く</span></h2>
 <p>The classic window is January 1 to 3, called <em>sanganichi</em>. Many people arrive before midnight on December 31 so that their first prayer falls right at the turn of the year.</p>
+{fig('nye-night','A red torii hung with a straw rope and lit paper lanterns above stone steps to a small shrine on New Year&rsquo;s Eve','A small shrine on New Year&rsquo;s Eve, December 31, 2006')}
+<p>Not every New Year&rsquo;s night is a crush. Here lanterns light a red torii, a thick straw <em>shimenawa</em> with white paper streamers hangs across it, and stone steps climb to the open hall. The plaque appears to read 惣祖神社. A neighborhood shrine like this is a lovely, quieter place to see in the year.</p>
 <p>The photo at the top shows what New Year&rsquo;s Day can look like. This is Nakamise, the shopping street that leads to Sensoji, just before noon on January 1, 2023. Red and white decorations and tags reading 迎春 (&ldquo;welcoming spring&rdquo;) arch over the crowd, and the temple gate waits far ahead. Expect to move at the pace of the person in front of you.</p>
 {fig('crowd','Crowds in front of the main hall of Kanda Myojin Shrine during hatsumode','Hatsumode crowds before the main hall of Kanda Myojin, Tokyo')}
 <p>You do not have to rush. Plenty of people go later in the <em>matsunouchi</em> period, while New Year decorations are still up, usually until January 7. I know of no official deadline: your first visit of the year is your hatsumode. In 2027, January 1 is a Friday, so the first three days run into the weekend.</p>
