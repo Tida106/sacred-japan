@@ -2829,6 +2829,17 @@ html body #etq-sec .etiquette-body{font-size:18px!important;line-height:1.5!impo
 #etq-video .etq-label{font-family:'EB Garamond',serif;font-size:17px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#3b2f3a;text-align:center;margin:0 0 12px}
 @media(max-width:768px){#etq-video{margin:22px 8px 0;padding:8px}#etq-video .etq-label{font-size:14px}}
 </style>
+<style id="receive-box">
+.receive-box{display:flex;max-width:980px;margin:32px auto 0;box-sizing:border-box;overflow:hidden;border:7px solid transparent;border-radius:14px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#1877e8 0%,#8cc6ff 22%,#1877e8 42%,#0f55c0 58%,#1877e8 74%,#8cc6ff 88%,#1877e8 100%) border-box;font-family:'EB Garamond',serif}
+.receive-box .rc-head{flex:0 0 320px;display:flex;flex-direction:column;justify-content:center;padding:26px;text-align:center;background:linear-gradient(135deg,#1877e8 0%,#8cc6ff 22%,#1877e8 42%,#0f55c0 58%,#1877e8 74%,#8cc6ff 88%,#1877e8 100%);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+.receive-box .rc-jp{font-family:'Noto Serif JP',serif;font-size:18px;letter-spacing:3px}
+.receive-box .rc-title{font-size:34px;font-weight:700;line-height:1.3;margin-top:8px}
+.receive-box .rc-list{flex:1;padding:16px 32px;font-size:22px;line-height:1.45;color:#2b2222}
+.receive-box .rc-item{padding:12px 0}
+.receive-box .rc-item+.rc-item{border-top:2px dashed #bcd8fa}
+.receive-box .rc-item b{color:#1463d6}
+@media(max-width:768px){.receive-box{display:block}.receive-box .rc-head{padding:18px 14px}.receive-box .rc-title{font-size:26px}.receive-box .rc-jp{font-size:14px}.receive-box .rc-list{padding:8px 18px;font-size:19px}}
+</style>
 </head>
 <body>
 
@@ -3853,10 +3864,17 @@ html body #etq-sec .etiquette-body{font-size:18px!important;line-height:1.5!impo
       </div>
     </div>
 
-    <div style="margin-top:32px;padding:24px 28px;background:rgba(155,35,53,0.05);border:1px solid rgba(155,35,53,0.2);border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:14px;letter-spacing:3px;color:var(--beni);margin-bottom:8px;">授与品を受ける際のマナー</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:18px;color:var(--sumi);margin-bottom:8px;">Receiving Sacred Offerings — Etiquette</div>
-      <p style="font-size:18px;color:var(--enshu);line-height:1.8;margin:0;">Sacred items are "received" (ukeru) rather than "bought" — use the word itadakimasu when accepting them, and offer payment with both hands. The exchange is a sacred transaction between you and the deity. Never haggle or complain about prices. Most shrine and temple offices (shamusho) are open from approximately 9am to 5pm. Goshuin must be received in person — they cannot be mailed or collected on behalf of others.</p>
+    <div class="receive-box">
+      <div class="rc-head">
+        <div class="rc-jp">授与品を受ける際のマナー</div>
+        <div class="rc-title">Receiving Sacred Offerings</div>
+      </div>
+      <div class="rc-list">
+        <div class="rc-item"><b>Say “receive”, not “buy”</b><br>Sacred items are received (ukeru).</div>
+        <div class="rc-item"><b>Use both hands</b><br>Offer payment with both hands. Never haggle.</div>
+        <div class="rc-item"><b>Office hours</b><br>Shrine offices are usually open about 9am–5pm.</div>
+        <div class="rc-item"><b>Goshuin</b><br>Usually received in person. Some places also mail them.</div>
+      </div>
     </div>
   </div>
 
