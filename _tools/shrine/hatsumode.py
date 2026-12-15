@@ -5,6 +5,9 @@ exec(_src)
 IMG=R
 CS='https://commons.wikimedia.org/w/index.php?search=%s&title=Special:MediaSearch&type=image'
 photos={
+ 'sensoji-crowd':(IMG+'guides/hatsumode/images/sensoji-crowd.jpg','Dick Thomas Johnson','by2',CS%'Hatsumode%20at%20Sensoji'),
+ 'sensoji-omikuji':(IMG+'guides/hatsumode/images/sensoji-omikuji.jpg','Dick Thomas Johnson','by2',CS%'Hatsumode%20at%20Sensoji'),
+ 'kosatsu':(IMG+'guides/hatsumode/images/kosatsu.jpg','そらみみ (Soramimi)','bysa4',CS%'Kosatsu%20Osamesho'),
  'crowd':(IMG+'images/shrine-etiquette-kanda-myojin-crowd.jpg','Guilhem Vellut','by2',CS%'Kanda%20Myojin%20hatsumode'),
  'queue':(IMG+'guides/sumiyoshi-taisha/images/hongu-queue.jpg','そらみみ (Soramimi)','bysa4',CS%'Sumiyoshi%20taisha'),
  'torii':(IMG+'images/meiji-jingu-torii.jpg','Syced','cc0',CS%'Meiji%20Jingu%20torii'),
@@ -14,7 +17,7 @@ photos={
 def body(fig,a):
     viator='https://www.viator.com/search/Tokyo?pid=P00298374&amp;mcid=42383&amp;medium=link&amp;campaign=sacred-japan'
     return f'''<main>
-{fig('crowd','Crowds in front of the main hall of Kanda Myojin Shrine during hatsumode','Hatsumode crowds before the main hall of Kanda Myojin, Tokyo',hero=True)}
+{fig('sensoji-crowd','A packed Nakamise street leading to Sensoji on New Year&rsquo;s Day, hung with red and white New Year decorations','Nakamise street on the way to Sensoji, January 1, 2023',hero=True)}
 <aside class="toc"><h2>Contents</h2><ol>
 <li><a href="#when">When to go</a></li>
 <li><a href="#where">Where to go</a></li>
@@ -29,6 +32,8 @@ def body(fig,a):
 
 <h2 id="when">When to Go<span class="h2-jp">いつ行く</span></h2>
 <p>The classic window is January 1 to 3, called <em>sanganichi</em>. Many people arrive before midnight on December 31 so that their first prayer falls right at the turn of the year.</p>
+<p>The photo at the top shows what New Year&rsquo;s Day can look like. This is Nakamise, the shopping street that leads to Sensoji, just before noon on January 1, 2023. Red and white decorations and tags reading 迎春 (&ldquo;welcoming spring&rdquo;) arch over the crowd, and the temple gate waits far ahead. Expect to move at the pace of the person in front of you.</p>
+{fig('crowd','Crowds in front of the main hall of Kanda Myojin Shrine during hatsumode','Hatsumode crowds before the main hall of Kanda Myojin, Tokyo')}
 <p>You do not have to rush. Plenty of people go later in the <em>matsunouchi</em> period, while New Year decorations are still up, usually until January 7. I know of no official deadline: your first visit of the year is your hatsumode. In 2027, January 1 is a Friday, so the first three days run into the weekend.</p>
 
 <h2 id="where">Where to Go<span class="h2-jp">どこへ行く</span></h2>
@@ -57,7 +62,11 @@ def body(fig,a):
 
 <h2 id="charms">Old Charms, New Charms and Fortunes<span class="h2-jp">お守り・おみくじ・絵馬</span></h2>
 <p>New Year is the usual time to bring back last year&rsquo;s <em>omamori</em> (protective charms), household <em>ofuda</em> and decorative arrows. Look for a box or hut marked 古札納所 (<em>kosatsu nosho</em>). The items are later burned in a sacred fire. Keep rubbish and unrelated objects out of it. Returning them to where you got them is best; shrine items should go to a shrine and temple items to a temple.</p>
+{fig('kosatsu','A wooden hall marked Kosatsu Osamesho for returning old charms at Ise&rsquo;s Inner Shrine','The hall for returning old charms at the Inner Shrine of Ise (Kotai Jingu), January 2019')}
+<p>This is what a return hall can look like, at the Inner Shrine of Ise. The large sign reads 古札納所. The notices below are worth knowing: they ask visitors not to put in <em>shimenawa</em> (New Year straw ropes), and to take home the bags they carried their charms in. Rules differ from place to place, so read the signs before you drop anything in.</p>
 <p>A fortune slip (<em>omikuji</em>) usually costs around 100 yen. Charms and wooden wish plaques (<em>ema</em>) are often around 500 to 1,000 yen, so bring small cash. 2027 is the Year of the Sheep (未年), so watch for sheep on this season&rsquo;s plaques and lucky goods. See our {a('/culture/omamori-guide/','omamori guide','omamori')} to choose a charm.</p>
+{fig('sensoji-omikuji','Visitors drawing fortunes at a vermilion hall at Sensoji with a sign reading omikuji 100 yen','The fortune counter at Sensoji, January 1, 2023')}
+<p>At Sensoji the sign is easy to read even without much Japanese: みくじ 百円 means a fortune costs 100 yen. The plaque higher up appears to read 古札納所, so old charms and new fortunes meet under one roof. You will see a wooden chest of small drawers behind the visitors, which is where the fortune slips come from.</p>
 {fig('kamidana','A household Shinto altar decorated with a straw rope and offerings for the New Year','A household altar dressed for the New Year')}
 
 <h2 id="crowds">How to Avoid the Worst Crowds<span class="h2-jp">混雑を避ける</span></h2>
@@ -91,7 +100,7 @@ faqs=[
  ('What should I do with last year&rsquo;s omamori?','Return it to a collection box at a shrine or temple, ideally the place you received it. It will be burned respectfully.'),
  ('Do I need cash?','Bring coins and small notes for the offering box, fortunes, charms and food stalls, as many counters and stalls take cash.'),
 ]
-build(dict(slug='hatsumode',ev='hatsumode',jp='初詣',en='Hatsumode',dest='Tokyo',photos=photos,thumb='queue',
+build(dict(slug='hatsumode',ev='hatsumode',jp='初詣',en='Hatsumode',dest='Tokyo',photos=photos,thumb='sensoji-crowd',
  title='Hatsumode Guide 2027: Japan&#x27;s First Shrine Visit of the New Year',
  desc='Hatsumode 2027 explained by a licensed guide: when to go, famous shrines and temples, what to do, returning old charms, avoiding crowds and New Year travel.',
  kw='hatsumode, hatsumode 2027, Japan New Year shrine visit, New Year in Japan, Meiji Jingu New Year, Sumiyoshi Taisha hatsumode',
@@ -108,4 +117,9 @@ build(dict(slug='hatsumode',ev='hatsumode',jp='初詣',en='Hatsumode',dest='Toky
 import re as _re
 _f=R+'guides/hatsumode/index.html'; _s=open(_f,encoding='utf-8').read()
 _s=_re.sub(r'<a href="(https://www\.meijijingu\.or\.jp/|https://www\.viator\.com/search/Tokyo[^"]*)"(?![^>]*style=)([^>]*>(?:official site|Search shrine))',r'<a href="\1" style="color:var(--beni);text-decoration:underline;"\2',_s)
+open(_f,'w',encoding='utf-8').write(_s)
+
+# Keep the Sensoji gate roof in the cropped hero.
+_s=open(_f,encoding='utf-8').read()
+_s=_s.replace('max-height:420px;object-fit:cover;','max-height:420px;object-fit:cover;object-position:center 25%;',1)
 open(_f,'w',encoding='utf-8').write(_s)

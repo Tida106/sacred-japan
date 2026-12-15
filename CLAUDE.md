@@ -699,3 +699,4 @@
 - 2026-12-15 GSC（28日：クリック232・表示4.64万・CTR0.5%・順位18.2）を受け、表示が多くCTRが低い5ページのタイトル・説明文を変更（ユーザーOK）：guides/matsumoto-castle（改定前 表示1982・CTR0%・順位10.9）／anime/ryomen-sukuna（2619・0.27%・8.4）／culture/martial-arts（1053・0.09%・12.3、冒頭に一覧表を追加しビルダーにも反映）／anime/spirited-away（817・0.12%・11.9）／guides/odawara-castle（514・0%・13.5）。H1は変更なし。【経過観察】2026-12-末〜1月上旬に同じCSV出力で比較。新規追加は一旦ゆるめて既存ページの改善を優先する方針。検索結果に http:// のURLが混じるため、Cloudflareの「常にHTTPSを使用」の確認をユーザーに依頼
 
 - 2026-12-15 新規：guides/hatsumode/（初詣ガイド2027。ビルダー _tools/shrine/hatsumode.py、写真は既存ページの5枚を再利用）。ガイドハブ GUIDE 139（data-cat Culture）・sitemap・seasonal-traditionsから相互リンク・OGP反映。ホーム#aboutの記事数を142／Culture & Food 37に更新。明治神宮の時間は昨季（2025-26、JAL経由）の値＝2027年分の公式発表が出たら更新。【次】年末年始のホーム特集ブロック（サンプル→OK後）、初詣のピン・リール・投稿文。【写真候補】大晦日の参拝列、古札納所、おみくじ、未の絵馬
+- 2026-12-15 guides/hatsumode：写真3枚＋解説を追加（浅草寺の仲見世＝ヒーロー・浅草寺のみくじ所 Dick Thomas Johnson CC BY 2.0・2023-01-01／伊勢内宮の古札納所 そらみみ CC BY-SA 4.0・2019-01-30）。神田明神の写真は#whenへ移動、ハブのサムネイルとOGP系は仲見世に。【写真候補残り】大晦日の夜の列、未の絵馬
