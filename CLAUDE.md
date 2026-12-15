@@ -701,3 +701,5 @@
 - 2026-12-15 新規：guides/hatsumode/（初詣ガイド2027。ビルダー _tools/shrine/hatsumode.py、写真は既存ページの5枚を再利用）。ガイドハブ GUIDE 139（data-cat Culture）・sitemap・seasonal-traditionsから相互リンク・OGP反映。ホーム#aboutの記事数を142／Culture & Food 37に更新。明治神宮の時間は昨季（2025-26、JAL経由）の値＝2027年分の公式発表が出たら更新。【次】年末年始のホーム特集ブロック（サンプル→OK後）、初詣のピン・リール・投稿文。【写真候補】大晦日の参拝列、古札納所、おみくじ、未の絵馬
 - 2026-12-15 guides/hatsumode：写真3枚＋解説を追加（浅草寺の仲見世＝ヒーロー・浅草寺のみくじ所 Dick Thomas Johnson CC BY 2.0・2023-01-01／伊勢内宮の古札納所 そらみみ CC BY-SA 4.0・2019-01-30）。神田明神の写真は#whenへ移動、ハブのサムネイルとOGP系は仲見世に。【写真候補残り】大晦日の夜の列、未の絵馬
 - 2026-12-15 guides/hatsumode：大晦日の夜の神社の写真1枚＋解説を#whenに追加（mizukoshi_izumi CC BY 3.0・2006-12-31、扁額「惣祖神社」は私の読み）。【写真候補残り】未の絵馬
+
+- 2026-12-15 ホーム「Start here」の紅葉カードを「Winter & New Year」カードに差し替え（ユーザー承認A。images/home-cards/winter.*、ボタン＝Winter events & food／Hatsumode 2027）。春が近づいたら桜に入れ替える。季節ガイド上の冬特集C案（冬至→大晦日→正月→節分の4列）とトップ帯の案は未反映・保留
