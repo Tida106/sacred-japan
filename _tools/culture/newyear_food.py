@@ -5,7 +5,7 @@ U='/mnt/user-data/uploads/'
 S='new-year-food'
 OUT=f'{R}/culture/{S}'
 os.makedirs(OUT+'/images',exist_ok=True)
-photos={'ozoni-clear':('4a3c32bd',1200),'ozoni-fried':('8f2202b2',1000),'osechi':('cbdbb81c',640),'kagami-mochi':('ff1e5c4b',800),'nishin-soba':('42ed25fd',1200)}
+photos={'ozoni-clear':('4a3c32bd',1200),'ozoni-fried':('8f2202b2',1000),'osechi':('cbdbb81c',640),'kagami-mochi':('ff1e5c4b',800),'nishin-soba':('84311eaa',1200),'ebi-soba':('f0d6165a',1000)}
 for k,(pre,mw) in photos.items():
     p=glob.glob(U+pre+'*')
     if not p: continue
@@ -17,13 +17,15 @@ def lic(n,u): return f'<a href="{u}" target="_blank" rel="noopener" style="color
 CC0=lic('CC0','https://creativecommons.org/publicdomain/zero/1.0/')
 BY2=lic('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')
 BY4=lic('CC BY 4.0','https://creativecommons.org/licenses/by/4.0/')
+BYSA4=lic('CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/')
 BYSA3=lic('CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/')
 VIA='via <a href="%s" target="_blank" rel="noopener" style="color:var(--enshu);">Wikimedia Commons</a> (resized)'
 CRED={'ozoni-clear':f'Photo: Ocdp, {CC0}, 1 January 2014, '+VIA%'https://commons.wikimedia.org/wiki/File:Zoni_001.jpg',
  'ozoni-fried':f'Photo: くろふね (Kurofune), {BY4}, 3 February 2024, '+VIA%'https://commons.wikimedia.org/w/index.php?search=20240203-P1038161&title=Special:MediaSearch&type=image',
  'osechi':f'Photo: Sixgimic (author assumed by Commons from the copyright claims), {BYSA3} (also GFDL), 26 October 2006 (original upload date), '+VIA%'https://commons.wikimedia.org/wiki/File:Oseti.jpg',
  'kagami-mochi':f'Photo: midorisyu, {BY2}, 1 January 2008 (Flickr, license reviewed on Commons), '+VIA%'https://commons.wikimedia.org/wiki/File:Kagami_mochi_by_midorisyu.jpg',
- 'nishin-soba':None}
+ 'nishin-soba':f'Photo: Raita Futo, {BY2}, 31 December 2016 (Flickr, license reviewed on Commons), '+VIA%'https://commons.wikimedia.org/wiki/File:New_years_herring_soba_25852099038.jpg',
+ 'ebi-soba':f'Photo: 経済特区, {BYSA4}, 31 December 2020, '+VIA%'https://commons.wikimedia.org/w/index.php?search=%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%9D%E3%81%B02020&title=Special:MediaSearch&type=image'}
 DRAFT=False
 def credit(k): return CRED[k] or '<strong>[AUTHOR / LICENSE PENDING]</strong>'
 def fig(k,alt,cap,hero=False,maxw=760):
@@ -47,6 +49,7 @@ f_ozoni=fig('ozoni-clear','A grey-and-white speckled bowl of clear brown soup wi
 f_fried=fig('ozoni-fried','A round wooden bowl of dark soup holding golden fried pieces, wild mountain vegetables including curled fern shoots, and chopped white and green scallions, on a polished wooden table','Ozoni with a dark broth, fried pieces, wild vegetables and scallions.',maxw=640)
 f_osechi=fig('osechi','Two lacquered tiered boxes filled with colorful small dishes, including a large red spiny lobster, pink-and-white fish cake, rolled omelet and simmered vegetables, beside a gold folding fan and red lacquer cups on a floral cloth','A two-tier osechi set, with a spiny lobster in the front.',maxw=640)
 f_kagami=fig('kagami-mochi','Two stacked round white rice cakes topped with a small orange on green leaves, tied with red-and-white cord, with fern fronds and a red-and-white folded paper under them, on a small wooden stand','Kagami mochi: two stacked rice cakes with an orange on top.',maxw=640)
+f_ebi=fig('ebi-soba','A round beige bowl seen from above, with soba noodles in clear brown broth, chopped green scallions and a large piece of shrimp tempura lying across the top, on a dark wooden table','Toshikoshi soba with shrimp tempura.',maxw=640)
 f_soba=('' if CRED['nishin-soba'] is None else fig('nishin-soba','A gray-blue bowl of hot soba noodles in clear brown broth, topped with a glossy simmered fish fillet and a pile of chopped green scallions','Nishin soba: soba in hot broth, with simmered herring.',maxw=760))
 faqs=[
 ("What do Japanese people eat for New Year?","The core dishes are osechi (a set of preserved and simmered dishes in tiered boxes, eaten January 1–3), ozoni (a mochi soup), and toshikoshi soba on New Year's Eve. Many homes also display kagami mochi and eat it in January."),
@@ -107,6 +110,8 @@ main=f'''<main>
     <h2 id="soba">Toshikoshi Soba: New Year's Eve<span class="h2-jp">年越しそば</span></h2>
     <p>On December 31, many people eat soba. The name means "year-crossing soba." Reasons commonly given are that soba is easy to cut, so it stands for cutting off the troubles of the old year, and that the long noodles stand for a long life. Sources vary on these explanations, so I treat them as the usual reasons and not as proven history.</p>
     <p>The timing matters. According to Live Japan, eating it after midnight is thought to bring bad luck, so most people finish before the year turns. Many people eat it in the evening, and others have a small bowl late at night before visiting a shrine.</p>
+    {f_ebi}
+    <p>The bowl above is described on Wikimedia Commons as New Year's Eve soba from 2020, topped with shrimp tempura. Toppings vary by home and by shop. The custom is about the noodles and the timing, not the topping.</p>
     <h3>Nishin Soba: Soba with Herring</h3>
     {f_soba}
     <p>A New Year's Eve favorite in Kyoto is nishin soba, hot soba topped with simmered dried herring. {KYO} says that the old soba shop Matsuba, founded in 1861, invented it in 1882. {GLT} gives the same year and adds that the second owner combined dried herring with soba. Hokkaido also has nishin soba, because dried herring was a major product there. According to Magical Trip, the Hokkaido version uses a stronger soy sauce and the Kyoto one a lighter one, but that is one writer's comparison and not a rule. {FIJ} explains how migaki nishin, dried and deboned herring, was made for preservation.</p>
