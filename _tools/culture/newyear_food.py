@@ -45,7 +45,7 @@ KWJ=ext('https://web-japan.org/kidsweb/explore/calendar/january/kagamimochi.html
 KYO=ext('https://kyoto.travel/en/restaurants/39.html','Kyoto Travel','ny_kyotovtravel')
 GLT=ext('https://gltjp.com/en/directory/item/13230','GLTJP','ny_gltjp')
 FIJ=ext('https://foodinjapan.org/kansai/kyoto/nishin-soba','Food in Japan','ny_foodinjapan')
-f_ozoni=fig('ozoni-clear','A grey-and-white speckled bowl of clear brown soup with a pale, softly browned rice cake on top, sprigs of trefoil-like green leaves, a slice of orange carrot and chunks of root vegetables','Ozoni from the Kanto region, in a clear soy-flavored soup with a rice cake and trefoil-like greens.',hero=True)
+f_ozoni=fig('ozoni-clear','A grey-and-white speckled bowl of clear brown soup with a pale, softly browned rice cake on top, sprigs of trefoil-like green leaves, a slice of orange carrot and chunks of root vegetables','Ozoni from the Kanto region (eastern Japan, around Tokyo), in a clear soy-flavored soup with a rice cake and trefoil-like greens.',hero=True)
 f_fried=fig('ozoni-fried','A round wooden bowl of dark soup holding golden fried pieces, wild mountain vegetables including curled fern shoots, and chopped white and green scallions, on a polished wooden table','Ozoni with a dark broth, fried pieces, wild vegetables and scallions.',maxw=640)
 f_osechi=fig('osechi','Two lacquered tiered boxes filled with colorful small dishes, including a large red spiny lobster, pink-and-white fish cake, rolled omelet and simmered vegetables, beside a gold folding fan and red lacquer cups on a floral cloth','A two-tier osechi set, with a spiny lobster in the front.',maxw=640)
 f_kagami=fig('kagami-mochi','Two stacked round white rice cakes topped with a small orange on green leaves, tied with red-and-white cord, with fern fronds and a red-and-white folded paper under them, on a small wooden stand','Kagami mochi: two stacked rice cakes with an orange on top.',maxw=640)
@@ -53,7 +53,7 @@ f_ebi=fig('ebi-soba','A round beige bowl seen from above, with soba noodles in c
 f_soba=('' if CRED['nishin-soba'] is None else fig('nishin-soba','A gray-blue bowl of hot soba noodles in clear brown broth, topped with a glossy simmered fish fillet and a pile of chopped green scallions','Nishin soba: soba in hot broth, with simmered herring.',maxw=760))
 faqs=[
 ("What do Japanese people eat for New Year?","The core dishes are osechi (a set of preserved and simmered dishes in tiered boxes, eaten January 1–3), ozoni (a mochi soup), and toshikoshi soba on New Year's Eve. Many homes also display kagami mochi and eat it in January."),
-("What is the difference between ozoni in Kanto and Kansai?","JETRO describes the east as soy-based broth with roasted square mochi, and Kansai as round mochi, often in white miso soup as in Kyoto. These are tendencies, not rules, and ingredients vary house by house."),
+("What is the difference between ozoni in eastern and western Japan (Kanto and Kansai)?","JETRO describes the east as soy-based broth with roasted square mochi, and Kansai (western Japan, around Kyoto and Osaka) as round mochi, often in white miso soup as in Kyoto. These are tendencies, not rules, and ingredients vary house by house."),
 ("Why do people eat soba on New Year's Eve?","The reasons usually given are that soba is easy to cut, which stands for breaking away from the old year, and that its long shape stands for a long life. Sources differ on the details, so treat these as common explanations."),
 ("Should I eat toshikoshi soba exactly at midnight?","No. The usual custom is to finish it before the year turns. Live Japan notes that eating it after midnight is considered bad luck, so many people eat it in the evening."),
 ("Why is osechi eaten cold?","Tokyo Weekender gives two explanations for the old custom of avoiding work, cooking included, in the first days of the year: not to disturb the gods with cooking noise, or to give the cook a rest. JETRO also describes the dishes as strongly seasoned, so they keep. The tradition does not say it must be cold, but osechi is prepared ahead and eaten as it is."),
@@ -68,7 +68,7 @@ faq_html=''.join(f'''      <details class="faq-item">
 ''' for q,a in faqs)
 faq_ld=json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]},ensure_ascii=False,indent=2)
 TITLE="Japanese New Year Food Guide: Osechi, Ozoni, Kagami Mochi and Toshikoshi Soba"
-DESC="A licensed guide's English introduction to Japan's New Year foods: osechi dishes and their meanings, ozoni in Kanto and Kansai, kagami mochi and kagami biraki, and toshikoshi soba, with photos."
+DESC="A licensed guide's English introduction to Japan's New Year foods: osechi dishes and their meanings, ozoni in eastern Japan (Kanto) and western Japan (Kansai), kagami mochi and kagami biraki, and toshikoshi soba, with photos."
 URL=f"https://sacred-japan.net/culture/{S}/"
 OG="https://sacred-japan.net/images/og/og-culture-new-year-food.jpg"
 main=f'''<main>
@@ -129,7 +129,7 @@ main=f'''<main>
     <p>Osechi is the traditional New Year meal, eaten January 1–3 from stacked lacquer boxes called jubako. {JETRO} describes four tiers as traditional and two as more common today. Commons describes the set in the photograph as three-tiered, and two boxes are visible. The food is seasoned strongly so that it keeps, and the cook can rest while the deities visit. {TW} traces the custom to the Heian period (794–1185), when foods were offered to the gods on seasonal festival days, and says that by the Edo period it had grown into a full spread. It gives two reasons for the old habit of avoiding cooking in the first days of the year: not to disturb the gods with noise, or to give the cook a break.</p>
     <p>Each dish has a meaning, mostly wordplay. These are the ones you will most likely see:</p>
     <ul>
-      <li><strong>Kuromame (black soybeans):</strong> health and hard work. In parts of Kansai, tataki gobo (pounded burdock) takes its place in the basic trio (JETRO).</li>
+      <li><strong>Kuromame (black soybeans):</strong> health and hard work. In parts of Kansai (western Japan, around Kyoto and Osaka), tataki gobo (pounded burdock) takes its place in the basic trio (JETRO).</li>
       <li><strong>Kazunoko (herring roe):</strong> many children, because of the many eggs and the word for "number."</li>
       <li><strong>Tazukuri (small dried fish):</strong> a good harvest, because dried fish was once used to fertilize rice fields.</li>
       <li><strong>Datemaki (sweet rolled omelet):</strong> its scroll shape is linked with learning.</li>
@@ -141,10 +141,10 @@ main=f'''<main>
     <p>Jubako are often shown with pine, bamboo and plum, and with cranes and turtles for long life (JETRO). Modern sets also add roast beef and other newer items. Many people now buy osechi ready-made instead of cooking it. If you want to try one, ask about advance orders.</p>
 
     <h2 id="ozoni">Ozoni: The Mochi Soup<span class="h2-jp">お雑煮</span></h2>
-    <p>Ozoni is a soup with mochi, a part of the New Year meal. It is the dish that changes the most by region, and almost every family has its own version. Two broad patterns: {JETRO} describes Kanto as a soy-based clear broth with roasted square mochi, and Kansai as round mochi, often in a white miso soup, as in Kyoto. Stocks also differ and may use kombu, dried bonito, dried sardines or squid.</p>
-    <p>The bowl in the top photograph is described on Wikimedia Commons as ozoni from the Kanto region. It is a clear soup with a pale, softly browned rice cake, trefoil-like greens, carrot and root vegetables, which fits the east-Japan pattern above. I cannot tell the shape of the mochi from the photograph.</p>
+    <p>Ozoni is a soup with mochi, a part of the New Year meal. It is the dish that changes the most by region, and almost every family has its own version. Two broad patterns: {JETRO} describes Kanto (eastern Japan, around Tokyo) as a soy-based clear broth with roasted square mochi, and Kansai (western Japan, around Kyoto and Osaka) as round mochi, often in a white miso soup, as in Kyoto. Stocks also differ and may use kombu, dried bonito, dried sardines or squid.</p>
+    <p>The bowl in the top photograph is described on Wikimedia Commons as ozoni from the Kanto region (eastern Japan, around Tokyo). It is a clear soup with a pale, softly browned rice cake, trefoil-like greens, carrot and root vegetables, which fits the east-Japan pattern above. I cannot tell the shape of the mochi from the photograph.</p>
     {f_fried}
-    <p>The second bowl shows how far ozoni can go from the textbook version. Commons describes it as ozoni from a shop called Ryuzu no Chaya (龍頭之茶屋). It has a dark broth, golden fried pieces, wild mountain vegetables such as curled fern shoots, and scallions. I do not know where the shop is, so I will not call it a regional dish. Some areas use taro or tofu instead of mochi, and some have a sweet red bean ozoni. Treat the Kanto and Kansai split as a starting point, and ask the family or the restaurant what is in their bowl.</p>
+    <p>The second bowl shows how far ozoni can go from the textbook version. Commons describes it as ozoni from a shop called Ryuzu no Chaya (龍頭之茶屋). It has a dark broth, golden fried pieces, wild mountain vegetables such as curled fern shoots, and scallions. I do not know where the shop is, so I will not call it a regional dish. Some areas use taro or tofu instead of mochi, and some have a sweet red bean ozoni. Treat the eastern (Kanto) and western (Kansai) split as a starting point, and ask the family or the restaurant what is in their bowl.</p>
 
     <h2 id="faq">Frequently Asked Questions<span class="h2-jp">よくある質問</span></h2>
     <div class="faq-list">
