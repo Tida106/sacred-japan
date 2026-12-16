@@ -5,7 +5,7 @@ U='/mnt/user-data/uploads/'
 S='new-year-food'
 OUT=f'{R}/culture/{S}'
 os.makedirs(OUT+'/images',exist_ok=True)
-photos={'ozoni-clear':('4a3c32bd',1200),'ozoni-fried':('8f2202b2',1000),'osechi':('cbdbb81c',640),'kagami-mochi':('ff1e5c4b',800),'nishin-soba':('84311eaa',1200),'ebi-soba':('f0d6165a',1000)}
+photos={'ozoni-clear':('4a3c32bd',1200),'ozoni-fried':('8f2202b2',1000),'osechi':('cbdbb81c',640),'kagami-mochi':('ff1e5c4b',800),'nishin-soba':('84311eaa',1200),'ebi-soba':('f0d6165a',1000),'ozoni-white':('c916f3de',1000)}
 for k,(pre,mw) in photos.items():
     p=glob.glob(U+pre+'*')
     if not p: continue
@@ -25,6 +25,7 @@ CRED={'ozoni-clear':f'Photo: Ocdp, {CC0}, 1 January 2014, '+VIA%'https://commons
  'osechi':f'Photo: Sixgimic (author assumed by Commons from the copyright claims), {BYSA3} (also GFDL), 26 October 2006 (original upload date), '+VIA%'https://commons.wikimedia.org/wiki/File:Oseti.jpg',
  'kagami-mochi':f'Photo: midorisyu, {BY2}, 1 January 2008 (Flickr, license reviewed on Commons), '+VIA%'https://commons.wikimedia.org/wiki/File:Kagami_mochi_by_midorisyu.jpg',
  'nishin-soba':f'Photo: Raita Futo, {BY2}, 31 December 2016 (Flickr, license reviewed on Commons), '+VIA%'https://commons.wikimedia.org/wiki/File:New_years_herring_soba_25852099038.jpg',
+ 'ozoni-white':f'Photo: Kykk wiki, {CC0}, 14 January 2017, '+VIA%'https://commons.wikimedia.org/w/index.php?search=Shiromiso_zouni&title=Special:MediaSearch&type=image',
  'ebi-soba':f'Photo: 経済特区, {BYSA4}, 31 December 2020, '+VIA%'https://commons.wikimedia.org/w/index.php?search=%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%9D%E3%81%B02020&title=Special:MediaSearch&type=image'}
 DRAFT=False
 def credit(k): return CRED[k] or '<strong>[AUTHOR / LICENSE PENDING]</strong>'
@@ -46,6 +47,7 @@ KYO=ext('https://kyoto.travel/en/restaurants/39.html','Kyoto Travel','ny_kyotovt
 GLT=ext('https://gltjp.com/en/directory/item/13230','GLTJP','ny_gltjp')
 FIJ=ext('https://foodinjapan.org/kansai/kyoto/nishin-soba','Food in Japan','ny_foodinjapan')
 f_ozoni=fig('ozoni-clear','A grey-and-white speckled bowl of clear brown soup with a pale, softly browned rice cake on top, sprigs of trefoil-like green leaves, a slice of orange carrot and chunks of root vegetables','Ozoni from the Kanto region (eastern Japan, around Tokyo), in a clear soy-flavored soup with a rice cake and trefoil-like greens.',hero=True)
+f_white=fig('ozoni-white','A black lacquer bowl with its lid propped open, holding a creamy white-yellow soup with a green square, a piece of orange and a mound of fine bonito shavings, with a small plate of kombu and chopsticks on a red-and-black lacquer tray','White miso ozoni with bonito shavings in a black lacquer bowl.',maxw=640)
 f_fried=fig('ozoni-fried','A round wooden bowl of dark soup holding golden fried pieces, wild mountain vegetables including curled fern shoots, and chopped white and green scallions, on a polished wooden table','Ozoni with a dark broth, fried pieces, wild vegetables and scallions.',maxw=640)
 f_osechi=fig('osechi','Two lacquered tiered boxes filled with colorful small dishes, including a large red spiny lobster, pink-and-white fish cake, rolled omelet and simmered vegetables, beside a gold folding fan and red lacquer cups on a floral cloth','A two-tier osechi set, with a spiny lobster in the front.',maxw=640)
 f_kagami=fig('kagami-mochi','Two stacked round white rice cakes topped with a small orange on green leaves, tied with red-and-white cord, with fern fronds and a red-and-white folded paper under them, on a small wooden stand','Kagami mochi: two stacked rice cakes with an orange on top.',maxw=640)
@@ -143,8 +145,10 @@ main=f'''<main>
     <h2 id="ozoni">Ozoni: The Mochi Soup<span class="h2-jp">お雑煮</span></h2>
     <p>Ozoni is a soup with mochi, a part of the New Year meal. It is the dish that changes the most by region, and almost every family has its own version. Two broad patterns: {JETRO} describes Kanto (eastern Japan, around Tokyo) as a soy-based clear broth with roasted square mochi, and Kansai (western Japan, around Kyoto and Osaka) as round mochi, often in a white miso soup, as in Kyoto. Stocks also differ and may use kombu, dried bonito, dried sardines or squid.</p>
     <p>The bowl in the top photograph is described on Wikimedia Commons as ozoni from the Kanto region (eastern Japan, around Tokyo). It is a clear soup with a pale, softly browned rice cake, trefoil-like greens, carrot and root vegetables, which fits the east-Japan pattern above. I cannot tell the shape of the mochi from the photograph.</p>
+    {f_white}
+    <p>This is the western side of the split: white miso ozoni. The Japanese description on Wikimedia Commons calls it Kyoto-style white miso zoni (京風白味噌雑煮) served near Ginkaku-ji in Kyoto. The soup is pale and creamy, and the bowl holds a green piece, a piece of orange, and fine bonito shavings on top. I cannot tell from the photograph what the green and orange pieces are, or whether there is mochi under them. Kombu (kelp) is served on the side.</p>
     {f_fried}
-    <p>The second bowl shows how far ozoni can go from the textbook version. Commons describes it as ozoni from a shop called Ryuzu no Chaya (龍頭之茶屋). It has a dark broth, golden fried pieces, wild mountain vegetables such as curled fern shoots, and scallions. I do not know where the shop is, so I will not call it a regional dish. Some areas use taro or tofu instead of mochi, and some have a sweet red bean ozoni. Treat the eastern (Kanto) and western (Kansai) split as a starting point, and ask the family or the restaurant what is in their bowl.</p>
+    <p>The next bowl shows how far ozoni can go from the textbook version. Commons describes it as ozoni from a shop called Ryuzu no Chaya (龍頭之茶屋). It has a dark broth, golden fried pieces, wild mountain vegetables such as curled fern shoots, and scallions. I do not know where the shop is, so I will not call it a regional dish. Some areas use taro or tofu instead of mochi, and some have a sweet red bean ozoni. Treat the eastern (Kanto) and western (Kansai) split as a starting point, and ask the family or the restaurant what is in their bowl.</p>
 
     <h2 id="faq">Frequently Asked Questions<span class="h2-jp">よくある質問</span></h2>
     <div class="faq-list">
