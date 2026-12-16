@@ -197,6 +197,11 @@ main=f'''<main>
           <div class="related-card-title">🍜 Japanese Ramen Guide →</div>
           <div class="related-card-desc">Shoyu, miso, shio and tonkotsu explained, with a photo of each bowl.</div>
         </a>
+        <a class="related-card" href="/culture/new-year-food/" onclick="trackEvent('click','internal','related_noodles_to_new_year_food')">
+          <div class="related-card-label">SACRED JAPAN ／ GUIDE</div>
+          <div class="related-card-title">🎍 Japanese New Year Food Guide →</div>
+          <div class="related-card-desc">Toshikoshi soba, nishin soba, osechi, ozoni and kagami mochi.</div>
+        </a>
         <a class="related-card" href="/regional-food/" onclick="trackEvent('click','internal','related_noodles_to_food')">
           <div class="related-card-label">SACRED JAPAN ／ GUIDE</div>
           <div class="related-card-title">🍽️ Japan's Regional Cuisine →</div>
