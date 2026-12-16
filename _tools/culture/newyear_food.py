@@ -5,7 +5,7 @@ U='/mnt/user-data/uploads/'
 S='new-year-food'
 OUT=f'{R}/culture/{S}'
 os.makedirs(OUT+'/images',exist_ok=True)
-photos={'ozoni-clear':('4a3c32bd',1200),'ozoni-fried':('8f2202b2',1000),'osechi':('cbdbb81c',640),'kagami-mochi':('ff1e5c4b',800),'nishin-soba':('84311eaa',1200),'ebi-soba':('f0d6165a',1000),'ozoni-white':('c916f3de',1000)}
+photos={'ozoni-clear':('4a3c32bd',1200),'ozoni-fried':('8f2202b2',1000),'osechi':('cbdbb81c',640),'kagami-mochi':('ff1e5c4b',800),'nishin-soba':('84311eaa',1200),'ebi-soba':('f0d6165a',1000),'ozoni-white':('c916f3de',1000),'osechi-plate':('3e617d07',1000),'kazunoko':('a5f04a08',640),'kuromame':('68d45bc0',800),'kurikinton':('c1187abe',1000)}
 for k,(pre,mw) in photos.items():
     p=glob.glob(U+pre+'*')
     if not p: continue
@@ -26,6 +26,10 @@ CRED={'ozoni-clear':f'Photo: Ocdp, {CC0}, 1 January 2014, '+VIA%'https://commons
  'kagami-mochi':f'Photo: midorisyu, {BY2}, 1 January 2008 (Flickr, license reviewed on Commons), '+VIA%'https://commons.wikimedia.org/wiki/File:Kagami_mochi_by_midorisyu.jpg',
  'nishin-soba':f'Photo: Raita Futo, {BY2}, 31 December 2016 (Flickr, license reviewed on Commons), '+VIA%'https://commons.wikimedia.org/wiki/File:New_years_herring_soba_25852099038.jpg',
  'ozoni-white':f'Photo: Kykk wiki, {CC0}, 14 January 2017, '+VIA%'https://commons.wikimedia.org/w/index.php?search=Shiromiso_zouni&title=Special:MediaSearch&type=image',
+ 'osechi-plate':f'Photo: Raita Futo, {BY2}, 1 January 2017 (Flickr, license reviewed on Commons), '+VIA%'https://commons.wikimedia.org/wiki/File:New_Year_meals_39692819922.jpg',
+ 'kazunoko':f'Photo: kimubert, {BY2}, 30 December 2010 (Flickr, license reviewed on Commons), '+VIA%'https://commons.wikimedia.org/wiki/File:Kazunoko_5310618428.jpg',
+ 'kuromame':f'Photo: A10ml, public domain (released by the author), 6 January 2007, '+VIA%'https://commons.wikimedia.org/wiki/File:Kuromame.jpg',
+ 'kurikinton':f'Photo: Asturio Cantabrio, {BYSA4}, October 2025, '+VIA%'https://commons.wikimedia.org/wiki/File:Ena_Kawakamiya_Kurikinton_ac.jpg',
  'ebi-soba':f'Photo: 経済特区, {BYSA4}, 31 December 2020, '+VIA%'https://commons.wikimedia.org/w/index.php?search=%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%9D%E3%81%B02020&title=Special:MediaSearch&type=image'}
 DRAFT=False
 def credit(k): return CRED[k] or '<strong>[AUTHOR / LICENSE PENDING]</strong>'
@@ -51,6 +55,10 @@ f_white=fig('ozoni-white','A black lacquer bowl with its lid propped open, holdi
 f_fried=fig('ozoni-fried','A round wooden bowl of dark soup holding golden fried pieces, wild mountain vegetables including curled fern shoots, and chopped white and green scallions, on a polished wooden table','Ozoni with a dark broth, fried pieces, wild vegetables and scallions.',maxw=640)
 f_osechi=fig('osechi','Two lacquered tiered boxes filled with colorful small dishes, including a large red spiny lobster, pink-and-white fish cake, rolled omelet and simmered vegetables, beside a gold folding fan and red lacquer cups on a floral cloth','A two-tier osechi set, with a spiny lobster in the front.',maxw=640)
 f_kagami=fig('kagami-mochi','Two stacked round white rice cakes topped with a small orange on green leaves, tied with red-and-white cord, with fern fronds and a red-and-white folded paper under them, on a small wooden stand','Kagami mochi: two stacked rice cakes with an orange on top.',maxw=640)
+f_plate=fig('osechi-plate','A speckled cream-and-brown plate with thick slices of yellow rolled omelet with scalloped edges, dark rolled kelp pieces with a pink filling, and a pile of small glazed dried fish','Datemaki, kelp rolls and small dried fish on one plate.',maxw=760)
+f_kazu=fig('kazunoko','Several long pale-yellow strips of herring roe made of tiny eggs, lying in clear liquid in a white bowl with an orange swirl pattern on a dark wooden tray','Kazunoko, herring roe.',maxw=520)
+f_kuro=fig('kuromame','A small pile of glossy, dark purple-black simmered soybeans in a pale pink dish','Kuromame, sweet black soybeans.',maxw=640)
+f_kuri=fig('kurikinton','A soft, pale yellow mound of chestnut paste, shaped with a small peak, on a round red lacquer plate with a gold wave pattern in the corner','Chestnut kinton, a sweet made from chestnut paste.',maxw=760)
 f_ebi=fig('ebi-soba','A round beige bowl seen from above, with soba noodles in clear brown broth, chopped green scallions and a large piece of shrimp tempura lying across the top, on a dark wooden table','Toshikoshi soba with shrimp tempura.',maxw=640)
 f_soba=('' if CRED['nishin-soba'] is None else fig('nishin-soba','A gray-blue bowl of hot soba noodles in clear brown broth, topped with a glossy simmered fish fillet and a pile of chopped green scallions','Nishin soba: soba in hot broth, with simmered herring.',maxw=760))
 faqs=[
@@ -140,6 +148,14 @@ main=f'''<main>
       <li><strong>Kurikinton (sweet potato and chestnut paste):</strong> gold color, so wealth.</li>
       <li><strong>Kombu (kelp):</strong> a pun with yorokobu, "to be glad."</li>
     </ul>
+    <p>Here is how a few of them look in real life. On one plate you can see the yellow slices of datemaki, rolls of kombu (kelp) with a pink filling that I cannot identify, and a small heap of glazed dried fish, the tazukuri above. Commons lists them as datemaki, tazukuri and kobumaki ("kombu roll").</p>
+    {f_plate}
+    <p>Kazunoko is herring roe, in long pale strips made of countless tiny eggs. In the photograph it sits in liquid, which I take to be the soaking water or a seasoning broth, but I cannot tell which. The many eggs are why it stands for many children.</p>
+    {f_kazu}
+    <p>Kuromame are black soybeans, simmered until they turn soft and glossy. The sheen in the photograph is typical of a good batch. As the list above says, they stand for health and hard work.</p>
+    {f_kuro}
+    <p>Kurikinton is the golden dish. The osechi version is usually sweet potato mashed with chestnuts. The photograph shows a related sweet, chestnut kinton from a shop in Ena, Gifu Prefecture (Commons description). It is sold as a wagashi, not as part of an osechi set, but it shows the same soft, golden, mashed texture.</p>
+    {f_kuri}
     <p>Jubako are often shown with pine, bamboo and plum, and with cranes and turtles for long life (JETRO). Modern sets also add roast beef and other newer items. Many people now buy osechi ready-made instead of cooking it. If you want to try one, ask about advance orders.</p>
 
     <h2 id="ozoni">Ozoni: The Mochi Soup<span class="h2-jp">お雑煮</span></h2>
