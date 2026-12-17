@@ -158,6 +158,16 @@ main=f'''<main>
     {f_kuri}
     <p>Jubako are often shown with pine, bamboo and plum, and with cranes and turtles for long life (JETRO). Modern sets also add roast beef and other newer items. Many people now buy osechi ready-made instead of cooking it. If you want to try one, ask about advance orders.</p>
 
+    <h3>Want to Make It Yourself? English Recipes</h3>
+    <p>Osechi takes several days of cooking, so most home cooks make only a few dishes and buy the rest. If you want to try, these English-language sites have step-by-step recipes. I checked that each page exists; I have not cooked from them, so read the full recipe before you shop.</p>
+    <ul>
+      <li><a href="https://www.justonecookbook.com/traditional-osechi-ryori-recipes/" class="inline-link" target="_blank" rel="noopener">Just One Cookbook: Traditional Osechi Ryori Recipes</a>: a roundup with recipes for kuromame, datemaki, kurikinton, kazunoko, tazukuri and ozoni (Kanto and Kansai styles). A good place to start.</li>
+      <li><a href="https://www.justonecookbook.com/osechi-ryori/" class="inline-link" target="_blank" rel="noopener">Just One Cookbook: Guide to Osechi Ryori</a>: what osechi is, what each dish means, and how to plan, store and reheat it.</li>
+      <li><a href="https://www.justonecookbook.com/osechi-cooking-timeline/" class="inline-link" target="_blank" rel="noopener">Osechi Cooking Timeline</a> and <a href="https://www.justonecookbook.com/how-to-pack-osechi-ryori" class="inline-link" target="_blank" rel="noopener">How to Pack Osechi in 3-Tier Boxes</a>: a make-ahead schedule and a step-by-step packing guide for the jubako.</li>
+      <li><a href="https://norecipes.com/kuromame-black-soybeans/" class="inline-link" target="_blank" rel="noopener">Norecipes: Kuromame (Japanese Black Soybeans)</a>: a full recipe with pressure-cooker and stovetop directions, if you want to try just one dish.</li>
+      <li><a href="https://japanesecooking101.com/tag/osechi" class="inline-link" target="_blank" rel="noopener">Japanese Cooking 101: Osechi recipes</a>: single-dish recipes such as Tokyo-style and Kyoto-style ozoni, kobumaki and shrimp umani.</li>
+    </ul>
+
     <h2 id="ozoni">Ozoni: The Mochi Soup<span class="h2-jp">お雑煮</span></h2>
     <p>Ozoni is a soup with mochi, a part of the New Year meal. It is the dish that changes the most by region, and almost every family has its own version. Two broad patterns: {JETRO} describes Kanto (eastern Japan, around Tokyo) as a soy-based clear broth with roasted square mochi, and Kansai (western Japan, around Kyoto and Osaka) as round mochi, often in a white miso soup, as in Kyoto. Stocks also differ and may use kombu, dried bonito, dried sardines or squid.</p>
     <p>The bowl in the top photograph is described on Wikimedia Commons as ozoni from the Kanto region (eastern Japan, around Tokyo). It is a clear soup with a pale, softly browned rice cake, trefoil-like greens, carrot and root vegetables, which fits the east-Japan pattern above. I cannot tell the shape of the mochi from the photograph.</p>
