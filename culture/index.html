@@ -639,6 +639,33 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
 .nav-logo-jp,.nav-links>li>a::after{text-shadow:0 1px 0 #6c2170,0 2px 0 #5d1b63,0 3px 0 #4f1555,0 6px 6px rgba(45,0,45,.5)!important}
 }
 </style>
+<style id="culture-jump">
+.cj-intro{font-size:19px;line-height:1.8;color:var(--sumi-light);margin:0 0 22px}
+.cj-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0 0 44px}
+.cj-card{display:block;text-decoration:none;border:4px solid var(--c);background:#fff;border-radius:12px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.cj-card:hover{transform:translateY(-3px);box-shadow:0 6px 16px rgba(0,0,0,.15)}
+.cj-card .ph{aspect-ratio:16/10;background:var(--t);overflow:hidden}
+.cj-card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.cj-card .lb{background:var(--c);padding:9px 6px 11px;text-align:center;color:#1f2a25}
+.cj-card .k{font-family:'Shippori Mincho','Noto Serif JP',serif;font-size:28px;line-height:1.15;font-weight:600}
+.cj-card .e{font-size:16px;font-weight:600;line-height:1.25;margin-top:2px}
+.cj-card .n{font-size:14px;margin-top:1px}
+.cj-bar{position:fixed;left:0;right:0;z-index:90;background:#fff;border-bottom:1px solid #cfe3da;box-shadow:0 3px 10px rgba(0,0,0,.12);display:flex;gap:8px;padding:8px 14px;overflow-x:auto;justify-content:center;transform:translateY(-130%);transition:transform .25s;visibility:hidden}
+.cj-bar.show{transform:none;visibility:visible}
+.cj-chip{flex:0 0 auto;text-decoration:none;font-size:15px;font-weight:600;padding:8px 16px;border-radius:999px;background:var(--c);color:#1f2a25;border:3px solid var(--c);white-space:nowrap}
+.cj-chip.on{border-color:#1f2a25}
+.group-head .cj-k{display:inline-block;background:var(--c);color:#1f2a25;font-family:'Shippori Mincho','Noto Serif JP',serif;font-weight:600;font-size:20px;padding:2px 12px;border-radius:8px;margin-right:2px}
+.group-head .rule{height:4px!important;background:var(--c)!important;border-radius:2px}
+.group-head[id]{scroll-margin-top:210px}
+@media (max-width:900px){
+.cj-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cj-cards .cj-card:last-child{grid-column:1/-1}
+.cj-cards .cj-card:last-child .ph{aspect-ratio:16/6}
+.cj-bar{justify-content:flex-start}
+.cj-card .k{font-size:24px}
+.group-head[id]{scroll-margin-top:150px}
+}
+</style>
 </head>
 <body>
 
@@ -794,64 +821,26 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
 <!-- ── MAIN ── -->
 <main>
 
-  <p class="hub-intro">Sacred Japan is built around shrines and temples — but a full visit to Japan stretches far beyond them. The <strong>four cultural guides</strong> below explore the country's <strong>castles</strong>, its <strong>traditional crafts</strong>, the <strong>regional food</strong> that defines each part of the archipelago, and the <strong>anime pilgrimage spots</strong> that turn fans into travelers. Use them as starting points to plan a deeper trip. Below them, our <strong>Shinto and etiquette guides</strong> explain what you are looking at — and how to behave — once you arrive at a shrine or temple.</p>
+  <p class="cj-intro">Sacred Japan is built around shrines and temples — but a full visit to Japan stretches far beyond them. Pick a topic to jump straight to its guides.</p>
+<div class="cj-cards" id="cjCards">
+<a class="cj-card" href="#shinto" style="--c:#ff8a7a;--t:#ffe3de" onclick="trackEvent('click','internal','culture_jump_shinto')"><div class="ph"><picture><source srcset="/images/hub/what-is-shinto.webp" type="image/webp"><img src="/images/hub/what-is-shinto.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="lb"><div class="k">神 &amp; 仏</div><div class="e">Shinto &amp; Buddhism</div><div class="n">12 guides</div></div></a>
+<a class="cj-card" href="#food" style="--c:#ffd23f;--t:#fff3c4" onclick="trackEvent('click','internal','culture_jump_food')"><div class="ph"><picture><source srcset="/images/hub/culture-food.webp" type="image/webp"><img src="/images/hub/culture-food.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="lb"><div class="k">食</div><div class="e">Food</div><div class="n">9 guides</div></div></a>
+<a class="cj-card" href="#samurai" style="--c:#6cc3ff;--t:#d9efff" onclick="trackEvent('click','internal','culture_jump_samurai')"><div class="ph"><picture><source srcset="/images/hub/samurai-and-ninja.webp" type="image/webp"><img src="/images/hub/samurai-and-ninja.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="lb"><div class="k">侍 &amp; 城</div><div class="e">Samurai &amp; Castles</div><div class="n">6 guides</div></div></a>
+<a class="cj-card" href="#arts" style="--c:#5fdca0;--t:#d4f5e4" onclick="trackEvent('click','internal','culture_jump_arts')"><div class="ph"><picture><source srcset="/images/hub/tea-ceremony.webp" type="image/webp"><img src="/images/hub/tea-ceremony.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="lb"><div class="k">芸 &amp; 伝統</div><div class="e">Arts &amp; Tradition</div><div class="n">9 guides</div></div></a>
+<a class="cj-card" href="#anime" style="--c:#c9a2ff;--t:#eadcff" onclick="trackEvent('click','internal','culture_jump_anime')"><div class="ph"><picture><source srcset="/images/hub/culture-anime.webp" type="image/webp"><img src="/images/hub/culture-anime.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="lb"><div class="k">漫</div><div class="e">Anime &amp; Manga</div><div class="n">3 guides</div></div></a>
+</div>
+<div class="cj-bar" id="cjBar" aria-label="Jump to a topic">
+<a class="cj-chip" data-g="shinto" href="#shinto" style="--c:#ff8a7a">神 &amp; 仏</a>
+<a class="cj-chip" data-g="food" href="#food" style="--c:#ffd23f">食</a>
+<a class="cj-chip" data-g="samurai" href="#samurai" style="--c:#6cc3ff">侍 &amp; 城</a>
+<a class="cj-chip" data-g="arts" href="#arts" style="--c:#5fdca0">芸 &amp; 伝統</a>
+<a class="cj-chip" data-g="anime" href="#anime" style="--c:#c9a2ff">漫</a>
+</div>
 
-  <!-- Cultural Hubs -->
-  <div class="group-head">
-    <h2 class="en">Explore Japan's Culture</h2>
-    <span class="jp">日本文化を旅する</span>
-    <span class="rule"></span>
-  </div>
-  <div class="group-grid">
-
-    <a class="hub-card has-ph" href="/castles/" onclick="trackEvent('click','internal','culture_hub_to_castles')" style="border-top:3px solid var(--kon);"><div class="hc-ph"><picture><source srcset="/images/hub/culture-castles.webp" type="image/webp"><img src="/images/hub/culture-castles.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kon);">CULTURE 01 ／ 日本の城</div>
-      <div class="hub-card-title">🏯 Japan's 12 Surviving Original Castles →</div>
-      <div class="hub-card-desc">Of Japan's hundreds of castles, only 12 still have their original wooden keeps — the 5 National Treasures and 7 Important Cultural Properties.</div>
-    </div></a>
-
-    <a class="hub-card has-ph" href="/culture/martial-arts/" onclick="trackEvent('click','internal','culture_hub_to_martial_arts')" style="border-top:3px solid var(--beni);"><div class="hc-ph"><picture><source srcset="/images/hub/martial-arts.webp" type="image/webp"><img src="/images/hub/martial-arts.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--beni);">GUIDE 29 ／ 武道</div>
-      <div class="hub-card-title">&#129355; Japanese Martial Arts Guide →</div>
-      <div class="hub-card-desc">How jujutsu began as grappling in armor, how judo and kendo grew from it, and where to watch or try a class.</div>
-    </div></a>
-
-    <a class="hub-card has-ph" href="/culture/manga-anime-history/" onclick="trackEvent('click','internal','culture_hub_to_manga_anime_history')" style="border-top:3px solid var(--beni);"><div class="hc-ph"><picture><source srcset="/images/hub/manga-anime-history.webp" type="image/webp"><img src="/images/hub/manga-anime-history.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--beni);">GUIDE 30 ／ 漫画とアニメ</div>
-      <div class="hub-card-title">📜 Manga &amp; Anime History Guide →</div>
-      <div class="hub-card-desc">From the frolicking-animals scrolls at Kozan-ji to Tezuka, Ghibli and Pokemon, with museums to visit.</div>
-    </div></a>
-
-    <a class="hub-card has-ph" href="/culture/unique-omamori/" onclick="trackEvent('click','internal','culture_hub_to_unique_omamori')" style="border-top:3px solid var(--beni-light);"><div class="hc-ph"><picture><source srcset="/images/hub/unique-omamori.webp" type="image/webp"><img src="/images/hub/unique-omamori.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--beni);">GUIDE 31 ／ 個性的なお守り</div>
-      <div class="hub-card-title">📿 Unique Omamori Guide →</div>
-      <div class="hub-card-desc">Wearable bracelets, Sanrio, panda, ginkgo and IT-chip charms at Tokyo shrines, with prices and how to receive one.</div>
-    </div></a>
-
-    <a class="hub-card has-ph" href="/crafts/" onclick="trackEvent('click','internal','culture_hub_to_crafts')" style="border-top:3px solid var(--bronze);"><div class="hc-ph"><picture><source srcset="/images/hub/culture-crafts.webp" type="image/webp"><img src="/images/hub/culture-crafts.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--bronze);">CULTURE 02 ／ 伝統工芸</div>
-      <div class="hub-card-title">🎨 Japan's 18 Traditional Crafts →</div>
-      <div class="hub-card-desc">A guided tour of 18 crafts across 9 regions — from Ainu wood carving and Nambu ironware to Wajima lacquer, Kyoto silks, and Ryukyu Bingata.</div>
-    </div></a>
-
-    <a class="hub-card has-ph" href="/anime/" onclick="trackEvent('click','internal','culture_hub_to_anime')" style="border-top:3px solid var(--beni-light);"><div class="hc-ph"><picture><source srcset="/images/hub/culture-anime.webp" type="image/webp"><img src="/images/hub/culture-anime.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--beni-light);">CULTURE 03 ／ アニメ聖地</div>
-      <div class="hub-card-title">🌸 Anime Pilgrimage: 18 Sacred Spots →</div>
-      <div class="hub-card-desc">A pilgrimage guide to 18 of Japan's most beloved anime locations — from <em>Your Name</em>'s Tokyo staircase and Lake Suwa to <em>Demon Slayer</em>'s Kamado Shrine in Fukuoka.</div>
-    </div></a>
-
-    <a class="hub-card has-ph" href="/regional-food/" onclick="trackEvent('click','internal','culture_hub_to_food')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/culture-food.webp" type="image/webp"><img src="/images/hub/culture-food.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">CULTURE 04 ／ 郷土料理</div>
-      <div class="hub-card-title">🍜 Japan's Regional Cuisine →</div>
-      <div class="hub-card-desc">A culinary journey through 9 regions and 24 signature dishes — from Sapporo miso ramen and Sendai gyutan to Hakata tonkotsu and Okinawa goya champuru.</div>
-    </div></a>
-
-  </div>
-
-  <!-- Shinto, Shrines & Etiquette -->
-  <div class="group-head">
-    <h2 class="en">Shinto, Shrines &amp; Etiquette</h2>
-    <span class="jp">神道と参拝の作法</span>
+    <div class="group-head" id="shinto" style="--c:#ff8a7a">
+    <span class="cj-k">神 &amp; 仏</span>
+    <h2 class="en">Shinto &amp; Buddhism</h2>
+    <span class="jp">神道と仏教</span>
     <span class="rule"></span>
   </div>
   <div class="group-grid">
@@ -873,6 +862,7 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
       <div class="hub-card-title">🏛️ Shrine vs Temple in Japan →</div>
       <div class="hub-card-desc">The visual differences, prayer rituals, and history — and how to tell a shrine from a temple in three seconds.</div>
     </div></a>
+
     <a class="hub-card has-ph" href="/culture/what-is-buddhism/" onclick="trackEvent('click','internal','culture_hub_to_buddhism')" style="border-top:3px solid var(--bronze);"><div class="hc-ph"><picture><source srcset="/images/hub/what-is-buddhism.webp" type="image/webp"><img src="/images/hub/what-is-buddhism.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
       <div class="hub-card-label" style="color:var(--bronze);">GUIDE 28 ／ 日本の仏教</div>
       <div class="hub-card-title">&#9784;&#65039; What Is Buddhism in Japan →</div>
@@ -889,6 +879,12 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
       <div class="hub-card-label" style="color:var(--beni-light);">GUIDE 05 ／ お守り</div>
       <div class="hub-card-title">🧿 The Complete Omamori Guide →</div>
       <div class="hub-card-desc">Choosing, carrying, and returning Japan's sacred protective charms.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/unique-omamori/" onclick="trackEvent('click','internal','culture_hub_to_unique_omamori')" style="border-top:3px solid var(--beni-light);"><div class="hc-ph"><picture><source srcset="/images/hub/unique-omamori.webp" type="image/webp"><img src="/images/hub/unique-omamori.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--beni);">GUIDE 31 ／ 個性的なお守り</div>
+      <div class="hub-card-title">📿 Unique Omamori Guide →</div>
+      <div class="hub-card-desc">Wearable bracelets, Sanrio, panda, ginkgo and IT-chip charms at Tokyo shrines, with prices and how to receive one.</div>
     </div></a>
 
     <a class="hub-card has-ph" href="/culture/three-sacred-treasures/" onclick="trackEvent('click','internal','culture_hub_to_three_sacred_treasures')" style="border-top:3px solid var(--kon);"><div class="hc-ph"><picture><source srcset="/images/hub/three-sacred-treasures.webp" type="image/webp"><img src="/images/hub/three-sacred-treasures.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
@@ -909,6 +905,132 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
       <div class="hub-card-desc">Japan's household Shinto altar — what's inside, where it's placed, and how it differs from a butsudan.</div>
     </div></a>
 
+    <a class="hub-card has-ph" href="/culture/japanese-mythology/" onclick="trackEvent('click','internal','culture_hub_to_mythology')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/japanese-mythology.webp" type="image/webp"><img src="/images/hub/japanese-mythology.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 26 ／ 日本神話</div>
+      <div class="hub-card-title">&#9961;&#65039; Japanese Mythology Guide →</div>
+      <div class="hub-card-desc">Who Izanagi, Amaterasu, Susanoo and Okuninushi are, what the Kojiki says happened, why the gods meet in Izumo each lunar October, and the real shrines where each story is set.</div></div></a>
+
+    <a class="hub-card has-ph" href="/culture/shrine-architecture/" onclick="trackEvent('click','internal','culture_hub_to_shrine_architecture')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/shrine-architecture.webp" type="image/webp"><img src="/images/hub/shrine-architecture.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 27 ／ 神社建築</div>
+      <div class="hub-card-title">&#9961;&#65039; Shrine Architecture Guide →</div>
+      <div class="hub-card-desc">How to read a Shinto shrine: the honden, haiden and torii, what the chigi and katsuogi on the roof can tell you, the main styles from Ise to Izumo to Nikko, and how shrine carpenters build.</div></div></a>
+
+  </div>
+
+  <div class="group-head" id="food" style="--c:#ffd23f">
+    <span class="cj-k">食</span>
+    <h2 class="en">Food</h2>
+    <span class="jp">日本の食</span>
+    <span class="rule"></span>
+  </div>
+  <div class="group-grid">
+
+    <a class="hub-card has-ph" href="/regional-food/" onclick="trackEvent('click','internal','culture_hub_to_food')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/culture-food.webp" type="image/webp"><img src="/images/hub/culture-food.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">CULTURE 04 ／ 郷土料理</div>
+      <div class="hub-card-title">🍜 Japan's Regional Cuisine →</div>
+      <div class="hub-card-desc">A culinary journey through 9 regions and 24 signature dishes — from Sapporo miso ramen and Sendai gyutan to Hakata tonkotsu and Okinawa goya champuru.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/popular-dishes/" onclick="trackEvent('click','internal','culture_hub_to_dishes')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/popular-dishes.webp" type="image/webp"><img src="/images/hub/popular-dishes.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 14 ／ 人気料理</div>
+      <div class="hub-card-title">🍱 Popular Japanese Dishes Guide →</div>
+      <div class="hub-card-desc">Sukiyaki in Kanto and Kansai styles, tempura and tendon, tonkatsu, karaage, gyudon, oyakodon and katsudon, with photos and ordering tips.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/ramen/" onclick="trackEvent('click','internal','culture_hub_to_ramen')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/ramen.webp" type="image/webp"><img src="/images/hub/ramen.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 11 ／ ラーメン</div>
+      <div class="hub-card-title">🍜 Japanese Ramen Guide →</div>
+      <div class="hub-card-desc">Shoyu, miso, shio and tonkotsu explained, with a photo of each bowl and simple tips for ordering.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/noodles/" onclick="trackEvent('click','internal','culture_hub_to_noodles')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/noodles.webp" type="image/webp"><img src="/images/hub/noodles.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 12 ／ 麺</div>
+      <div class="hub-card-title">🍜 Japanese Noodles Guide →</div>
+      <div class="hub-card-desc">Soba, udon, yakisoba, somen and cold ramen, with photos and tips for reading the menu.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/yakitori/" onclick="trackEvent('click','internal','culture_hub_to_yakitori')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/yakitori.webp" type="image/webp"><img src="/images/hub/yakitori.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 15 ／ 焼き鳥</div>
+      <div class="hub-card-title">🍢 Yakitori Guide →</div>
+      <div class="hub-card-desc">Negima, tsukune, sasami and seseri explained, salt versus sauce, and how to order at an izakaya, with photos.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/bread/" onclick="trackEvent('click','internal','culture_hub_to_bread')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/bread.webp" type="image/webp"><img src="/images/hub/bread.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 16 ／ パン</div>
+      <div class="hub-card-title">🥐 Japanese Bread Guide →</div>
+      <div class="hub-card-desc">Anpan, melonpan, curry bread, yakisoba-pan and agepan, plus tamago sando, fruit sando and Nagoya ogura toast, with photos.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/wagashi/" onclick="trackEvent('click','internal','culture_hub_to_wagashi')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/wagashi.webp" type="image/webp"><img src="/images/hub/wagashi.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 17 ／ 和菓子</div>
+      <div class="hub-card-title">🍡 Japanese Sweets (Wagashi) Guide →</div>
+      <div class="hub-card-desc">Ichigo daifuku, yokan, uiro, taiyaki, dorayaki, warabimochi, monaka, nerikiri, anmitsu, kintsuba, amanatto, mame daifuku and senbei, plus gohei mochi and daigaku imo, with photos and honest notes on what is claimed.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/japanese-sweets/" onclick="trackEvent('click','internal','culture_hub_to_sweets')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/japanese-sweets.webp" type="image/webp"><img src="/images/hub/japanese-sweets.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 13 ／ お菓子</div>
+      <div class="hub-card-title">🍬 Japanese Snacks &amp; Sweets Souvenirs →</div>
+      <div class="hub-card-desc">Ten cheap, popular sweets, from Pocky and Kit Kat to castella, plus what Japanese people snack on.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/new-year-food/" onclick="trackEvent('click','internal','culture_hub_to_new_year_food')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/new-year-food.webp" type="image/webp"><img src="/images/hub/new-year-food.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 35 ／ お正月の食べ物</div>
+      <div class="hub-card-title">&#127885; New Year Food Guide →</div>
+      <div class="hub-card-desc">Osechi dishes and their meanings, ozoni in Kanto and Kansai, kagami mochi and kagami biraki, and toshikoshi soba with nishin soba.</div></div></a>
+
+  </div>
+
+  <div class="group-head" id="samurai" style="--c:#6cc3ff">
+    <span class="cj-k">侍 &amp; 城</span>
+    <h2 class="en">Samurai &amp; Castles</h2>
+    <span class="jp">侍と城</span>
+    <span class="rule"></span>
+  </div>
+  <div class="group-grid">
+
+    <a class="hub-card has-ph" href="/castles/" onclick="trackEvent('click','internal','culture_hub_to_castles')" style="border-top:3px solid var(--kon);"><div class="hc-ph"><picture><source srcset="/images/hub/culture-castles.webp" type="image/webp"><img src="/images/hub/culture-castles.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kon);">CULTURE 01 ／ 日本の城</div>
+      <div class="hub-card-title">🏯 Japan's 12 Surviving Original Castles →</div>
+      <div class="hub-card-desc">Of Japan's hundreds of castles, only 12 still have their original wooden keeps — the 5 National Treasures and 7 Important Cultural Properties.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/samurai-and-ninja/" onclick="trackEvent('click','internal','culture_hub_to_samurai_ninja')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/samurai-and-ninja.webp" type="image/webp"><img src="/images/hub/samurai-and-ninja.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 18 ／ 侍と忍者</div>
+      <div class="hub-card-title">⚔️ Samurai &amp; Ninja Feature →</div>
+      <div class="hub-card-desc">Where to see them, experiences and festivals, when to go, and the manga and anime to read first.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/samurai/" onclick="trackEvent('click','internal','culture_hub_to_samurai')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/samurai.webp" type="image/webp"><img src="/images/hub/samurai.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 19 ／ 侍</div>
+      <div class="hub-card-title">⚔️ Samurai Guide →</div>
+      <div class="hub-card-desc">History, how the era ended, armor and swords in castles, samurai towns to walk, and the Soma Nomaoi festival.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/ninja/" onclick="trackEvent('click','internal','culture_hub_to_ninja')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/ninja.webp" type="image/webp"><img src="/images/hub/ninja.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 20 ／ 忍者</div>
+      <div class="hub-card-title">🥷 Ninja Guide →</div>
+      <div class="hub-card-desc">Iga and Koka, the Ninja Museum of Igaryu, Koka Ninja Village, trick houses, the Ninja Festa, Naruto and Basilisk.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/martial-arts/" onclick="trackEvent('click','internal','culture_hub_to_martial_arts')" style="border-top:3px solid var(--beni);"><div class="hc-ph"><picture><source srcset="/images/hub/martial-arts.webp" type="image/webp"><img src="/images/hub/martial-arts.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--beni);">GUIDE 29 ／ 武道</div>
+      <div class="hub-card-title">&#129355; Japanese Martial Arts Guide →</div>
+      <div class="hub-card-desc">How jujutsu began as grappling in armor, how judo and kendo grew from it, and where to watch or try a class.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/sumo/" onclick="trackEvent('click','internal','culture_hub_to_sumo')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/sumo.webp" type="image/webp"><img src="/images/hub/sumo.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 23 ／ 相撲</div>
+      <div class="hub-card-title">🧂 Sumo Guide →</div>
+      <div class="hub-card-desc">Why the ring is treated like a shrine, what the salt and stamping mean, the six tournaments, how to buy tickets, morning practice and the shrines where sumo began.</div>
+    </div></a>
+
+  </div>
+
+  <div class="group-head" id="arts" style="--c:#5fdca0">
+    <span class="cj-k">芸 &amp; 伝統</span>
+    <h2 class="en">Arts &amp; Tradition</h2>
+    <span class="jp">芸能と伝統</span>
+    <span class="rule"></span>
+  </div>
+  <div class="group-grid">
+
     <a class="hub-card has-ph" href="/culture/tea-ceremony/" onclick="trackEvent('click','internal','culture_hub_to_tea_ceremony')" style="border-top:3px solid var(--matcha);"><div class="hc-ph"><picture><source srcset="/images/hub/tea-ceremony.webp" type="image/webp"><img src="/images/hub/tea-ceremony.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
       <div class="hub-card-label" style="color:var(--matcha);">GUIDE 09 ／ 茶道</div>
       <div class="hub-card-title">🍵 The Japanese Tea Ceremony Guide →</div>
@@ -921,69 +1043,13 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
       <div class="hub-card-desc">Flower arranging in Japan: its history, the main schools, how to look at an arrangement, and where to try it.</div>
     </div></a>
 
-    <a class="hub-card has-ph" href="/culture/ramen/" onclick="trackEvent('click','internal','culture_hub_to_ramen')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/ramen.webp" type="image/webp"><img src="/images/hub/ramen.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 11 ／ ラーメン</div>
-      <div class="hub-card-title">🍜 Japanese Ramen Guide →</div>
-      <div class="hub-card-desc">Shoyu, miso, shio and tonkotsu explained, with a photo of each bowl and simple tips for ordering.</div>
-    </div></a>
-    <a class="hub-card has-ph" href="/culture/noodles/" onclick="trackEvent('click','internal','culture_hub_to_noodles')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/noodles.webp" type="image/webp"><img src="/images/hub/noodles.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 12 ／ 麺</div>
-      <div class="hub-card-title">🍜 Japanese Noodles Guide →</div>
-      <div class="hub-card-desc">Soba, udon, yakisoba, somen and cold ramen, with photos and tips for reading the menu.</div>
-    </div></a>
-    <a class="hub-card has-ph" href="/culture/japanese-sweets/" onclick="trackEvent('click','internal','culture_hub_to_sweets')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/japanese-sweets.webp" type="image/webp"><img src="/images/hub/japanese-sweets.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 13 ／ お菓子</div>
-      <div class="hub-card-title">🍬 Japanese Snacks &amp; Sweets Souvenirs →</div>
-      <div class="hub-card-desc">Ten cheap, popular sweets, from Pocky and Kit Kat to castella, plus what Japanese people snack on.</div>
-    </div></a>
-    <a class="hub-card has-ph" href="/culture/popular-dishes/" onclick="trackEvent('click','internal','culture_hub_to_dishes')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/popular-dishes.webp" type="image/webp"><img src="/images/hub/popular-dishes.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 14 ／ 人気料理</div>
-      <div class="hub-card-title">🍱 Popular Japanese Dishes Guide →</div>
-      <div class="hub-card-desc">Sukiyaki in Kanto and Kansai styles, tempura and tendon, tonkatsu, karaage, gyudon, oyakodon and katsudon, with photos and ordering tips.</div>
-    </div></a>
-    <a class="hub-card has-ph" href="/culture/yakitori/" onclick="trackEvent('click','internal','culture_hub_to_yakitori')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/yakitori.webp" type="image/webp"><img src="/images/hub/yakitori.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 15 ／ 焼き鳥</div>
-      <div class="hub-card-title">🍢 Yakitori Guide →</div>
-      <div class="hub-card-desc">Negima, tsukune, sasami and seseri explained, salt versus sauce, and how to order at an izakaya, with photos.</div>
-    </div></a>
-    <a class="hub-card has-ph" href="/culture/bread/" onclick="trackEvent('click','internal','culture_hub_to_bread')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/bread.webp" type="image/webp"><img src="/images/hub/bread.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 16 ／ パン</div>
-      <div class="hub-card-title">🥐 Japanese Bread Guide →</div>
-      <div class="hub-card-desc">Anpan, melonpan, curry bread, yakisoba-pan and agepan, plus tamago sando, fruit sando and Nagoya ogura toast, with photos.</div>
-    </div></a>
-    <a class="hub-card has-ph" href="/culture/wagashi/" onclick="trackEvent('click','internal','culture_hub_to_wagashi')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/wagashi.webp" type="image/webp"><img src="/images/hub/wagashi.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 17 ／ 和菓子</div>
-      <div class="hub-card-title">🍡 Japanese Sweets (Wagashi) Guide →</div>
-      <div class="hub-card-desc">Ichigo daifuku, yokan, uiro, taiyaki, dorayaki, warabimochi, monaka, nerikiri, anmitsu, kintsuba, amanatto, mame daifuku and senbei, plus gohei mochi and daigaku imo, with photos and honest notes on what is claimed.</div>
-    </div></a>
-    <a class="hub-card has-ph" href="/culture/samurai-and-ninja/" onclick="trackEvent('click','internal','culture_hub_to_samurai_ninja')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/samurai-and-ninja.webp" type="image/webp"><img src="/images/hub/samurai-and-ninja.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 18 ／ 侍と忍者</div>
-      <div class="hub-card-title">⚔️ Samurai &amp; Ninja Feature →</div>
-      <div class="hub-card-desc">Where to see them, experiences and festivals, when to go, and the manga and anime to read first.</div>
-    </div></a>
-    <a class="hub-card has-ph" href="/culture/samurai/" onclick="trackEvent('click','internal','culture_hub_to_samurai')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/samurai.webp" type="image/webp"><img src="/images/hub/samurai.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 19 ／ 侍</div>
-      <div class="hub-card-title">⚔️ Samurai Guide →</div>
-      <div class="hub-card-desc">History, how the era ended, armor and swords in castles, samurai towns to walk, and the Soma Nomaoi festival.</div>
-    </div></a>
-    <a class="hub-card has-ph" href="/culture/ninja/" onclick="trackEvent('click','internal','culture_hub_to_ninja')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/ninja.webp" type="image/webp"><img src="/images/hub/ninja.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 20 ／ 忍者</div>
-      <div class="hub-card-title">🥷 Ninja Guide →</div>
-      <div class="hub-card-desc">Iga and Koka, the Ninja Museum of Igaryu, Koka Ninja Village, trick houses, the Ninja Festa, Naruto and Basilisk.</div>
-    </div></a>
-    <a class="hub-card" href="/culture/nijigen-no-mori/" onclick="trackEvent('click','internal','culture_hub_to_nijigen')" style="border-top:3px solid var(--kin);">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 21 ／ ニジゲンノモリ</div>
-      <div class="hub-card-title">🎌 Nijigen no Mori Guide →</div>
-      <div class="hub-card-desc">The NARUTO × BORUTO Shinobi-zato village and Dragon Quest Island on Awaji Island, with tickets, rules and access.</div>
-    </a>
-    <a class="hub-card has-ph" href="/culture/ukiyo-e/" onclick="trackEvent('click','internal','culture_hub_to_ukiyoe')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/ukiyo-e.webp" type="image/webp"><img src="/images/hub/ukiyo-e.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 22 ／ 浮世絵</div>
-      <div class="hub-card-title">🌊 Ukiyo-e Guide →</div>
-      <div class="hub-card-desc">The floating world in woodblock prints: how four people made one sheet, six masters from Moronobu to Hiroshige, the Great Wave and where to see the prints.</div></div></a>
-    <a class="hub-card has-ph" href="/culture/sumo/" onclick="trackEvent('click','internal','culture_hub_to_sumo')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/sumo.webp" type="image/webp"><img src="/images/hub/sumo.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
-      <div class="hub-card-label" style="color:var(--kin);">GUIDE 23 ／ 相撲</div>
-      <div class="hub-card-title">🧂 Sumo Guide →</div>
-      <div class="hub-card-desc">Why the ring is treated like a shrine, what the salt and stamping mean, the six tournaments, how to buy tickets, morning practice and the shrines where sumo began.</div>
-    </div></a>
+    <a class="hub-card has-ph" href="/culture/kimono/" onclick="trackEvent('click','internal','culture_hub_to_kimono')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/kimono.webp" type="image/webp"><img src="/images/hub/kimono.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 33 ／ 着物</div>
+      <div class="hub-card-title">&#128089; Kimono Guide →</div>
+      <div class="hub-card-desc">Types from yukata to tomesode, furisode and Coming of Age Day, how to read patterns and the obi, left over right, and renting in Kyoto.</div></div></a>
+
+    <a class="hub-card has-ph" href="/culture/maiko/" onclick="trackEvent('click','internal','culture_hub_to_maiko')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/maiko.webp" type="image/webp"><img src="/images/hub/maiko.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 32 ／ 舞妓・芸妓</div>
+      <div class="hub-card-title">&#128143; Maiko &amp; Geiko Guide →</div>
+      <div class="hub-card-desc">Maiko vs geiko vs geisha, how to read the collar and obi, Kyoto's five districts, the film Maiko Haaaan!!!, Gion photo rules and tours.</div></div></a>
 
     <a class="hub-card has-ph" href="/culture/kabuki/" onclick="trackEvent('click','internal','culture_hub_to_kabuki')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/kabuki.webp" type="image/webp"><img src="/images/hub/kabuki.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
       <div class="hub-card-label" style="color:var(--kin);">GUIDE 24 ／ 歌舞伎</div>
@@ -991,37 +1057,68 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
       <div class="hub-card-desc">How a shrine maiden's dance became Japan's great theater, why only men perform, what the makeup colors mean, and how to buy single-act tickets at Kabukiza.</div>
     </div></a>
 
-    <a class="hub-card has-ph" href="/culture/maiko/" onclick="trackEvent('click','internal','culture_hub_to_maiko')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/maiko.webp" type="image/webp"><img src="/images/hub/maiko.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 32 ／ 舞妓・芸妓</div>
-      <div class="hub-card-title">&#128143; Maiko &amp; Geiko Guide →</div>
-      <div class="hub-card-desc">Maiko vs geiko vs geisha, how to read the collar and obi, Kyoto's five districts, the film Maiko Haaaan!!!, Gion photo rules and tours.</div></div></a>
+    <a class="hub-card has-ph" href="/culture/noh/" onclick="trackEvent('click','internal','culture_hub_to_noh')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/noh.webp" type="image/webp"><img src="/images/hub/noh.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 25 ／ 能楽</div>
+      <div class="hub-card-title">🎭 Noh Guide →</div>
+      <div class="hub-card-desc">Why a ghost is so often the main character, how the stage and masks work, the five kinds of play, and how to watch your first performance with English subtitles.</div></div></a>
 
-    <a class="hub-card has-ph" href="/culture/kimono/" onclick="trackEvent('click','internal','culture_hub_to_kimono')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/kimono.webp" type="image/webp"><img src="/images/hub/kimono.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 33 ／ 着物</div>
-      <div class="hub-card-title">&#128089; Kimono Guide →</div>
-      <div class="hub-card-desc">Types from yukata to tomesode, furisode and Coming of Age Day, how to read patterns and the obi, left over right, and renting in Kyoto.</div></div></a>
+    <a class="hub-card has-ph" href="/culture/ukiyo-e/" onclick="trackEvent('click','internal','culture_hub_to_ukiyoe')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/ukiyo-e.webp" type="image/webp"><img src="/images/hub/ukiyo-e.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 22 ／ 浮世絵</div>
+      <div class="hub-card-title">🌊 Ukiyo-e Guide →</div>
+      <div class="hub-card-desc">The floating world in woodblock prints: how four people made one sheet, six masters from Moronobu to Hiroshige, the Great Wave and where to see the prints.</div></div></a>
 
     <a class="hub-card has-ph" href="/culture/shichi-go-san/" onclick="trackEvent('click','internal','culture_hub_to_shichi_go_san')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/shichi-go-san.webp" type="image/webp"><img src="/images/hub/shichi-go-san.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 34 ／ 七五三</div>
       <div class="hub-card-title">&#127884; Shichi-Go-San Guide →</div>
       <div class="hub-card-desc">Japan's 7-5-3 children's festival: which ages, why 15 November, what children wear, the shrine prayer, chitose ame and where to watch respectfully.</div></div></a>
 
-    <a class="hub-card has-ph" href="/culture/new-year-food/" onclick="trackEvent('click','internal','culture_hub_to_new_year_food')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/new-year-food.webp" type="image/webp"><img src="/images/hub/new-year-food.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 35 ／ お正月の食べ物</div>
-      <div class="hub-card-title">&#127885; New Year Food Guide →</div>
-      <div class="hub-card-desc">Osechi dishes and their meanings, ozoni in Kanto and Kansai, kagami mochi and kagami biraki, and toshikoshi soba with nishin soba.</div></div></a>
+    <a class="hub-card has-ph" href="/crafts/" onclick="trackEvent('click','internal','culture_hub_to_crafts')" style="border-top:3px solid var(--bronze);"><div class="hc-ph"><picture><source srcset="/images/hub/culture-crafts.webp" type="image/webp"><img src="/images/hub/culture-crafts.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--bronze);">CULTURE 02 ／ 伝統工芸</div>
+      <div class="hub-card-title">🎨 Japan's 18 Traditional Crafts →</div>
+      <div class="hub-card-desc">A guided tour of 18 crafts across 9 regions — from Ainu wood carving and Nambu ironware to Wajima lacquer, Kyoto silks, and Ryukyu Bingata.</div>
+    </div></a>
 
-    <a class="hub-card has-ph" href="/culture/noh/" onclick="trackEvent('click','internal','culture_hub_to_noh')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/noh.webp" type="image/webp"><img src="/images/hub/noh.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 25 ／ 能楽</div>
-      <div class="hub-card-title">🎭 Noh Guide →</div>
-      <div class="hub-card-desc">Why a ghost is so often the main character, how the stage and masks work, the five kinds of play, and how to watch your first performance with English subtitles.</div></div></a>
+  </div>
 
-    <a class="hub-card has-ph" href="/culture/japanese-mythology/" onclick="trackEvent('click','internal','culture_hub_to_mythology')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/japanese-mythology.webp" type="image/webp"><img src="/images/hub/japanese-mythology.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 26 ／ 日本神話</div>
-      <div class="hub-card-title">&#9961;&#65039; Japanese Mythology Guide →</div>
-      <div class="hub-card-desc">Who Izanagi, Amaterasu, Susanoo and Okuninushi are, what the Kojiki says happened, why the gods meet in Izumo each lunar October, and the real shrines where each story is set.</div></div></a>
+  <div class="group-head" id="anime" style="--c:#c9a2ff">
+    <span class="cj-k">漫</span>
+    <h2 class="en">Anime &amp; Manga</h2>
+    <span class="jp">アニメと漫画</span>
+    <span class="rule"></span>
+  </div>
+  <div class="group-grid">
 
-    <a class="hub-card has-ph" href="/culture/shrine-architecture/" onclick="trackEvent('click','internal','culture_hub_to_shrine_architecture')" style="border-top:3px solid var(--kin);"><div class="hc-ph"><picture><source srcset="/images/hub/shrine-architecture.webp" type="image/webp"><img src="/images/hub/shrine-architecture.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body"><div class="hub-card-label" style="color:var(--kin);">GUIDE 27 ／ 神社建築</div>
-      <div class="hub-card-title">&#9961;&#65039; Shrine Architecture Guide →</div>
-      <div class="hub-card-desc">How to read a Shinto shrine: the honden, haiden and torii, what the chigi and katsuogi on the roof can tell you, the main styles from Ise to Izumo to Nikko, and how shrine carpenters build.</div></div></a>
+    <a class="hub-card has-ph" href="/anime/" onclick="trackEvent('click','internal','culture_hub_to_anime')" style="border-top:3px solid var(--beni-light);"><div class="hc-ph"><picture><source srcset="/images/hub/culture-anime.webp" type="image/webp"><img src="/images/hub/culture-anime.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--beni-light);">CULTURE 03 ／ アニメ聖地</div>
+      <div class="hub-card-title">🌸 Anime Pilgrimage: 18 Sacred Spots →</div>
+      <div class="hub-card-desc">A pilgrimage guide to 18 of Japan's most beloved anime locations — from <em>Your Name</em>'s Tokyo staircase and Lake Suwa to <em>Demon Slayer</em>'s Kamado Shrine in Fukuoka.</div>
+    </div></a>
+
+    <a class="hub-card has-ph" href="/culture/manga-anime-history/" onclick="trackEvent('click','internal','culture_hub_to_manga_anime_history')" style="border-top:3px solid var(--beni);"><div class="hc-ph"><picture><source srcset="/images/hub/manga-anime-history.webp" type="image/webp"><img src="/images/hub/manga-anime-history.jpg" alt="" loading="lazy" width="640" height="400"></picture></div><div class="hc-body">
+      <div class="hub-card-label" style="color:var(--beni);">GUIDE 30 ／ 漫画とアニメ</div>
+      <div class="hub-card-title">📜 Manga &amp; Anime History Guide →</div>
+      <div class="hub-card-desc">From the frolicking-animals scrolls at Kozan-ji to Tezuka, Ghibli and Pokemon, with museums to visit.</div>
+    </div></a>
+
+    <a class="hub-card" href="/culture/nijigen-no-mori/" onclick="trackEvent('click','internal','culture_hub_to_nijigen')" style="border-top:3px solid var(--kin);">
+      <div class="hub-card-label" style="color:var(--kin);">GUIDE 21 ／ ニジゲンノモリ</div>
+      <div class="hub-card-title">🎌 Nijigen no Mori Guide →</div>
+      <div class="hub-card-desc">The NARUTO × BORUTO Shinobi-zato village and Dragon Quest Island on Awaji Island, with tickets, rules and access.</div>
+    </a>
 
   </div>
 
 </main>
+<script>
+(function(){var bar=document.getElementById('cjBar'),cards=document.getElementById('cjCards');if(!bar||!cards)return;
+var nav=document.querySelector('nav');
+function top(){bar.style.top=(nav?nav.getBoundingClientRect().height:0)+'px'}
+top();addEventListener('resize',top);
+var chips=[].slice.call(bar.querySelectorAll('.cj-chip')),heads=chips.map(function(c){return document.getElementById(c.dataset.g)});
+function upd(){var r=cards.getBoundingClientRect();bar.classList.toggle('show',r.bottom<(nav?nav.getBoundingClientRect().height:0)+10);
+var y=(nav?nav.getBoundingClientRect().height:0)+bar.offsetHeight+40,cur=-1;
+heads.forEach(function(h,i){if(h.getBoundingClientRect().top<=y+60)cur=i});
+chips.forEach(function(c,i){c.classList.toggle('on',i===cur)});
+if(cur>=0&&bar.classList.contains('show')){var c=chips[cur];if(c.offsetLeft<bar.scrollLeft||c.offsetLeft+c.offsetWidth>bar.scrollLeft+bar.clientWidth)bar.scrollLeft=c.offsetLeft-12}}
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();})();
+</script>
 
 <!-- ── FOOTER ── -->
 <footer>
