@@ -73,6 +73,12 @@ FIG={
  'c':('ujigami-haiden','The wooden worship hall of Ujigami Shrine with a low, wide curved roof, two lanterns on the veranda, bamboo posts and two cone-shaped sand mounds in the gravel in front, with a few visitors at the right',
    'Photo: Fg2 (cropped by Bamse), public domain, taken 7 January 2006, via Wikimedia Commons (resized)',
    'The worship hall (haiden) of Ujigami Shrine, in a photo from January 2006 that its author placed in the public domain. The long, low roof gives the building its modest look. Visitors at the right give a sense of scale. The photo is old, so details may differ today.',760),
+ 'd':('keihan-uji-station-2026','The two-storey concrete and glass building of Keihan Uji Station under a deep blue sky, with taxis at the right and the station name in Japanese and English on its front',
+   'Photo: Kikucha (&#25484;&#33590;), <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 22 September 2026, via Wikimedia Commons (resized)',
+   'Keihan Uji Station in September 2026, described on Commons as the Uji station of the Keihan line in Uji, Kyoto. This is the end of the Uji Line and the usual starting point for the walk. Work vehicles were around at the time of the photo.',760),
+ 'e':('asagiri-bridge-2026','A red-railed bridge with green supports crossing the Uji River at dusk, with wooded hills behind and a stone-lined bank in the foreground',
+   'Photo: Mikagemori-ko (&#24481;&#24433;&#23432;&#39348;&#27663;), <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 27 March 2026, via Wikimedia Commons (resized)',
+   'The Uji River and Asagiri Bridge in the evening, in March 2026, as Commons titles it. The red railings stand out against the hills. It is a quiet spot to see the river outside the main crowds.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -125,9 +131,11 @@ main=f'''<!-- ── MAIN ── -->
       <li><strong>Ujigami Shrine and Uji Shrine:</strong> across the river from Byodoin.</li>
     </ol>
     <p>The series is also tied to the town itself. In 2024 Kyoto Animation released a promotional video on Uji&rsquo;s sights, including the Tale of Genji Museum, Ujigami Shrine and tea fields, according to Anime News Network. In 2025, a blog reports a 10th-anniversary collaboration in which a Keihan station was renamed for a character, a short-term event that you should not count on.</p>
+{fig('d')}
 
     <h2 id="bridge">Uji Bridge and the River</h2>
     <p>The first major sight you meet as you leave Keihan Uji Station is Uji Bridge. A sign nearby says that it is one of the oldest bridges in Japan, which is partly true, as a wooden bridge was first built here in 646, according to Inside Kyoto. The current bridge was rebuilt in March 1996. The bridge and the river make a good start to the walk, and another bridge, Asagiri Bridge, is also part of the town&rsquo;s scenery.</p>
+{fig('e')}
 
     <h2 id="temple">Byodoin and Ujigami Shrine</h2>
     <p>Byodoin Temple and Ujigami Shrine face each other across the Uji River, and both are UNESCO World Heritage Sites. Ujigami Shrine looks modest, but it is registered as the oldest shrine in Japan that still stands, as Keihan describes it. It is free to enter, according to guides. Uji Shrine stands next to it. Both are about 10 minutes on foot from Keihan Uji Station. For the temple, see my <a class="inline-link" href="/guides/byodoin/">Byodoin guide</a>.</p>
