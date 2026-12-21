@@ -69,6 +69,18 @@ FIG={
  'b':('kanda-river-2014','The Kanda River running straight between tall office and apartment buildings, with a pale blue arched bridge and a pink road bridge crossing it in the distance',
    'Photo: Guilhem Vellut, <a class="inline-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, 10 April 2014, via Wikimedia Commons (resized)',
    'The Kanda River in April 2014, titled simply &ldquo;Kanda River&rdquo; on Commons. I cannot tell you which bridge or which stretch of the river this is, so take it as an impression of the river that runs through this part of Tokyo, not as a pinned-down film location.',760),
+ 'c':('yanagimori-stone-torii','A grey stone torii at the street entrance of a small shrine, seen through a fence, with a pale cherry tree in blossom behind it and a stone tanuki statue just inside',
+   'Photo: Guilhem Vellut, <a class="inline-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, 10 April 2014, via Wikimedia Commons (resized)',
+   'The stone torii at the street side of Yanagimori Shrine in April 2014, with a blossoming cherry tree behind it. A notice on the gate appears to say that part of the grounds is used as a children&rsquo;s playground and to ask visitors not to smoke and to take their rubbish home. The hall at the left is behind the fence.',760),
+ 'd':('yanagimori-pink-torii','A pink torii with a gold sign reading Fukuju-shin, with a stone tanuki on a pedestal at the left, another stone animal statue at the right, a red fence and a cherry tree in blossom',
+   'Photo: Guilhem Vellut, <a class="inline-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, 10 April 2014, via Wikimedia Commons (resized)',
+   'Inside the grounds, a small pink torii with a board that reads, as I read it, Fukuju-shin. A stone tanuki stands at the left and another stone animal statue sits at the right. Commons titles these photos &ldquo;Tanuki Shrine @ Yanagimori Shrine @ Kanda&rdquo;.',760),
+ 'e':('yanagimori-tanuki','A stone tanuki standing upright on a pedestal with a hat on its back, in front of a red fence and a cherry tree in blossom',
+   'Photo: Guilhem Vellut, <a class="inline-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, 10 April 2014, via Wikimedia Commons (resized)',
+   'A close view of the stone tanuki, standing upright with a hat slung on its back. Tanuki are the shape-shifters of Japanese folk tales, and this shrine is known for them. I do not know the story behind this particular statue.',420),
+ 'f':('yanagimori-haiden','The wooden worship hall of Yanagimori Shrine with a rope with paper streamers, two orange barrels in front and a stone fox statue at the right, under green leaves',
+   'Photo: arumu-bando (&#12450;&#12523;&#12512; &#12496;&#12531;&#12489;), <a class="inline-link" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, 30 June 2017, via Wikimedia Commons',
+   'The worship hall of Yanagimori Shrine in June 2017, described on Commons as Yanagimori Shrine. A stone fox sits at the right. Two orange barrels stand in front, marked as offerings.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -131,6 +143,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="shrines">Yanagimori Shrine and Kanda Myojin</h2>
     <p>Yanagimori Shrine, a small shrine by the Kanda River, is the real-world location for the shrine in the series where a character lives. One guide says to cross the Kanda Fureai Bridge, turn left on the south side and follow the street to the entrance. Guides disagree about how closely the real shrine matches the anime: one says it does not resemble the in-story shrine, only the location, while another says parts of the exterior follow the real one. Another visitor found it a little smaller than in the anime.</p>
+{fig('c')}{fig('d')}{fig('e')}{fig('f')}
     <p>Kanda Myojin, a large shrine a short walk from Akihabara, is connected to the franchise too. In 2019 it held a Steins;Gate exhibition, and the shrine was selling Steins;Gate amulets and ema at the time. Check whether any are still on offer. It is also a location for <a class="inline-link" href="/anime/love-live/">Love Live!</a>, and it is an active shrine, so the usual etiquette applies. See my <a class="inline-link" href="/culture/shrine-etiquette/">shrine etiquette guide</a>.</p>
 
     <h2 id="respect">Visiting with Respect</h2>
