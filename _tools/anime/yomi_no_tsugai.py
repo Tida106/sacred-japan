@@ -69,6 +69,9 @@ FIG={ # key: src, w,h alt, caption html, maxw
  'fox':('/images/sacred-animals-inari-fox.jpg','Stone fox messenger with a key in its mouth at Fushimi Inari Taisha',
    'Photo: Tomi M&auml;kitalo, <a class="inline-link" href="https://commons.wikimedia.org/wiki/File:Kitsune_holding_a_Key_at_Fushimi-Inari_Taisha.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a>, via Wikimedia Commons.',
    'A fox at Fushimi Inari Taisha. Inari foxes are shrine messengers, which is a different thing from the shape-shifting fox of folk tales.',420),
+ 'namahage':('/anime/yomi-no-tsugai/images/namahage-statue-2007.jpg','Two giant statues of Namahage, one with a red mask and a mop-like tool and one with a blue mask, a knife and a wooden bucket, standing on a lawn',
+   'Photo: Aomorikuma, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 3 November 2007, via Wikimedia Commons (resized).',
+   'Giant Namahage statues on the Oga Peninsula, Akita, as the Commons description says, photographed in 2007. The red and blue masks and the straw coats are the look that people know. The bucket carries the words Oga Peninsula Namahage. This is a statue, not the winter visit itself.',420),
 }
 def fig(k,hero=False):
     src,alt,credit,note,mw=FIG[k]
@@ -168,6 +171,7 @@ main=f'''<!-- ── MAIN ── -->
     <h2 id="namahage">Namomihagi and the Namahage of Oga</h2>
     <p>On New Year's Eve in the Oga Peninsula of Akita, masked Namahage go from house to house, scolding the lazy and wishing families a good year. The word comes from <em>namomi</em>, the local word for the heat rash you get from sitting too long by the fire, and <em>hagi</em>, to peel off. In other words, it names someone who comes to peel away laziness. Namahage are regarded as visiting deities of the mountains, not simply ogres, and the custom joined UNESCO's Intangible Cultural Heritage list in 2018 as part of a group of visiting deities.</p>
     <p>The Namahage Museum in Oga shows masks from around the peninsula. From JR Akita Station it takes about an hour to Oga Station, then about 30 minutes by shuttle bus. Check the official timetable before you go.</p>
+{fig('namahage')}
 
     <h2 id="magatsuhi">Magatsuhi: Born from Washing Away the Underworld</h2>
     <p>After escaping Yomi, Izanagi washes himself in a river to remove the pollution of death. From that dirt come the Magatsuhi deities, spirits of misfortune, and the Kojiki names two of them: Yaso-magatsuhi and O-magatsuhi. Right after them come deities who set the misfortune right. So the name carries you from the title of the series back to the same myth.</p>
