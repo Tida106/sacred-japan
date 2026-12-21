@@ -62,6 +62,30 @@ hero='''<!-- ── HERO ── -->
 
 
 
+import os as _os
+FIG={
+ 'a':('ujigami-torii-2016','A vermilion torii with a black base and a rope with paper streamers, framing a paved approach through green trees, with a grey stone marker with the shrine name at the right',
+   'Photo: Suicasmo, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 28 July 2016, via Wikimedia Commons (resized)',
+   'The torii at the entrance of Ujigami Shrine in July 2016, titled &ldquo;Ujigami Jinja&rdquo; on Commons. The stone marker at the right carries the shrine&rsquo;s name and, as I read it, a mention of World Heritage status. The approach is green and quiet.',760),
+ 'b':('ujigami-sando-2024','A long straight approach path between tall clipped hedges with stone lanterns, leading toward a small orange gate among trees',
+   'Photo: Hyppolyte de Saint-Rambert, <a class="inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, 4 January 2024, via Wikimedia Commons (resized)',
+   'The approach path (sando) at Ujigami Shrine in January 2024, as Commons describes it, with clipped hedges and stone lanterns. It is a calm walk away from the busy riverside.',760),
+ 'c':('ujigami-haiden','The wooden worship hall of Ujigami Shrine with a low, wide curved roof, two lanterns on the veranda, bamboo posts and two cone-shaped sand mounds in the gravel in front, with a few visitors at the right',
+   'Photo: Fg2 (cropped by Bamse), public domain, taken 7 January 2006, via Wikimedia Commons (resized)',
+   'The worship hall (haiden) of Ujigami Shrine, in a photo from January 2006 that its author placed in the public domain. The long, low roof gives the building its modest look. Visitors at the right give a sense of scale. The photo is old, so details may differ today.',760),
+}
+def fig(k,hero=False):
+    n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
+    st='width:100%;height:auto;max-height:420px;object-fit:cover;' if hero else 'width:100%;height:auto;'
+    box='margin:0 0 48px;' if hero else f'margin:28px auto;max-width:{mw}px;'
+    return f'''<figure style="{box}">
+  <picture><source srcset="/anime/{SLUG}/images/{n}.webp" type="image/webp"><img src="{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="{'eager' if hero else 'lazy'}" style="{st}border-radius:6px;display:block;"></picture>
+  <figcaption style="font-size:14px;color:var(--enshu);margin-top:8px;">{credit}</figcaption>
+  <p style="margin-top:10px;">{note}</p>
+</figure>
+'''
+
+
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
           <div class="related-card-label">{label}</div>
@@ -107,6 +131,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="temple">Byodoin and Ujigami Shrine</h2>
     <p>Byodoin Temple and Ujigami Shrine face each other across the Uji River, and both are UNESCO World Heritage Sites. Ujigami Shrine looks modest, but it is registered as the oldest shrine in Japan that still stands, as Keihan describes it. It is free to enter, according to guides. Uji Shrine stands next to it. Both are about 10 minutes on foot from Keihan Uji Station. For the temple, see my <a class="inline-link" href="/guides/byodoin/">Byodoin guide</a>.</p>
+{fig('a')}{fig('b')}{fig('c')}
 
     <h2 id="visit">How to Visit</h2>
     <ul class="practical-list">
