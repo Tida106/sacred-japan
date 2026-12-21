@@ -62,6 +62,31 @@ hero='''<!-- ── HERO ── -->
 
 
 
+FIG={
+ 'moss':('moss-forest-2024','A forest floor and rocks completely covered in bright green moss and ferns, with twisted moss-covered trees rising behind and a canopy of light green leaves above',
+   'Photo: MaedaAkihiko, <a class="inline-link" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a>, 15 May 2024, via Wikimedia Commons (resized)',
+   'Shiratani Unsuikyo in May 2024. Commons describes it as the moss forest, a primeval forest at about 860 m with cedar, moss and varied plants. This is the kind of scene people have in mind when they call the ravine the Mononoke Forest.',760),
+ 'cedar':('cedar-moss-2009','A huge, many-stemmed moss-covered tree trunk with twisting branches stands beside a root-covered path in a misty green forest',
+   'Photo: KimonBerlin, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>, 22 November 2009, via Wikimedia Commons (resized)',
+   'A large moss-covered tree beside the path at Shiratani Unsuikyo, photographed in November 2009. Commons titles it only as Shiratani Unsuikyo, Yakushima island, so I do not name the tree. Thick roots cross the trail, and the whole scene is damp and soft.',760),
+ 'stream':('stream-shiratani','A clear stream flowing between moss-covered boulders in a ravine, with trees leaning overhead and a wooden path just visible at the upper right',
+   'Photo: lumoplank, <a class="inline-link" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a>, before 5 November 2023, via Wikimedia Commons (resized)',
+   'A rocky stream running through the ravine, with moss-covered boulders and dense forest canopy, as the Commons description puts it. A wooden stair of the trail appears at the upper right. Water is never far away on this walk.',760),
+ 'port':('miyanoura-port-2023','A view from the water of a small harbour town below steep green mountains, with a concrete sea wall, low buildings, a tall chimney and a radio tower at the right, and churning blue water in the foreground',
+   'Photo: Raita Futo, <a class="inline-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, 2 May 2023, via Wikimedia Commons (resized)',
+   'Miyanoura Port on Yakushima, as titled on Commons, seen from the sea in May 2023. Most visitors arrive here by boat from Kagoshima, and the mountains rise right behind the town.',760),
+}
+def fig(k,hero=False):
+    n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
+    st='width:100%;height:auto;max-height:420px;object-fit:cover;' if hero else 'width:100%;height:auto;'
+    box='margin:0 0 48px;' if hero else f'margin:28px auto;max-width:{mw}px;'
+    return f'''<figure style="{box}">
+  <picture><source srcset="/anime/{SLUG}/images/{n}.webp" type="image/webp"><img src="{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="{'eager' if hero else 'lazy'}" style="{st}border-radius:6px;display:block;"></picture>
+  <figcaption style="font-size:14px;color:var(--enshu);margin-top:8px;">{credit}</figcaption>
+  <p style="margin-top:10px;">{note}</p>
+</figure>
+'''
+
 
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
@@ -74,7 +99,7 @@ def card(href,label,title,desc):
 toc=[('opening','Introduction'),('forest','Shiratani Unsuikyo: The Mononoke Forest'),('trails','Trails and Fees'),('reach','How to Reach Yakushima'),('more','Other Places Linked to the Film'),('care','Walking the Forest with Care'),('faq','FAQ')]
 main=f'''<!-- ── MAIN ── -->
 <main>
-  <aside class="toc" aria-label="Table of contents">
+{fig('moss',True)}  <aside class="toc" aria-label="Table of contents">
     <div class="toc-label">TABLE OF CONTENTS ／ 目次</div>
     <div class="toc-title">In This Guide</div>
     <ol>
@@ -96,7 +121,9 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="forest">Shiratani Unsuikyo: The Mononoke Forest</h2>
     <p>Shiratani Unsuikyo is a ravine forest with ancient cedars, moss-covered rocks and clear streams. According to Japan Guide, part of the forest served as the inspiration for the film. Another travel site adds that the film&rsquo;s director and lead artists visited the ravine and its moss forest. The nickname &ldquo;Mononoke Forest&rdquo; is used for a moss-covered section of the trail. Atlas Obscura notes that the film is about the tension between humans and nature spirits, which is a good idea to carry with you into the forest.</p>
+{fig('cedar')}
     <p>The forest is one of Yakushima&rsquo;s more accessible nature parks. Some trails date from the Edo period, and the walk takes you past old cedars, such as the Yayoi Sugi, to a rock lookout called Taiko-iwa. Yakushima gets a great deal of rain, which is why the moss grows so thickly. Rain gear is part of the experience.</p>
+{fig('stream')}
 
     <h2 id="trails">Trails and Fees</h2>
     <ul class="practical-list">
@@ -109,6 +136,7 @@ main=f'''<!-- ── MAIN ── -->
     <h2 id="reach">How to Reach Yakushima</h2>
     <p>Almost everyone goes through Kagoshima. Jetfoil boats run daily from Kagoshima Port to Miyanoura or Anbo Port, every one to three hours, with fewer in winter. A slower car ferry takes about four hours. A flight from Kagoshima takes about 40 minutes, and there are direct flights from Osaka and Fukuoka. Boats can be cancelled in bad weather, so keep a spare day in your plan.</p>
     <p>From Miyanoura Port, Shiratani Unsuikyo is about 30 minutes by car, or 35 minutes by bus. Buses are infrequent, with figures ranging from one every two to three hours to six a day, so check the timetable. A rental car or a sightseeing taxi makes the island much easier.</p>
+{fig('port')}
 
     <h2 id="more">Other Places Linked to the Film</h2>
     <ul>
