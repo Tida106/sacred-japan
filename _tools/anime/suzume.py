@@ -82,6 +82,9 @@ FIG={
  'g':('ochanomizu-2023','The Kanda River at Ochanomizu with Marunouchi Line tracks crossing it on a white bridge, a tunnel mouth beside an orange Chuo Line train, a green arch bridge in the distance and cherry blossoms on the left',
    'Photo: Kotsu Aki (2), <a class="inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, 30 March 2023, via Wikimedia Commons (resized)',
    'The view near Ochanomizu Station in March 2023. Commons describes the Marunouchi Line tunnel here as appearing in the film Suzume. You can see the Marunouchi Line crossing the Kanda River, a Chuo Line train at the right and cherry blossoms at the left.',760),
+ 'h':('orikasa-2019','The small arched station building at Orikasa Station in Iwate, with the station name in Japanese and English on its dark curved front, a platform beside it and green hills behind',
+   'Photo: Yasu, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 1 June 2019, via Wikimedia Commons (resized)',
+   'Orikasa Station on the Sanriku Railway in Yamada, Iwate, in June 2019. Commons describes it in these words. The station building has a curved roof, and the station stands on higher ground than the original. Please be quiet here: it is a small local station in a town that rebuilt after the disaster.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -155,6 +158,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="tohoku">Tohoku</h2>
     <p>The journey ends in Tohoku. Orikasa Station on the Sanriku Railway Rias Line in Iwate is the station where the heroine and her companion part ways. The station in the film is the current one, which was moved to higher ground. The film deals with real memories of disasters, so please take your photos quietly.</p>
+{fig('h')}
 
     <h2 id="respect">Visiting with Respect</h2>
     <ul>
