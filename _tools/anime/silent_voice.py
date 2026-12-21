@@ -80,6 +80,9 @@ FIG={
  'falls':('yoro-falls-2010','A tall, narrow waterfall drops down a dark rock face into a rocky stream, surrounded by fresh green trees, ferns and mossy boulders',
    'Photo: Kikuhiko Mizusaki, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 8 May 2010, via Wikimedia Commons (resized)',
    'Yoro Falls in Yoro Town, Gifu, as the Commons description says, photographed in May 2010. It is a side trip from Ogaki and I do not claim it appears in the film.',760),
+ 'rail':('yoro-railway-2015','A red two-car train passes behind a field of bright yellow rapeseed flowers, with bare cherry trees and a blooming peach tree along the embankment under a clear blue sky',
+   'Photo: Hiroaki Kaneko, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 22 March 2015, via Wikimedia Commons (resized; a watermark in the corner is part of the original)',
+   'Rapeseed blossoms with the Yoro Railway, as the Commons description says, in late March 2015. The red train runs through farmland and along an embankment of cherry trees, which are still bare in the photo. Colours and timing change by year, so treat it as a seasonal example.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -143,6 +146,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="yoro">A Side Trip to Yoro</h2>
     <p>A 2017 city notice about a stamp campaign for the film lists two places in Yoro, to the south-west of Ogaki: Yoro Station on the Yoro Railway and the ticket office of Yoro Tenmei Reversible Destiny, an art park. The railway runs from Ogaki Station, and one guide says the station sold film-themed tickets for the Ogaki&ndash;Yoro section when the film opened. Check the current line and any goods locally.</p>
+{fig('rail')}
     <p>Yoro is also known for Yoro Falls, a tall waterfall in the hills. I could not confirm that the falls appear in the film, so treat them as a scenic add-on.</p>
 {fig('falls')}
     <h2 id="reach">Getting There</h2>
