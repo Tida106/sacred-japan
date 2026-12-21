@@ -77,6 +77,9 @@ FIG={
  'small':('small-shrine','A small wooden shrine with a gold crest on its offering box, red Inari banners and a red torii beside it',
    'Photo: Wei-Te Wong, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>, 22 December 2019, via Wikimedia Commons (resized)',
    'A small shrine in the grounds with red banners that read, as I read them, Inari Daimyojin. Commons only says Koenji Hikawa Shrine, so I cannot tell you which building this is, and I do not claim it is Kisho Shrine itself.',560),
+ 'asahi':('asahi-inari','A small red-and-green shrine on a rooftop in Ginza, seen through a red torii with two stone lanterns, hedges and city buildings behind',
+   'Photo: Kanesue, <a class="inline-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, 21 October 2019, via Wikimedia Commons (resized)',
+   'Asahi Inari Shrine on its rooftop in Chuo, Tokyo, in the Commons description. A red torii frames a small shrine with a green roof, with Ginza buildings behind. Red banners at the right carry the shrine&rsquo;s name. This is the real shrine that guides link to the film&rsquo;s rooftop scene.',420),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -136,6 +139,7 @@ main=f'''<!-- ── MAIN ── -->
 {fig('small')}
     <h2 id="rooftop">The Rooftop Shrine</h2>
     <p>In the film the heroine finds a small shrine on the roof of a run-down building. That building is the Yoyogi Kaikan, next to the NTT Docomo Yoyogi building, according to the Japan Times. Several guides report that it has been demolished, so check before you plan a trip. The rooftop shrine itself was made up for the film. One guide says it was inspired by Asahi Inari Shrine in Ginza, a real shrine with its hall on a rooftop, about two minutes on foot from Ginza Station.</p>
+{fig('asahi')}
 
     <h2 id="more">More Tokyo Spots</h2>
     <ul>
