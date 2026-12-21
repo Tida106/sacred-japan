@@ -67,6 +67,12 @@ FIG={
  'b':('bungomori-2018','The Bungo-Mori roundhouse seen across the rusty turntable bridge on a clear spring day, with a blue sky behind the curved building',
    'Photo: Soramimi, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 31 March 2018, via Wikimedia Commons (resized)',
    'The same site in March 2018, with the turntable bridge in the foreground and the curved roundhouse behind it. Commons titles it as the Bungo-Mori roundhouse and turntable. The grass is trimmed here, so conditions differ from year to year.',760),
+ 'c':('iyoozu-platform-2011','The platform at Iyo-Ozu Station with a large V-shaped canopy, an older station building on the left and a blue and white diesel train waiting on the right',
+   'Photo: Rsa, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 7 September 2011, via Wikimedia Commons (resized)',
+   'The platform at Iyo-Ozu Station in September 2011, titled &ldquo;Iyo-Ozu Station platform&rdquo; on Commons. The V-shaped canopy over the platform is the most distinctive feature. The photo is old, so the train and some surroundings will have changed.',760),
+ 'd':('iyoozu-entrance-2025','The entrance of Iyo-Ozu Station with a wooden canopy, a white building, a red postbox and a wooden sign reading Iyo-Ozu Station in Japanese and English',
+   'Photo: MaedaAkihiko, <a class="inline-link" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, 1 January 2025, via Wikimedia Commons',
+   'The station entrance on 1 January 2025, described on Commons as the entrance to JR Shikoku Iyo-Ozu Station. A notice by the door appears to mention the Ozu city tourist information office and coin lockers, though I cannot read it all, so check at the station.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -127,6 +133,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="shikoku">Shikoku: Ehime</h2>
     <p>Ehime is the heart of many pilgrimages. Yawatahama Port, a port that links Shikoku and Kyushu, appears as the place where the heroine and her companion board the ferry, and Yawatahama Station is where they wait for a train. Iyo-Ozu Station is described as an especially faithful depiction and is popular with fans. Otani Pond is another stop on the Ehime route.</p>
+{fig('c')}{fig('d')}
 
     <h2 id="kobe">Kobe and the Akashi Strait</h2>
     <p>In Kobe, Kobe Otogi-no-Kuni is the abandoned amusement park linked to the film. Access to such places can change, so do not enter fenced or closed areas. JR Shin-Kobe Station is easier: its second-floor rotary with the Shinkansen ticket gates is shown almost exactly as in real life in the farewell scene before the heroine heads to Tokyo. The Akashi Kaikyo Bridge, between Hyogo and Awaji, is also part of the Kobe stretch.</p>
