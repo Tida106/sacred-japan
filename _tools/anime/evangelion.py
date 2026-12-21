@@ -60,6 +60,27 @@ hero='''<!-- ── HERO ── -->
 </div>
 '''
 
+import os as _os
+FIG={
+ 'a':('yumoto-entrance-2009','The entrance of Hakone-Yumoto Station with a brown gabled front, escalators and stairs, the station name in Japanese and English, and scaffolding at the right',
+   'Photo: o-kuchi-chakku (ja:User:お口チャック), <a class="inline-link" href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>, 4 June 2009, via Wikimedia Commons (resized)',
+   'The entrance of Hakone-Yumoto Station in June 2009. Commons says the station building came into use on 14 March 2009. Scaffolding is still up at the right, so the surroundings will have changed since.',760),
+ 'b':('yumoto-platform-2016','A busy covered platform at Hakone-Yumoto with a red Hakone Tozan train on the left and a blue Odakyu Romancecar on the right, under signs for Gora and for Odawara and Shinjuku',
+   'Photo: 663highland, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 22 December 2016, via Wikimedia Commons (resized)',
+   'The platform at Hakone-Yumoto in December 2016. On the left is a Hakone Tozan Railway 1000 series train, and on the right an Odakyu 60000 series &ldquo;MSE&rdquo; Romancecar, as Commons describes them. The signs point one way for Gora and Sounzan and the other for Odawara and Shinjuku, as I read them.',760),
+}
+def fig(k,hero=False):
+    n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
+    st='width:100%;height:auto;max-height:420px;object-fit:cover;' if hero else 'width:100%;height:auto;'
+    box='margin:0 0 48px;' if hero else f'margin:28px auto;max-width:{mw}px;'
+    return f'''<figure style="{box}">
+  <picture><source srcset="/anime/{SLUG}/images/{n}.webp" type="image/webp"><img src="{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="{'eager' if hero else 'lazy'}" style="{st}border-radius:6px;display:block;"></picture>
+  <figcaption style="font-size:14px;color:var(--enshu);margin-top:8px;">{credit}</figcaption>
+  <p style="margin-top:10px;">{note}</p>
+</figure>
+'''
+
+
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
           <div class="related-card-label">{label}</div>
@@ -96,6 +117,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="yumoto">Hakone-Yumoto and Gora</h2>
     <p>Hakone-Yumoto Station is where most visits begin, and it appears in the anime several times. The station has an official Evangelion store, EVA-Ya, selling merchandise. From here the Hakone Tozan Railway climbs the switchbacks to Gora. In the series, Gora is where the &ldquo;absolute defence line&rdquo; is placed, a line that protects the city&rsquo;s headquarters.</p>
+{fig('a')}{fig('b')}
 
     <h2 id="togendai">Togendai, Lake Ashi and Owakudani</h2>
     <p>Togendai, at the northern end of Lake Ashi, is the gateway to the lake area, with the ropeway and the sightseeing-boat port. It is said to be the inspiration for Togendai Central Station in the series, and the official stamp rally called it the &ldquo;Third New Tokyo City Station&rdquo;. Lake Ashi itself is the backdrop for much of the action, and from Togendai you can see the whole width of the lake and the mountains around it.</p>
