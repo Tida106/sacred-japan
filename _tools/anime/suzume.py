@@ -73,6 +73,9 @@ FIG={
  'd':('iyoozu-entrance-2025','The entrance of Iyo-Ozu Station with a wooden canopy, a white building, a red postbox and a wooden sign reading Iyo-Ozu Station in Japanese and English',
    'Photo: MaedaAkihiko, <a class="inline-link" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, 1 January 2025, via Wikimedia Commons',
    'The station entrance on 1 January 2025, described on Commons as the entrance to JR Shikoku Iyo-Ozu Station. A notice by the door appears to mention the Ozu city tourist information office and coin lockers, though I cannot read it all, so check at the station.',760),
+ 'e':('yawatahama-port-2007','A calm harbour at Yawatahama seen from above, with terraced green hills behind, fishing boats on the left and a long quay with parked cars on the right',
+   'Photo: Nagono, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 17 August 2007 (originally on Panoramio), via Wikimedia Commons (resized)',
+   'Yawatahama Port in August 2007, titled simply &ldquo;Yawatahama Port&rdquo; on Commons. The harbour sits in a bay ringed by steep hills, which are terraced with orchards. It is an old photo, so the quay and buildings will have changed.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -133,6 +136,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="shikoku">Shikoku: Ehime</h2>
     <p>Ehime is the heart of many pilgrimages. Yawatahama Port, a port that links Shikoku and Kyushu, appears as the place where the heroine and her companion board the ferry, and Yawatahama Station is where they wait for a train. Iyo-Ozu Station is described as an especially faithful depiction and is popular with fans. Otani Pond is another stop on the Ehime route.</p>
+{fig('e')}
 {fig('c')}{fig('d')}
 
     <h2 id="kobe">Kobe and the Akashi Strait</h2>
