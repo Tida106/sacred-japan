@@ -59,6 +59,27 @@ hero='''<!-- ── HERO ── -->
   Suzume
 </div>
 '''
+import os as _os
+FIG={
+ 'a':('bungomori-2007','The curved concrete roundhouse at Bungo-Mori with many broken windows, a rusted turntable pit and a small rusty cabin in tall green grass',
+   'Photo: misijp, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>, 28 July 2007, via Wikimedia Commons (resized)',
+   'The roundhouse and turntable at Bungo-Mori in July 2007, in the Commons description &ldquo;the abandoned turntable and train depot of Bungo-Mori Station in Kusu, Oita&rdquo;. The large windows are broken and the grass has taken over.',760),
+ 'b':('bungomori-2018','The Bungo-Mori roundhouse seen across the rusty turntable bridge on a clear spring day, with a blue sky behind the curved building',
+   'Photo: Soramimi, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 31 March 2018, via Wikimedia Commons (resized)',
+   'The same site in March 2018, with the turntable bridge in the foreground and the curved roundhouse behind it. Commons titles it as the Bungo-Mori roundhouse and turntable. The grass is trimmed here, so conditions differ from year to year.',760),
+}
+def fig(k,hero=False):
+    n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
+    st='width:100%;height:auto;max-height:420px;object-fit:cover;' if hero else 'width:100%;height:auto;'
+    box='margin:0 0 48px;' if hero else f'margin:28px auto;max-width:{mw}px;'
+    return f'''<figure style="{box}">
+  <picture><source srcset="/anime/{SLUG}/images/{n}.webp" type="image/webp"><img src="{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="{'eager' if hero else 'lazy'}" style="{st}border-radius:6px;display:block;"></picture>
+  <figcaption style="font-size:14px;color:var(--enshu);margin-top:8px;">{credit}</figcaption>
+  <p style="margin-top:10px;">{note}</p>
+</figure>
+'''
+
+
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
           <div class="related-card-label">{label}</div>
@@ -102,6 +123,7 @@ main=f'''<!-- ── MAIN ── -->
     <h2 id="kyushu">Kyushu: Miyazaki and Oita</h2>
     <p>The journey starts in the south. In Nichinan, Miyazaki, the roadside station Michi-no-Eki Nango has a replica &ldquo;back door&rdquo; and a three-legged chair set up by local architects and a high-school art club, and it looks out over Sotoura Port, which is said to be the model for the film&rsquo;s harbour. Check the station&rsquo;s own information before you go.</p>
     <p>In Oita, the former Bungo-Mori Roundhouse in Kusu is thought to be the model for the abandoned building with an iron dome. It is the only railway roundhouse left in Kyushu, and it was registered as a nationally designated tangible cultural property in 2012, according to ANA. It is a heritage site, so please follow any rules and signs on site.</p>
+{fig('a')}{fig('b')}
 
     <h2 id="shikoku">Shikoku: Ehime</h2>
     <p>Ehime is the heart of many pilgrimages. Yawatahama Port, a port that links Shikoku and Kyushu, appears as the place where the heroine and her companion board the ferry, and Yawatahama Station is where they wait for a train. Iyo-Ozu Station is described as an especially faithful depiction and is popular with fans. Otani Pond is another stop on the Ehime route.</p>
