@@ -77,6 +77,9 @@ FIG={
  'castle2':('castle-hdsr-2025','A white castle keep with several grey-tiled roofs and a smaller white turret at the left, seen across an open gravel square with trees in front and a bronze statue of a mounted figure at the right',
    'Photo: Hyppolyte de Saint-Rambert, <a class="inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, 29 May 2025, via Wikimedia Commons (resized)',
    'Ogaki Castle in May 2025, titled only as the castle of Ogaki on Commons. The keep stands with a smaller turret beside it, and a statue of a mounted figure stands at the right. The Commons page does not name the figure, so I do not either.',760),
+ 'falls':('yoro-falls-2010','A tall, narrow waterfall drops down a dark rock face into a rocky stream, surrounded by fresh green trees, ferns and mossy boulders',
+   'Photo: Kikuhiko Mizusaki, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 8 May 2010, via Wikimedia Commons (resized)',
+   'Yoro Falls in Yoro Town, Gifu, as the Commons description says, photographed in May 2010. It is a side trip from Ogaki and I do not claim it appears in the film.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -97,7 +100,7 @@ def card(href,label,title,desc):
         </a>
 '''
 
-toc=[('opening','Introduction'),('station','Ogaki Station and Shin-Ohashi'),('town','Kakumachi Street and Ogaki Park'),('river','The Suimon River and Shikinohiroba'),('castle','Ogaki Castle'),('reach','Getting There'),('care','Visiting with Respect'),('faq','FAQ')]
+toc=[('opening','Introduction'),('station','Ogaki Station and Shin-Ohashi'),('town','Kakumachi Street and Ogaki Park'),('river','The Suimon River and Shikinohiroba'),('castle','Ogaki Castle'),('yoro','A Side Trip to Yoro'),('reach','Getting There'),('care','Visiting with Respect'),('faq','FAQ')]
 main=f'''<!-- ── MAIN ── -->
 <main>
 {fig('sakura',True)}  <aside class="toc" aria-label="Table of contents">
@@ -138,6 +141,10 @@ main=f'''<!-- ── MAIN ── -->
     <p>Ogaki Castle stands beside Ogaki Park. One travel site gives its hours as 9:00 to 17:00, a keep fee of 200 yen for adults and a walk of about seven minutes from the station. It is a single source, so check the official page before you go. I could not confirm a castle scene in the film, so I treat it as a side trip. I do not yet have a separate guide for the castle.</p>
 {fig('castle1')}{fig('castle2')}
 
+    <h2 id="yoro">A Side Trip to Yoro</h2>
+    <p>A 2017 city notice about a stamp campaign for the film lists two places in Yoro, to the south-west of Ogaki: Yoro Station on the Yoro Railway and the ticket office of Yoro Tenmei Reversible Destiny, an art park. The railway runs from Ogaki Station, and one guide says the station sold film-themed tickets for the Ogaki&ndash;Yoro section when the film opened. Check the current line and any goods locally.</p>
+    <p>Yoro is also known for Yoro Falls, a tall waterfall in the hills. I could not confirm that the falls appear in the film, so treat them as a scenic add-on.</p>
+{fig('falls')}
     <h2 id="reach">Getting There</h2>
     <p>Ogaki is on the JR Tokaido Main Line. Most of the sites are within walking distance of Ogaki Station, so you do not need a car. The tourism association page above has the official list and map.</p>
     <div style="background:#fff;border-left:4px solid var(--beni);border-radius:4px;padding:18px 22px;margin:28px 0;box-shadow:0 1px 6px rgba(0,0,0,.06);">
