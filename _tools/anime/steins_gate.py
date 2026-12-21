@@ -61,6 +61,24 @@ hero='''<!-- ── HERO ── -->
 '''
 
 
+import os as _os
+FIG={
+ 'a':('radio-kaikan-2018','The tall glass front of Akihabara Radio Kaikan seen from the street, with a big yellow sign reading Radio Kaikan Akihabara above the entrance, shop signs and anime artwork on the upper floors, and a crowd on the pavement',
+   'Photo: Tokumeigakarinoaoshima, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 23 November 2018, via Wikimedia Commons (resized)',
+   'Akihabara Radio Kaikan in November 2018, looking up from the street. The large yellow sign over the entrance is the part fans compare with the anime. The shop signs and advertisements on the upper floors change often, so expect a different look.',420),
+}
+def fig(k,hero=False):
+    n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
+    st='width:100%;height:auto;max-height:420px;object-fit:cover;' if hero else 'width:100%;height:auto;'
+    box='margin:0 0 48px;' if hero else f'margin:28px auto;max-width:{mw}px;'
+    return f'''<figure style="{box}">
+  <picture><source srcset="/anime/{SLUG}/images/{n}.webp" type="image/webp"><img src="{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="{'eager' if hero else 'lazy'}" style="{st}border-radius:6px;display:block;"></picture>
+  <figcaption style="font-size:14px;color:var(--enshu);margin-top:8px;">{credit}</figcaption>
+  <p style="margin-top:10px;">{note}</p>
+</figure>
+'''
+
+
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
           <div class="related-card-label">{label}</div>
@@ -102,6 +120,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="kaikan">Radio Kaikan</h2>
     <p>Radio Kaikan is the most recognisable spot. In the first episode, the object that proves to be a time machine crashes into the roof, and the real building stands a minute&rsquo;s walk from Akihabara Station. The original building was demolished in 2011, and the new Radio Kaikan opened in July 2014, so you are seeing the rebuilt version. Tokyo Weekender says it still looks almost identical to the one in the anime, especially the bold sign above the front door. The building is full of hobby shops, so most fans combine the pilgrimage with shopping.</p>
+{fig('a')}
 
     <h2 id="bridge">Akihabara Station and the River</h2>
     <p>Akihabara Station appears many times in the series, and the Kanda Fureai Bridge nearby is shown several times as well. Leave by the Central South exit for the easiest approach to the bridge. A few other places are mentioned in guides, such as the Tokyo Times Tower apartment building, but I leave the details to you, since they relate to the plot.</p>
