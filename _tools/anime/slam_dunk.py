@@ -59,6 +59,32 @@ hero='''<!-- ── HERO ── -->
   Slam Dunk
 </div>
 '''
+import os as _os
+FIG={
+ 'hero':('crossing-2019','The Enoden level crossing at Kamakura Koko-mae with a bright blue sea behind it, a car and a cyclist crossing and a group of visitors waiting on the left corner',
+   'Photo: Kurofune, <a class="inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, 26 June 2019, via Wikimedia Commons (resized)',
+   'This is the view fans come for: the crossing, the open sea and, on the left corner, visitors waiting with their cameras. It was taken in June 2019, before the city added its photo area and staff, so the scene may look different today. Commons titles it &ldquo;Kamakura Koko-mae No. 1 Crossing&rdquo;.',760),
+ 'old':('crossing-2016','The same level crossing seen from the slope above, with crossing gates, the sea and a few visitors on the pavement',
+   'Photo: Quercus acuta, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 18 May 2016, via Wikimedia Commons (resized)',
+   'The crossing from the road above it, in May 2016. Commons describes it as the crossing at Kamakura Koko-mae on the Enoden. Notice how few people there are compared with the later photo.',760),
+ 'road':('enoden-road-2019','A green Enoden train at the platform beside a coastal road, with Enoshima island on the left horizon',
+   'Photo: Kurofune, <a class="inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, 26 June 2019, via Wikimedia Commons (resized)',
+   'A green Enoden train waits at the station, with the coast road beside it and Enoshima island on the left. This is the landscape the line runs through. Commons titles the file as the station, Kamakura Koko-mae.',760),
+ 'station':('station-entrance','The entrance to Kamakura Koko-mae Station, with a green sign in Japanese and English and a few visitors on the steps',
+   'Photo: Dick Thomas Johnson, <a class="inline-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, 22 July 2023, via Wikimedia Commons (resized)',
+   'The small station entrance. The sign reads Kamakura Koko-mae in Japanese and English. Gravestones are visible beyond the stairs, so please keep your voice down as you pass.',760),
+}
+def fig(k,hero=False):
+    n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
+    st='width:100%;height:auto;max-height:420px;object-fit:cover;' if hero else 'width:100%;height:auto;'
+    box='margin:0 0 48px;' if hero else f'margin:28px auto;max-width:{mw}px;'
+    return f'''<figure style="{box}">
+  <picture><source srcset="/anime/{SLUG}/images/{n}.webp" type="image/webp"><img src="{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="{'eager' if hero else 'lazy'}" style="{st}border-radius:6px;display:block;"></picture>
+  <figcaption style="font-size:14px;color:var(--enshu);margin-top:8px;">{credit}</figcaption>
+  <p style="margin-top:10px;">{note}</p>
+</figure>
+'''
+
 TD=''
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
@@ -70,7 +96,7 @@ def card(href,label,title,desc):
 toc=[('opening','Introduction'),('where','Where the Crossing Is'),('access','How to Get There'),('rules','Rules and Etiquette'),('time','Best Time to Go'),('nearby','Nearby: Shrines, Temples and the Enoden'),('faq','FAQ')]
 main=f'''<!-- ── MAIN ── -->
 <main>
-  <aside class="toc" aria-label="Table of contents">
+{fig('hero',True)}  <aside class="toc" aria-label="Table of contents">
     <div class="toc-label">TABLE OF CONTENTS ／ 目次</div>
     <div class="toc-title">In This Guide</div>
     <ol>
@@ -92,6 +118,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="where">Where the Crossing Is</h2>
     <p>The spot is the level crossing right next to Kamakura Koko-mae Station, a small seaside station on the Enoshima Electric Railway, known as the Enoden. The tracks run along a narrow shelf between the hill and the beach, so when you stand at the crossing you see the Enoden, the road and the Pacific, with Enoshima island on the horizon on a clear day. The station name means &ldquo;in front of Kamakura High School&rdquo;, and the school itself is a real school, so please keep your voice down near it.</p>
+{fig('old')}
     <p>Several guides give the crossing's distance from the station in different ways, from 100 metres to a short walk in either direction, so rely on the signs and the crowd. You cannot miss it.</p>
 
     <h2 id="access">How to Get There</h2>
@@ -103,6 +130,7 @@ main=f'''<!-- ── MAIN ── -->
       <li><strong>Day pass:</strong> One guide reports an Enoden one-day pass for 800 yen. Fares change, so check the official Enoden site.</li>
     </ul>
     <p>Fares and travel times differ a little between sources, so treat them as a guide and confirm on the day.</p>
+{fig('road')}{fig('station')}
 
     <h2 id="rules">Rules and Etiquette</h2>
     <p>This is the part I most want you to read. The crossing is part of a normal neighbourhood, and crowds, mostly from overseas, have been a problem for years. Reports in 2025 describe the city setting up a photo area in a park west of the crossing, clearing it and adding handrails, and placing staff to guide visitors and encourage good manners. Some visitors had been stepping into the road to take pictures.</p>
