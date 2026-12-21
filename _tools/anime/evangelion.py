@@ -68,6 +68,12 @@ FIG={
  'b':('yumoto-platform-2016','A busy covered platform at Hakone-Yumoto with a red Hakone Tozan train on the left and a blue Odakyu Romancecar on the right, under signs for Gora and for Odawara and Shinjuku',
    'Photo: 663highland, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 22 December 2016, via Wikimedia Commons (resized)',
    'The platform at Hakone-Yumoto in December 2016. On the left is a Hakone Tozan Railway 1000 series train, and on the right an Odakyu 60000 series &ldquo;MSE&rdquo; Romancecar, as Commons describes them. The signs point one way for Gora and Sounzan and the other for Odawara and Shinjuku, as I read them.',760),
+ 'c':('lake-ashi-2025','Lake Ashi in autumn with orange and red trees along the shore, a red-roofed building among the trees and a bare mountain with a small building on its summit under cloud',
+   'Photo: Joli Rumi, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 6 November 2025, via Wikimedia Commons (resized)',
+   'Lake Ashi on 6 November 2025, titled &ldquo;A view of Lake Ashi, Hakone, Japan&rdquo; on Commons. This is the kind of calm water and ringed mountains that serve as the series&rsquo; backdrop. I do not name the building on the shore.',760),
+ 'd':('ropeway-2016','A red Hakone Ropeway gondola hanging from its cable above a bare hillside, with a small town in a valley on the left and a wide plain far behind',
+   'Photo: 663highland, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 23 December 2016, via Wikimedia Commons (resized)',
+   'A Hakone Ropeway gondola on 23 December 2016. Commons titles the photo &ldquo;Owakudani in Hakone&rdquo;. The gondola line is the feature that guides link to the anime. This view shows a hillside, not the sulphur vents themselves.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -121,7 +127,9 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="togendai">Togendai, Lake Ashi and Owakudani</h2>
     <p>Togendai, at the northern end of Lake Ashi, is the gateway to the lake area, with the ropeway and the sightseeing-boat port. It is said to be the inspiration for Togendai Central Station in the series, and the official stamp rally called it the &ldquo;Third New Tokyo City Station&rdquo;. Lake Ashi itself is the backdrop for much of the action, and from Togendai you can see the whole width of the lake and the mountains around it.</p>
+{fig('c')}
     <p>The Hakone Ropeway carries you over Owakudani, the &ldquo;boiling valley&rdquo;, where sulphur fumes rise from the ground. The line of gondolas that you see there appears in the anime. One guide notes that Owakudani no longer looks exactly as it does in the series, but it is still worth the ride. Access and the ropeway can be affected by volcanic gas and weather, so check the operator&rsquo;s notices before you go.</p>
+{fig('d')}
 
     <h2 id="kintoki">Mount Kintoki and the School</h2>
     <p>In the second episode, Misato shows Shinji the hidden city from an observation deck on Mount Kintoki, a deck that was invented for the story, according to Japan National Tourism Organization. Fans also point to the real Sengokuhara Municipal Junior High School as the model for the series&rsquo; junior high school. It is an active school, so view it only from outside and quietly.</p>
