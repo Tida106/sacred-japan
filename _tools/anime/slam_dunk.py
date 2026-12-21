@@ -42,7 +42,7 @@ hero='''<!-- ── HERO ── -->
   <div class="hero-content">
     <div class="hero-label">SACRED JAPAN ANIME ／ アニメ聖地</div>
     <h1>Slam Dunk Kamakura Crossing: <em>How to Get There</em> &amp; Photo Etiquette</h1>
-    <div class="hero-jp">鎌倉のツガイ　神話と昔話の元ネタ</div>
+    <div class="hero-jp">スラムダンク　鎌倉高校前の踏切</div>
     <p class="hero-subtitle">The railway crossing, the Enoden ride, the photo rules and the shrines and temples nearby</p>
     <div class="hero-author">
       WRITTEN BY <strong>SACRED JAPAN</strong> ／ LICENSED NATIONAL TOUR GUIDE (ENGLISH)
