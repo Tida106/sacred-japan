@@ -66,6 +66,9 @@ FIG={
  'a':('radio-kaikan-2018','The tall glass front of Akihabara Radio Kaikan seen from the street, with a big yellow sign reading Radio Kaikan Akihabara above the entrance, shop signs and anime artwork on the upper floors, and a crowd on the pavement',
    'Photo: Tokumeigakarinoaoshima, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 23 November 2018, via Wikimedia Commons (resized)',
    'Akihabara Radio Kaikan in November 2018, looking up from the street. The large yellow sign over the entrance is the part fans compare with the anime. The shop signs and advertisements on the upper floors change often, so expect a different look.',420),
+ 'b':('kanda-river-2014','The Kanda River running straight between tall office and apartment buildings, with a pale blue arched bridge and a pink road bridge crossing it in the distance',
+   'Photo: Guilhem Vellut, <a class="inline-link" href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, 10 April 2014, via Wikimedia Commons (resized)',
+   'The Kanda River in April 2014, titled simply &ldquo;Kanda River&rdquo; on Commons. I cannot tell you which bridge or which stretch of the river this is, so take it as an impression of the river that runs through this part of Tokyo, not as a pinned-down film location.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -124,6 +127,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="bridge">Akihabara Station and the River</h2>
     <p>Akihabara Station appears many times in the series, and the Kanda Fureai Bridge nearby is shown several times as well. Leave by the Central South exit for the easiest approach to the bridge. A few other places are mentioned in guides, such as the Tokyo Times Tower apartment building, but I leave the details to you, since they relate to the plot.</p>
+{fig('b')}
 
     <h2 id="shrines">Yanagimori Shrine and Kanda Myojin</h2>
     <p>Yanagimori Shrine, a small shrine by the Kanda River, is the real-world location for the shrine in the series where a character lives. One guide says to cross the Kanda Fureai Bridge, turn left on the south side and follow the street to the entrance. Guides disagree about how closely the real shrine matches the anime: one says it does not resemble the in-story shrine, only the location, while another says parts of the exterior follow the real one. Another visitor found it a little smaller than in the anime.</p>
