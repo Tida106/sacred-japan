@@ -79,6 +79,9 @@ FIG={
  'f':('shin-kobe-2020','The long white and brown building of Shin-Kobe Station below a steep green hillside, with the station name in large letters on the roof and a road in the foreground',
    'Photo: KishujiRapid, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 25 April 2020, via Wikimedia Commons (resized)',
    'JR Shin-Kobe Station from the road in front, in April 2020, with its name in letters on the roof and the hill rising behind. This is the outside of the station, not the second-floor rotary and ticket-gate area that guides link to the film&rsquo;s farewell scene.',760),
+ 'g':('ochanomizu-2023','The Kanda River at Ochanomizu with Marunouchi Line tracks crossing it on a white bridge, a tunnel mouth beside an orange Chuo Line train, a green arch bridge in the distance and cherry blossoms on the left',
+   'Photo: Kotsu Aki (2), <a class="inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, 30 March 2023, via Wikimedia Commons (resized)',
+   'The view near Ochanomizu Station in March 2023. Commons describes the Marunouchi Line tunnel here as appearing in the film Suzume. You can see the Marunouchi Line crossing the Kanda River, a Chuo Line train at the right and cherry blossoms at the left.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -148,6 +151,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="tokyo">Tokyo</h2>
     <p>Tokyo is where the film becomes an urban story. The area around Ochanomizu Station is the most memorable, and Hijiri-bashi Bridge is a well-known viewpoint over the station. Shinkai&rsquo;s earlier film <em>Your Name</em> is also set in Tokyo, and you can see the red steps of Suga Shrine in my <a class="inline-link" href="/anime/your-name/">Your Name guide</a>.</p>
+{fig('g')}
 
     <h2 id="tohoku">Tohoku</h2>
     <p>The journey ends in Tohoku. Orikasa Station on the Sanriku Railway Rias Line in Iwate is the station where the heroine and her companion part ways. The station in the film is the current one, which was moved to higher ground. The film deals with real memories of disasters, so please take your photos quietly.</p>
