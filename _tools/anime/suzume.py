@@ -76,6 +76,9 @@ FIG={
  'e':('yawatahama-port-2007','A calm harbour at Yawatahama seen from above, with terraced green hills behind, fishing boats on the left and a long quay with parked cars on the right',
    'Photo: Nagono, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 17 August 2007 (originally on Panoramio), via Wikimedia Commons (resized)',
    'Yawatahama Port in August 2007, titled simply &ldquo;Yawatahama Port&rdquo; on Commons. The harbour sits in a bay ringed by steep hills, which are terraced with orchards. It is an old photo, so the quay and buildings will have changed.',760),
+ 'f':('shin-kobe-2020','The long white and brown building of Shin-Kobe Station below a steep green hillside, with the station name in large letters on the roof and a road in the foreground',
+   'Photo: KishujiRapid, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 25 April 2020, via Wikimedia Commons (resized)',
+   'JR Shin-Kobe Station from the road in front, in April 2020, with its name in letters on the roof and the hill rising behind. This is the outside of the station, not the second-floor rotary and ticket-gate area that guides link to the film&rsquo;s farewell scene.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -141,6 +144,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="kobe">Kobe and the Akashi Strait</h2>
     <p>In Kobe, Kobe Otogi-no-Kuni is the abandoned amusement park linked to the film. Access to such places can change, so do not enter fenced or closed areas. JR Shin-Kobe Station is easier: its second-floor rotary with the Shinkansen ticket gates is shown almost exactly as in real life in the farewell scene before the heroine heads to Tokyo. The Akashi Kaikyo Bridge, between Hyogo and Awaji, is also part of the Kobe stretch.</p>
+{fig('f')}
 
     <h2 id="tokyo">Tokyo</h2>
     <p>Tokyo is where the film becomes an urban story. The area around Ochanomizu Station is the most memorable, and Hijiri-bashi Bridge is a well-known viewpoint over the station. Shinkai&rsquo;s earlier film <em>Your Name</em> is also set in Tokyo, and you can see the red steps of Suga Shrine in my <a class="inline-link" href="/anime/your-name/">Your Name guide</a>.</p>
