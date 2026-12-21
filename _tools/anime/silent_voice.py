@@ -65,6 +65,18 @@ FIG={
  'sakura':('suimon-sakura-2020','Cherry trees in full bloom hang over a calm river, with a small stone arched bridge, a boat with a red roof, a gazebo and a metal footbridge in the background',
    'Photo: tk, via owl7.com (Fukunana free material F0147), published 7 April 2020 (a sign on a building at the upper left was blurred)',
    'The source site titles this photo as cherry blossoms and the Suimon River seen from Mimeguri Bridge, with a listed location in Nishisotogawa-cho, Ogaki. The river runs through the centre of the city, and this stretch is the kind of scene visitors come for in early April. I do not claim that this exact view appears in the film.',760),
+ 'boat':('suimon-boat-2010','A calm river with a red-roofed boat covered in green sheeting in the foreground, a stone arch bridge at the right, a concrete riverside terrace at the left and autumn-coloured trees along both banks',
+   'Photo: At by At, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 31 October 2010, via Wikimedia Commons (resized)',
+   'The Suimon River in the centre of Ogaki, as the Japanese Commons description puts it, photographed in October 2010. A moored boat with a red roof sits in the foreground and a stone arch bridge stands at the right. I do not claim that this exact view appears in the film.',760),
+ 'park':('ogaki-park-2016','A wide lawn in a sunny park with a green-and-blue notice board at the left, tall trees, a paved path at the right and a playground in the distance',
+   'Photo: &#20870;&#21608;&#29575;&#65299;&#12497;&#12540;&#12475;&#12531;&#12488;, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 18 June 2016, via Wikimedia Commons (resized)',
+   'Ogaki Park seen from the south entrance, according to the Commons description, in June 2016. The notice board reads Ogaki Park, and the wide lawn and the path make it easy to walk through. A playground can be seen in the distance.',760),
+ 'castle1':('castle-kichiverde-2009','A white castle keep with layered grey-tiled roofs seen from below against a blue sky, with a black banner showing a gold crest on the left and a yellow banner with large black characters on the right',
+   'Photo: Kichiverde, public domain (released by the author), 12 October 2009, via Wikimedia Commons (resized)',
+   'The main keep of Ogaki Castle, as the Commons description says, photographed in October 2009. The white walls and the layered roofs are shown from a low angle, between two banners. The photo is old, so the surroundings may differ now.',760),
+ 'castle2':('castle-hdsr-2025','A white castle keep with several grey-tiled roofs and a smaller white turret at the left, seen across an open gravel square with trees in front and a bronze statue of a mounted figure at the right',
+   'Photo: Hyppolyte de Saint-Rambert, <a class="inline-link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, 29 May 2025, via Wikimedia Commons (resized)',
+   'Ogaki Castle in May 2025, titled only as the castle of Ogaki on Commons. The keep stands with a smaller turret beside it, and a statue of a mounted figure stands at the right. The Commons page does not name the figure, so I do not either.',760),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -115,13 +127,16 @@ main=f'''<!-- ── MAIN ── -->
     <h2 id="town">Kakumachi Street and Ogaki Park</h2>
     <p>South of Shin-Ohashi is Kakumachi shopping street, also called OKB Street after the bank of that name. The film uses this street, and the crossing in Kakumachi is drawn closely. The bank&rsquo;s name was changed in the film, from OKB to SKB, which is a small detail worth looking for.</p>
     <p>Ogaki Park is next along, a green area around the castle site. A travel site lists it among the film&rsquo;s spots, and its address is Kakumachi 2-53.</p>
+{fig('park')}
 
     <h2 id="river">The Suimon River and Shikinohiroba</h2>
     <p>The Suimon River runs through the middle of the city and the film returns to it again and again. Near Mimeguri Bridge you find Shikinohiroba, a small plaza that a local reporter lists as a model for several spots, including a waterfall tunnel and a bridge with sound-making keys called the Rainbow Bridge (Harpian).</p>
+{fig('boat')}
     <p>Beside the plaza stands the Ogaki City General Welfare Hall, which the film shows as the venue of the sign language class. The same reporter says the inside is very close to the film. It is a working public building, so go quietly.</p>
 
     <h2 id="castle">Ogaki Castle</h2>
     <p>Ogaki Castle stands beside Ogaki Park. One travel site gives its hours as 9:00 to 17:00, a keep fee of 200 yen for adults and a walk of about seven minutes from the station. It is a single source, so check the official page before you go. I could not confirm a castle scene in the film, so I treat it as a side trip. I do not yet have a separate guide for the castle.</p>
+{fig('castle1')}{fig('castle2')}
 
     <h2 id="reach">Getting There</h2>
     <p>Ogaki is on the JR Tokaido Main Line. Most of the sites are within walking distance of Ogaki Station, so you do not need a car. The tourism association page above has the official list and map.</p>
