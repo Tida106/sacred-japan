@@ -885,6 +885,17 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
 .nav-logo-jp,.nav-links>li>a::after{text-shadow:0 1px 0 #6c2170,0 2px 0 #5d1b63,0 3px 0 #4f1555,0 6px 6px rgba(45,0,45,.5)!important}
 }
 </style>
+<style id="anime-hub-cards">
+.ahc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;margin:0 0 40px}
+.ahc{display:flex;background:#fff;border:1px solid var(--border-strong);border-left:3px solid var(--beni);overflow:hidden;min-height:132px;text-decoration:none;border-radius:2px}
+.ahc-p{width:112px;flex:none;position:relative}
+.ahc-p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ahc-b{padding:12px 14px;min-width:0}
+.ahc-l{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--beni)}
+.ahc-t{font-family:'Shippori Mincho',serif;font-size:19px;font-weight:700;line-height:1.35;color:var(--sumi);margin:3px 0}
+.ahc-d{font-size:15px;line-height:1.5;color:var(--enshu);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:600px){.ahc-grid{grid-template-columns:1fr}.ahc-p{width:96px}}
+</style>
 </head>
 <body>
 
@@ -1044,122 +1055,30 @@ footer .footer-logo-text{background:linear-gradient(180deg,#ffe066 0%,#ffc800 50
   <!-- IN-DEPTH GUIDES -->
   <h3 style="font-family:'Shippori Mincho',serif;font-size:30px;font-weight:400;color:var(--sumi);margin:8px 0 10px;">Scene-by-Scene Anime Pilgrimage Guides</h3>
   <p style="font-size:20px;color:var(--enshu);line-height:1.7;margin:0 0 20px;">Start here: scene-by-scene guides to the real places behind 23 series, written by a licensed guide. Each one tells you which scene is where, how to get there, and what is confirmed or only fan-sourced.</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin:0 0 40px;">
-    <a href="/anime/anohana/" onclick="trackEvent('click','internal','anime_hub_to_anohana')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Anohana: A Walk Through Chichibu →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Hitsujiyama Park, Jorin-ji, and why the fireworks are another festival.</div>
-    </a>
-    <a href="/anime/yomi-no-tsugai/" onclick="trackEvent('click','internal','anime_hub_to_yomi_tsugai')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Daemons of the Shadow Realm: The Japanese Myths Behind the Daemons →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">The gods, legends and folk customs behind the daemon names, and where to meet them.</div>
-    </a>
-    <a href="/anime/demon-slayer/" onclick="trackEvent('click','internal','anime_hub_to_demon_slayer')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Demon Slayer: What's Real, What's Fan-Made →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Asakusa, Mount Kumotori and two Kamado shrines, sorted by how solid the link really is.</div>
-    </a>
-    <a href="/anime/evangelion/" onclick="trackEvent('click','internal','anime_hub_to_evangelion')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Evangelion: Hakone as Tokyo-3, Lake Ashi and Owakudani →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Hakone-Yumoto, Gora, Togendai and Lake Ashi: the real places behind Tokyo-3.</div>
-    </a>
-    <a href="/anime/fruits-basket/" onclick="trackEvent('click','internal','anime_hub_to_fruits_basket')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Fruits Basket: The Sleeping Cat at Nikko →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">The cat left out of the zodiac, and the one carved at Nikko Toshogu.</div>
-    </a>
-    <a href="/anime/girls-und-panzer/" onclick="trackEvent('click','internal','anime_hub_to_girls_und_panzer')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Girls und Panzer: A Seaside Shrine in Oarai →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Isosaki Shrine, the torii on the rocks and the whole town.</div>
-    </a>
-    <a href="/anime/golden-kamuy/" onclick="trackEvent('click','internal','anime_hub_to_golden_kamuy')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Golden Kamuy: A Map of Hokkaido →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Otaru, a pioneer village, Abashiri Prison Museum and where to meet the real Ainu culture.</div>
-    </a>
-    <a href="/anime/hyouka/" onclick="trackEvent('click','internal','anime_hub_to_hyouka')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Hyouka: A Quiet Mystery in Takayama →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Hie Shrine, the morning market and the Garyu cherry tree.</div>
-    </a>
-  <a href="/anime/inuyasha/" onclick="trackEvent('click','internal','anime_hub_to_inuyasha')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Inuyasha: The Real Half-Fox Legend →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Kuzunoha Inari Shrine and the folklore behind the half-demon.</div>
-    </a>
-    <a href="/anime/ryomen-sukuna/" onclick="trackEvent('click','internal','anime_hub_to_ryomen_sukuna')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Jujutsu Kaisen: Shibuya and the Hero of Hida →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Where the Shibuya Incident happens in real Shibuya, and why Gifu remembers the "King of Curses" as a savior.</div>
-    </a>
-    <a href="/anime/kusunoki-tei/" onclick="trackEvent('click','internal','anime_hub_to_kusunoki_tei')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Kusunoki's Garden of Gods: The Real Horai-ji →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Tenko's mountain: 1,425 steps and an 800-year-old cedar.</div>
-    </a>
-    <a href="/anime/love-live/" onclick="trackEvent('click','internal','anime_hub_to_love_live')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Love Live!: Nozomi's Shrine in Kanda →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Kanda Shrine, the training stairs and Akihabara stops.</div>
-    </a>
-    <a href="/anime/lucky-star/" onclick="trackEvent('click','internal','anime_hub_to_lucky_star')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Lucky Star: The Shrine Fans Changed →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Washinomiya Shrine, the 2007 pilgrimage and the fan-carried mikoshi.</div>
-    </a>
-    <a href="/anime/noragami/" onclick="trackEvent('click','internal','anime_hub_to_noragami')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Noragami: The Five-Yen God's Real Tokyo →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Tenjin's shrine at Yushima Tenmangu and a half-day walk from Akihabara.</div>
-    </a>
-    <a href="/anime/princess-mononoke/" onclick="trackEvent('click','internal','anime_hub_to_princess_mononoke')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Princess Mononoke: The Moss Forest of Yakushima →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Shiratani Unsuikyo, the forest that inspired the film, and how to reach and walk it with care.</div>
-    </a>
-    <a href="/anime/silent-voice/" onclick="trackEvent('click','internal','anime_hub_to_silent_voice')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 A Silent Voice: The River City of Ogaki →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">The station, the Suimon River and the park behind the film, in a half-day walk.</div>
-    </a>
-    <a href="/anime/slam-dunk/" onclick="trackEvent('click','internal','anime_hub_to_slam_dunk')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Slam Dunk: The Kamakura Crossing, Access and Photo Etiquette →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">The Enoden crossing in Kamakura: how to get there, when to go and how to behave.</div>
-    </a>
-    <a href="/anime/sound-euphonium/" onclick="trackEvent('click','internal','anime_hub_to_sound_euphonium')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Sound! Euphonium: Uji Bridge, Byodoin and Ujigami Shrine →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">A spoiler-free walk by the Uji River, past a World Heritage temple and the oldest standing shrine.</div>
-    </a>
-    <a href="/anime/spirited-away/" onclick="trackEvent('click','internal','anime_hub_to_spirited_away')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Spirited Away: What Miyazaki Actually Said →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Dogo Onsen, Meguro Gajoen, and why the Jiufen story is a myth.</div>
-    </a>
-    <a href="/anime/steins-gate/" onclick="trackEvent('click','internal','anime_hub_to_steins_gate')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Steins;Gate: Radio Kaikan, Yanagimori Shrine and Kanda Myojin →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">A short, spoiler-free walk through Akihabara: the real places behind the series.</div>
-    </a>
-    <a href="/anime/suzume/" onclick="trackEvent('click','internal','anime_hub_to_suzume')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Suzume: A Real-Life Route from Kyushu to Tohoku →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Roundhouse ruins, ferry ports and stations along the road-movie route, and how to visit respectfully.</div>
-    </a>
-    <a href="/anime/weathering-with-you/" onclick="trackEvent('click','internal','anime_hub_to_weathering_with_you')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Weathering With You: Tokyo's Weather Shrine in Koenji and More →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">Kisho Shrine in Koenji, the rooftop torii that inspired the film, and more Tokyo spots.</div>
-    </a>
-    <a href="/anime/your-name/" onclick="trackEvent('click','internal','anime_hub_to_your_name')" style="display:block;padding:22px 26px;background:var(--washi);border:1px solid var(--border-strong);border-left:3px solid var(--beni);text-decoration:none;border-radius:2px;">
-      <div style="font-family:'Noto Serif JP',serif;font-size:13px;letter-spacing:2px;color:var(--beni);margin-bottom:8px;">SACRED JAPAN ／ PILGRIMAGE GUIDE</div>
-      <div style="font-family:'Shippori Mincho',serif;font-size:24px;line-height:1.4;color:var(--sumi);margin-bottom:8px;">🎬 Your Name: The Real Itomori, Scene by Scene →</div>
-      <div style="font-size:19px;color:var(--enshu);line-height:1.6;">The Suga Shrine stairs, Hida Furukawa and Lake Suwa, with how to get to each.</div>
-    </a>
+  <div class="ahc-grid">
+    <a class="ahc" href="/anime/anohana/" onclick="trackEvent('click','internal','anime_hub_to_anohana')"><span class="ahc-p"><img src="/images/anime-hub/anohana.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Chichibu · Saitama</div><div class="ahc-t">Anohana: A Walk Through Chichibu</div><div class="ahc-d">Hitsujiyama Park, Jorin-ji, and why the fireworks are another festival.</div></div></a>
+    <a class="ahc" href="/anime/yomi-no-tsugai/" onclick="trackEvent('click','internal','anime_hub_to_yomi_tsugai')"><span class="ahc-p"><img src="/images/anime-hub/yomi-no-tsugai.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Myths & folklore</div><div class="ahc-t">Daemons of the Shadow Realm: The Japanese Myths Behind the Daemons</div><div class="ahc-d">The gods, legends and folk customs behind the daemon names, and where to meet them.</div></div></a>
+    <a class="ahc" href="/anime/demon-slayer/" onclick="trackEvent('click','internal','anime_hub_to_demon_slayer')"><span class="ahc-p"><img src="/images/anime-hub/demon-slayer.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Asakusa · Tokyo</div><div class="ahc-t">Demon Slayer: What's Real, What's Fan-Made</div><div class="ahc-d">Asakusa, Mount Kumotori and two Kamado shrines, sorted by how solid the link really is.</div></div></a>
+    <a class="ahc" href="/anime/evangelion/" onclick="trackEvent('click','internal','anime_hub_to_evangelion')"><span class="ahc-p"><img src="/images/anime-hub/evangelion.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Hakone · Kanagawa</div><div class="ahc-t">Evangelion: Hakone as Tokyo-3, Lake Ashi and Owakudani</div><div class="ahc-d">Hakone-Yumoto, Gora, Togendai and Lake Ashi: the real places behind Tokyo-3.</div></div></a>
+    <a class="ahc" href="/anime/fruits-basket/" onclick="trackEvent('click','internal','anime_hub_to_fruits_basket')"><span class="ahc-p"><img src="/images/anime-hub/fruits-basket.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Nikko · Tochigi</div><div class="ahc-t">Fruits Basket: The Sleeping Cat at Nikko</div><div class="ahc-d">The cat left out of the zodiac, and the one carved at Nikko Toshogu.</div></div></a>
+    <a class="ahc" href="/anime/girls-und-panzer/" onclick="trackEvent('click','internal','anime_hub_to_girls_und_panzer')"><span class="ahc-p"><img src="/images/anime-hub/girls-und-panzer.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Oarai · Ibaraki</div><div class="ahc-t">Girls und Panzer: A Seaside Shrine in Oarai</div><div class="ahc-d">Isosaki Shrine, the torii on the rocks and the whole town.</div></div></a>
+    <a class="ahc" href="/anime/golden-kamuy/" onclick="trackEvent('click','internal','anime_hub_to_golden_kamuy')"><span class="ahc-p"><img src="/images/anime-hub/golden-kamuy.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Hokkaido</div><div class="ahc-t">Golden Kamuy: A Map of Hokkaido</div><div class="ahc-d">Otaru, a pioneer village, Abashiri Prison Museum and where to meet the real Ainu culture.</div></div></a>
+    <a class="ahc" href="/anime/hyouka/" onclick="trackEvent('click','internal','anime_hub_to_hyouka')"><span class="ahc-p"><img src="/images/anime-hub/hyouka.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Takayama · Gifu</div><div class="ahc-t">Hyouka: A Quiet Mystery in Takayama</div><div class="ahc-d">Hie Shrine, the morning market and the Garyu cherry tree.</div></div></a>
+  <a class="ahc" href="/anime/inuyasha/" onclick="trackEvent('click','internal','anime_hub_to_inuyasha')"><span class="ahc-p"><img src="/images/anime-hub/inuyasha.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Tokyo · Kyoto</div><div class="ahc-t">Inuyasha: The Real Half-Fox Legend</div><div class="ahc-d">Kuzunoha Inari Shrine and the folklore behind the half-demon.</div></div></a>
+    <a class="ahc" href="/anime/ryomen-sukuna/" onclick="trackEvent('click','internal','anime_hub_to_ryomen_sukuna')"><span class="ahc-p"><img src="/images/anime-hub/ryomen-sukuna.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Shibuya · Takayama</div><div class="ahc-t">Jujutsu Kaisen: Shibuya and the Hero of Hida</div><div class="ahc-d">Where the Shibuya Incident happens in real Shibuya, and why Gifu remembers the "King of Curses" as a savior.</div></div></a>
+    <a class="ahc" href="/anime/kusunoki-tei/" onclick="trackEvent('click','internal','anime_hub_to_kusunoki_tei')"><span class="ahc-p"><img src="/images/anime-hub/kusunoki-tei.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Shinshiro · Aichi</div><div class="ahc-t">Kusunoki's Garden of Gods: The Real Horai-ji</div><div class="ahc-d">Tenko's mountain: 1,425 steps and an 800-year-old cedar.</div></div></a>
+    <a class="ahc" href="/anime/love-live/" onclick="trackEvent('click','internal','anime_hub_to_love_live')"><span class="ahc-p"><img src="/images/anime-hub/love-live.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Akihabara · Tokyo</div><div class="ahc-t">Love Live!: Nozomi's Shrine in Kanda</div><div class="ahc-d">Kanda Shrine, the training stairs and Akihabara stops.</div></div></a>
+    <a class="ahc" href="/anime/lucky-star/" onclick="trackEvent('click','internal','anime_hub_to_lucky_star')"><span class="ahc-p"><img src="/images/anime-hub/lucky-star.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Kuki · Saitama</div><div class="ahc-t">Lucky Star: The Shrine Fans Changed</div><div class="ahc-d">Washinomiya Shrine, the 2007 pilgrimage and the fan-carried mikoshi.</div></div></a>
+    <a class="ahc" href="/anime/noragami/" onclick="trackEvent('click','internal','anime_hub_to_noragami')"><span class="ahc-p"><img src="/images/anime-hub/noragami.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Yushima · Tokyo</div><div class="ahc-t">Noragami: The Five-Yen God's Real Tokyo</div><div class="ahc-d">Tenjin's shrine at Yushima Tenmangu and a half-day walk from Akihabara.</div></div></a>
+    <a class="ahc" href="/anime/princess-mononoke/" onclick="trackEvent('click','internal','anime_hub_to_princess_mononoke')"><span class="ahc-p"><img src="/images/anime-hub/princess-mononoke.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Yakushima</div><div class="ahc-t">Princess Mononoke: The Moss Forest of Yakushima</div><div class="ahc-d">Shiratani Unsuikyo, the forest that inspired the film, and how to reach and walk it with care.</div></div></a>
+    <a class="ahc" href="/anime/silent-voice/" onclick="trackEvent('click','internal','anime_hub_to_silent_voice')"><span class="ahc-p"><img src="/images/anime-hub/silent-voice.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Ogaki · Gifu</div><div class="ahc-t">A Silent Voice: The River City of Ogaki</div><div class="ahc-d">The station, the Suimon River and the park behind the film, in a half-day walk.</div></div></a>
+    <a class="ahc" href="/anime/slam-dunk/" onclick="trackEvent('click','internal','anime_hub_to_slam_dunk')"><span class="ahc-p"><img src="/images/anime-hub/slam-dunk.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Kamakura · Kanagawa</div><div class="ahc-t">Slam Dunk: The Kamakura Crossing, Access and Photo Etiquette</div><div class="ahc-d">The Enoden crossing in Kamakura: how to get there, when to go and how to behave.</div></div></a>
+    <a class="ahc" href="/anime/sound-euphonium/" onclick="trackEvent('click','internal','anime_hub_to_sound_euphonium')"><span class="ahc-p"><img src="/images/anime-hub/sound-euphonium.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Uji · Kyoto</div><div class="ahc-t">Sound! Euphonium: Uji Bridge, Byodoin and Ujigami Shrine</div><div class="ahc-d">A spoiler-free walk by the Uji River, past a World Heritage temple and the oldest standing shrine.</div></div></a>
+    <a class="ahc" href="/anime/spirited-away/" onclick="trackEvent('click','internal','anime_hub_to_spirited_away')"><span class="ahc-p"><img src="/images/anime-hub/spirited-away.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Dogo · Ehime</div><div class="ahc-t">Spirited Away: What Miyazaki Actually Said</div><div class="ahc-d">Dogo Onsen, Meguro Gajoen, and why the Jiufen story is a myth.</div></div></a>
+    <a class="ahc" href="/anime/steins-gate/" onclick="trackEvent('click','internal','anime_hub_to_steins_gate')"><span class="ahc-p"><img src="/images/anime-hub/steins-gate.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Akihabara · Tokyo</div><div class="ahc-t">Steins;Gate: Radio Kaikan, Yanagimori Shrine and Kanda Myojin</div><div class="ahc-d">A short, spoiler-free walk through Akihabara: the real places behind the series.</div></div></a>
+    <a class="ahc" href="/anime/suzume/" onclick="trackEvent('click','internal','anime_hub_to_suzume')"><span class="ahc-p"><img src="/images/anime-hub/suzume.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Kyushu · Tohoku</div><div class="ahc-t">Suzume: A Real-Life Route from Kyushu to Tohoku</div><div class="ahc-d">Roundhouse ruins, ferry ports and stations along the road-movie route, and how to visit respectfully.</div></div></a>
+    <a class="ahc" href="/anime/weathering-with-you/" onclick="trackEvent('click','internal','anime_hub_to_weathering_with_you')"><span class="ahc-p"><img src="/images/anime-hub/weathering-with-you.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Tokyo</div><div class="ahc-t">Weathering With You: Tokyo's Weather Shrine in Koenji and More</div><div class="ahc-d">Kisho Shrine in Koenji, the rooftop torii that inspired the film, and more Tokyo spots.</div></div></a>
+    <a class="ahc" href="/anime/your-name/" onclick="trackEvent('click','internal','anime_hub_to_your_name')"><span class="ahc-p"><img src="/images/anime-hub/your-name.webp" alt="" loading="lazy"></span><div class="ahc-b"><div class="ahc-l">Hida · Suwa</div><div class="ahc-t">Your Name: The Real Itomori, Scene by Scene</div><div class="ahc-d">The Suga Shrine stairs, Hida Furukawa and Lake Suwa, with how to get to each.</div></div></a>
     </div>
 
 
