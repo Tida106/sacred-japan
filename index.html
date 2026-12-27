@@ -2851,6 +2851,20 @@ nav>.nav-logo,nav>.nav-links,nav>.nav-right,nav>.nav-hamburger{position:relative
 @media(max-width:768px){.nav-fx i:nth-child(even){display:none}}
 @media(prefers-reduced-motion:reduce){.nav-fx i{animation:none}}
 </style>
+<style id="mobile-genres">
+#mGenres{display:none}
+@media(max-width:768px){
+#mGenres{display:block;background:#fdf0f3;padding:16px 12px 8px}
+#mGenres h2{margin:0 0 10px;font:600 16px/1.3 'EB Garamond',serif;color:#9b2335;letter-spacing:.5px}
+#mGenres .mg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#mGenres a{display:flex;flex-direction:column;align-items:center;justify-content:center;height:78px;border-radius:12px;text-decoration:none;color:#222;font:700 18px/1.1 'EB Garamond',serif;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+#mGenres a small{font:500 12px/1.2 sans-serif;margin-top:4px;opacity:.75}
+.sticky-cta{bottom:66px!important;padding:6px 10px!important;gap:8px!important;border-radius:999px!important}
+.sticky-cta-text{display:none}
+.sticky-cta-btn{padding:6px 12px!important;font-size:13px!important}
+.sticky-cta-close{font-size:16px}
+}
+</style>
 </head>
 <body>
 
@@ -3114,6 +3128,8 @@ nav>.nav-logo,nav>.nav-links,nav>.nav-right,nav>.nav-hamburger{position:relative
  })();
 </script>
 
+
+<section id="mGenres" aria-label="Browse by genre"><h2>What are you looking for?</h2><div class="mg"><a href="/guides/#shrines" style="background:#ff8a7a" onclick="trackEvent('click','internal','home_mobile_genre_shrines')">Shrines<small>神社</small></a><a href="/guides/#temples" style="background:#ffb86b" onclick="trackEvent('click','internal','home_mobile_genre_temples')">Temples<small>寺院</small></a><a href="/castles/" style="background:#6cc3ff" onclick="trackEvent('click','internal','home_mobile_genre_castles')">Castles<small>城</small></a><a href="/culture/" style="background:#5fdca0" onclick="trackEvent('click','internal','home_mobile_genre_culture')">Culture<small>文化</small></a><a href="/regional-food/" style="background:#ffd23f" onclick="trackEvent('click','internal','home_mobile_genre_food')">Food<small>食</small></a><a href="/anime/" style="background:#c9a2ff" onclick="trackEvent('click','internal','home_mobile_genre_anime')">Anime<small>聖地巡礼</small></a><a href="/festivals/" style="background:#ff9ecb" onclick="trackEvent('click','internal','home_mobile_genre_festivals')">Festivals<small>祭り</small></a><a href="/guides/" style="background:#fff3a8" onclick="trackEvent('click','internal','home_mobile_genre_all')">All Guides<small>すべて</small></a></div></section>
 
 <!-- ABOUT BAND -->
 <section id="about" style="background:#fff;border-top:3px solid #9b2335;border-bottom:3px solid #9b2335;padding:44px 24px;">
