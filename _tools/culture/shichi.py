@@ -72,7 +72,7 @@ main = f'''<main>
     <div class="toc-title">In This Guide</div>
     <ol>
       <li><a href="#opening">Opening: A Note from the Guide</a></li>
-      <li><a href="#what">What Shichi-Go-San Is</a></li>
+      <li><a href="#what">What the 7-5-3 Festival (Shichi-Go-San) Is</a></li>
       <li><a href="#history">Where the Custom Comes From</a></li>
       <li><a href="#dress">What the Children Wear</a></li>
       <li><a href="#day">What Happens on the Day</a></li>
@@ -90,7 +90,7 @@ main = f'''<main>
       <p>As a licensed guide, I always tell visitors who come to Japan in November to go to a big shrine on a weekend. You will not see this at any other time of year. This guide explains what Shichi-Go-San is, where it comes from, what the children wear, what happens at the shrine and how to watch politely.</p>
     </section>
 
-    <h2 id="what">What Shichi-Go-San Is<span class="h2-jp">七五三とは</span></h2>
+    <h2 id="what">What the 7-5-3 Festival (Shichi-Go-San) Is<span class="h2-jp">七五三とは</span></h2>
     <p>Shichi-Go-San (七五三) literally means &ldquo;seven-five-three.&rdquo; The {ext(WP,'Wikipedia article','ssg_src_wiki')} calls it a traditional rite of passage and festival day for three- and seven-year-old girls, five-year-old boys and sometimes three-year-old boys, held every year on 15 November to celebrate the growth and well-being of young children. The {ext(KWJ,'Kids Web Japan','ssg_src_kidsweb')} page describes it simply as a day of prayer for the healthy growth of young children.</p>
     <p>It is not a national holiday, so most families go on the weekend just before or after the 15th, and {ext(NP2,'Nippon.com','ssg_src_nippon2')} adds that it is now often celebrated on weekends and holidays throughout November. {ext(TWK,'Tokyo Weekender','ssg_src_tw')} notes that families can in practice visit any time in the month, while 15 November remains the main date.</p>
     <div class="key-callout" style="background:#fff8e6;border-left:4px solid var(--kin);padding:16px 20px;margin:28px 0;border-radius:2px;">
@@ -191,6 +191,6 @@ TITLE = "Shichi-Go-San Guide: Japan's 7-5-3 Children's Festival, Kimono, Chitose
 DESC = "A licensed guide's English guide to Shichi-Go-San (7-5-3): which children take part, why on 15 November, what they wear, the shrine prayer, chitose ame candy and where visitors can watch respectfully."
 KEYWORDS = 'Shichi-Go-San, 7-5-3, shichigosan, Japan children festival, November 15, chitose ame, kimono children, hakama, shrine prayer, Meiji Jingu, Shimogamo'
 url = finish(S, TITLE, DESC, KEYWORDS, '七五三', '<em>Shichi-Go-San</em> Guide', '七五三ガイド',
-             "Japan's 7-5-3 Children's Festival, Kimono and Chitose Ame", 'Shichi-Go-San Guide', 'guide_shichigosan',
+             "Japan's 7-5-3 Children's Festival, Kimono and Chitose Ame", '7-5-3 Festival (Shichi-Go-San) Guide', 'guide_shichigosan',
              'Kyoto+kimono+rental', main, faq_ld, published='2026-12-06')
 print(url)

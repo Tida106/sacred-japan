@@ -135,7 +135,7 @@ main=f'''<!-- ── MAIN ── -->
       <li><strong>Hours:</strong> One 2023 report gives 9:00 to 17:00. The closing time can differ between summer and winter, so check before you go.</li>
       <li><strong>Ema:</strong> One guide gives 1,000 yen for a geta ema. Prices change, so ask at the office.</li>
     </ul>
-{fig('torii')}    <p>This is a working neighbourhood shrine, so the usual manners apply. See my <a class="inline-link" href="/culture/shrine-etiquette/">shrine etiquette guide</a> and my <a class="inline-link" href="/culture/omamori-guide/">omamori guide</a> for amulets.</p>
+{fig('torii')}    <p>This is a working neighbourhood shrine, so the usual manners apply. See my <a class="inline-link" href="/culture/shrine-etiquette/">shrine etiquette guide</a> and my <a class="inline-link" href="/culture/omamori-guide/">lucky charms (omamori) guide</a> for amulets.</p>
 {fig('small')}
     <h2 id="rooftop">The Rooftop Shrine</h2>
     <p>In the film the heroine finds a small shrine on the roof of a run-down building. That building is the Yoyogi Kaikan, next to the NTT Docomo Yoyogi building, according to the Japan Times. Several guides report that it has been demolished, so check before you plan a trip. The rooftop shrine itself was made up for the film. One guide says it was inspired by Asahi Inari Shrine in Ginza, a real shrine with its hall on a rooftop, about two minutes on foot from Ginza Station.</p>

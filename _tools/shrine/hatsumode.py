@@ -67,7 +67,7 @@ def body(fig,a):
 <p>New Year is the usual time to bring back last year&rsquo;s <em>omamori</em> (protective charms), household <em>ofuda</em> and decorative arrows. Look for a box or hut marked 古札納所 (<em>kosatsu nosho</em>). The items are later burned in a sacred fire. Keep rubbish and unrelated objects out of it. Returning them to where you got them is best; shrine items should go to a shrine and temple items to a temple.</p>
 {fig('kosatsu','A wooden hall marked Kosatsu Osamesho for returning old charms at Ise&rsquo;s Inner Shrine','The hall for returning old charms at the Inner Shrine of Ise (Kotai Jingu), January 2019')}
 <p>This is what a return hall can look like, at the Inner Shrine of Ise. The large sign reads 古札納所. The notices below are worth knowing: they ask visitors not to put in <em>shimenawa</em> (New Year straw ropes), and to take home the bags they carried their charms in. Rules differ from place to place, so read the signs before you drop anything in.</p>
-<p>A fortune slip (<em>omikuji</em>) usually costs around 100 yen. Charms and wooden wish plaques (<em>ema</em>) are often around 500 to 1,000 yen, so bring small cash. 2027 is the Year of the Sheep (未年), so watch for sheep on this season&rsquo;s plaques and lucky goods. See our {a('/culture/omamori-guide/','omamori guide','omamori')} to choose a charm.</p>
+<p>A fortune slip (<em>omikuji</em>) usually costs around 100 yen. Charms and wooden wish plaques (<em>ema</em>) are often around 500 to 1,000 yen, so bring small cash. 2027 is the Year of the Sheep (未年), so watch for sheep on this season&rsquo;s plaques and lucky goods. See our {a('/culture/omamori-guide/','lucky charms (omamori) guide','omamori')} to choose a charm.</p>
 {fig('sensoji-omikuji','Visitors drawing fortunes at a vermilion hall at Sensoji with a sign reading omikuji 100 yen','The fortune counter at Sensoji, January 1, 2023')}
 <p>At Sensoji the sign is easy to read even without much Japanese: みくじ 百円 means a fortune costs 100 yen. The plaque higher up appears to read 古札納所, so old charms and new fortunes meet under one roof. You will see a wooden chest of small drawers behind the visitors, which is where the fortune slips come from.</p>
 {fig('kamidana','A household Shinto altar decorated with a straw rope and offerings for the New Year','A household altar dressed for the New Year')}
@@ -104,12 +104,12 @@ faqs=[
  ('Do I need cash?','Bring coins and small notes for the offering box, fortunes, charms and food stalls, as many counters and stalls take cash.'),
 ]
 build(dict(slug='hatsumode',ev='hatsumode',jp='初詣',en='Hatsumode',dest='Tokyo',photos=photos,thumb='sensoji-crowd',
- title='Hatsumode Guide 2027: Japan&#x27;s First Shrine Visit of the New Year',
- desc='Hatsumode 2027 explained by a licensed guide: when to go, famous shrines and temples, what to do, returning old charms, avoiding crowds and New Year travel.',
+ title='New Year Shrine Visit (Hatsumode) Guide 2027: Japan&#x27;s First Shrine Visit of the New Year',
+ desc='First Shrine Visit (Hatsumode) 2027 explained by a licensed guide: when to go, famous shrines and temples, what to do, returning old charms, avoiding crowds and New Year travel.',
  kw='hatsumode, hatsumode 2027, Japan New Year shrine visit, New Year in Japan, Meiji Jingu New Year, Sumiyoshi Taisha hatsumode',
- h1='<h1>Hatsumode Guide 2027: <em>Your First Shrine Visit of the New Year</em></h1>',
+ h1='<h1>New Year Shrine Visit (Hatsumode) Guide 2027: <em>Your First Shrine Visit of the New Year</em></h1>',
  tag='When to go, where to go and what to do on Japan&rsquo;s busiest nights for prayer.',
- faqs=faqs,body=body,og=('Hatsumode Guide 2027:','Japan’s First Visit of the Year'),
+ faqs=faqs,body=body,og=('New Year Shrine Visit (Hatsumode) Guide 2027:','Japan’s First Visit of the Year'),
  sources=[('https://www.meijijingu.or.jp/','meiji','Meiji Jingu'),
   ('https://ontrip.jal.co.jp/tokyo/17331061','jal','JAL OnTrip (Meiji Jingu last-season hours)'),
   ('https://www.mlit.go.jp/tagengo-db/en/R3-00144.html','mlit_sumiyoshi','MLIT on Sumiyoshi Taisha hatsumode'),

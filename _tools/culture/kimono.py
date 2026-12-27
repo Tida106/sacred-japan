@@ -92,7 +92,7 @@ main = f'''<main>
       <li><a href="#what">What a Kimono Is, and a Short History</a></li>
       <li><a href="#types">Types of Kimono by Formality</a></li>
       <li><a href="#furisode">Furisode and Coming of Age Day</a></li>
-      <li><a href="#children">Children's Kimono: Shichi-Go-San</a></li>
+      <li><a href="#children">Children's Kimono: 7-5-3 Festival (Shichi-Go-San)</a></li>
       <li><a href="#patterns">Reading the Patterns and the Obi</a></li>
       <li><a href="#wear">How a Kimono Is Worn</a></li>
       <li><a href="#rent">Renting a Kimono in Kyoto</a></li>
@@ -148,7 +148,7 @@ main = f'''<main>
 
     {f_pink}
 
-    <h2 id="children">Children's Kimono: Shichi-Go-San<span class="h2-jp">七五三</span></h2>
+    <h2 id="children">Children's Kimono: 7-5-3 Festival (Shichi-Go-San)<span class="h2-jp">七五三</span></h2>
     <p>Kimono is not only for adults. Every November, children of three, five and seven put on their first formal kimono or hakama for <strong>Shichi-Go-San</strong> (七五三), a festival of thanks and prayer for a child's growth held on 15 November. Three-year-old girls often wear a padded vest over the kimono; seven-year-old girls tie a full obi for the first time. It is the one time of year when you can see small children in full formal dress filling shrine grounds. Our {link('/culture/shichi-go-san/','Shichi-Go-San guide','kimono_to_ssg')} explains the ages, the history, the thousand-year candy and where to watch respectfully.</p>
 
     <h2 id="patterns">Reading the Patterns and the Obi<span class="h2-jp">柄と帯</span></h2>
@@ -211,7 +211,7 @@ main = f'''<main>
       <div class="related-grid">
         <a class="related-card" href="/culture/maiko/" onclick="trackEvent('click','internal','related_kimono_to_maiko')">
           <div class="related-card-label">SACRED JAPAN ／ GUIDE</div>
-          <div class="related-card-title">&#128143; Maiko &amp; Geiko Guide →</div>
+          <div class="related-card-title">&#128143; Maiko &amp; Geiko (Kyoto Geisha) Guide →</div>
           <div class="related-card-desc">The kimono worn as a profession, and how to meet a maiko.</div>
         </a>
         <a class="related-card" href="/culture/tea-ceremony/" onclick="trackEvent('click','internal','related_kimono_to_tea')">
@@ -221,7 +221,7 @@ main = f'''<main>
         </a>
         <a class="related-card" href="/culture/shichi-go-san/" onclick="trackEvent('click','internal','related_kimono_to_ssg')">
           <div class="related-card-label">SACRED JAPAN ／ GUIDE</div>
-          <div class="related-card-title">&#127884; Shichi-Go-San Guide →</div>
+          <div class="related-card-title">&#127884; 7-5-3 Festival (Shichi-Go-San) Guide →</div>
           <div class="related-card-desc">The children's kimono festival of 15 November.</div>
         </a>
         <a class="related-card" href="/culture/ikebana/" onclick="trackEvent('click','internal','related_kimono_to_ikebana')">

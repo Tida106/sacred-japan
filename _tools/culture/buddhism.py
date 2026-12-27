@@ -172,7 +172,7 @@ main=f"""<main>
 
     <h2 id="daily">Buddhism in Everyday Life<span class="h2-jp">暮らしの中の仏教</span></h2>
     <p>Japan Guide says Buddhism has little direct effect on daily life, but funerals are usually Buddhist and many households keep a house altar for their ancestors. Wikipedia's numbers fit this picture: about 90% of funerals follow Buddhist rites, and about 60% of families have a butsudan. Wikipedia also records that scholars have a name for it, <em>soshiki bukkyo</em>, or funeral Buddhism, coined in 1963, and that the survey result that about 70% of people say they hold no religious beliefs (2013) coexists with all of this.</p>
-    <p>The visitor-friendly side is different: temple lodgings, vegetarian temple cooking and the goshuin stamp books. A {link('/guides/temple-stay/','temple stay','buddhism_to_temple_stay')} lets you eat a monk's vegetarian dinner and join morning prayers, and my {link('/culture/goshuin-guide/','goshuin guide','buddhism_to_goshuin')} explains how temples and shrines hand out their calligraphy stamps.</p>
+    <p>The visitor-friendly side is different: temple lodgings, vegetarian temple cooking and the goshuin stamp books. A {link('/guides/temple-stay/','temple stay','buddhism_to_temple_stay')} lets you eat a monk's vegetarian dinner and join morning prayers, and my {link('/culture/goshuin-guide/','shrine stamp (goshuin) guide','buddhism_to_goshuin')} explains how temples and shrines hand out their calligraphy stamps.</p>
 
     {f_meal}
 

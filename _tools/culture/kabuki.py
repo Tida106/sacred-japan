@@ -260,7 +260,7 @@ main=f"""<main>
         </a>
         <a class="related-card" href="/culture/maiko/" onclick="trackEvent('click','internal','related_kabuki_to_maiko')">
           <div class="related-card-label">SACRED JAPAN ／ GUIDE</div>
-          <div class="related-card-title">&#128143; Maiko &amp; Geiko Guide →</div>
+          <div class="related-card-title">&#128143; Maiko &amp; Geiko (Kyoto Geisha) Guide →</div>
           <div class="related-card-desc">Kyoto's dancers, a few steps from Minamiza.</div>
         </a>
       </div>

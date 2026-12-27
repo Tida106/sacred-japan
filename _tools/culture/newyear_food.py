@@ -163,7 +163,7 @@ main=f'''<main>
     <ul>
       <li><a href="https://www.justonecookbook.com/traditional-osechi-ryori-recipes/" class="inline-link" target="_blank" rel="noopener">Just One Cookbook: Traditional Osechi Ryori Recipes</a>: a roundup with recipes for kuromame, datemaki, kurikinton, kazunoko, tazukuri and ozoni (Kanto and Kansai styles). A good place to start.</li>
       <li><a href="https://www.justonecookbook.com/osechi-ryori/" class="inline-link" target="_blank" rel="noopener">Just One Cookbook: Guide to Osechi Ryori</a>: what osechi is, what each dish means, and how to plan, store and reheat it.</li>
-      <li><a href="https://www.justonecookbook.com/osechi-cooking-timeline/" class="inline-link" target="_blank" rel="noopener">Osechi Cooking Timeline</a> and <a href="https://www.justonecookbook.com/how-to-pack-osechi-ryori" class="inline-link" target="_blank" rel="noopener">How to Pack Osechi in 3-Tier Boxes</a>: a make-ahead schedule and a step-by-step packing guide for the jubako.</li>
+      <li><a href="https://www.justonecookbook.com/osechi-cooking-timeline/" class="inline-link" target="_blank" rel="noopener">New Year Feast (Osechi) Cooking Timeline</a> and <a href="https://www.justonecookbook.com/how-to-pack-osechi-ryori" class="inline-link" target="_blank" rel="noopener">How to Pack Osechi in 3-Tier Boxes</a>: a make-ahead schedule and a step-by-step packing guide for the jubako.</li>
       <li><a href="https://norecipes.com/kuromame-black-soybeans/" class="inline-link" target="_blank" rel="noopener">Norecipes: Kuromame (Japanese Black Soybeans)</a>: a full recipe with pressure-cooker and stovetop directions, if you want to try just one dish.</li>
       <li><a href="https://japanesecooking101.com/tag/osechi" class="inline-link" target="_blank" rel="noopener">Japanese Cooking 101: Osechi recipes</a>: single-dish recipes such as Tokyo-style and Kyoto-style ozoni, kobumaki and shrimp umani.</li>
     </ul>
@@ -181,7 +181,7 @@ main=f'''<main>
 {faq_html}    </div>
 
     <h2 id="final">Final Thoughts<span class="h2-jp">おわりに</span></h2>
-    <p>If you are in Japan at New Year, try one thing: a bowl of soba on the 31st. It is cheap, it is everywhere, and it gives you a way into the rest of the holiday. For the shrine side, read the {link('/guides/hatsumode/','hatsumode guide','ny_to_hatsumode2')}, and for noodle varieties, our {link('/culture/noodles/','noodles guide','ny_to_noodles')}.</p>
+    <p>If you are in Japan at New Year, try one thing: a bowl of soba on the 31st. It is cheap, it is everywhere, and it gives you a way into the rest of the holiday. For the shrine side, read the {link('/guides/hatsumode/','New Year shrine visit (hatsumode) guide','ny_to_hatsumode2')}, and for noodle varieties, our {link('/culture/noodles/','noodles guide','ny_to_noodles')}.</p>
 
     <div class="closing-block">
       <span class="torii">🎍</span>

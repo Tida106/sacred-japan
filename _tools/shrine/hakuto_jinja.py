@@ -82,7 +82,7 @@ main="""<main>
       <li><a href="#opening">The Shrine of a Rabbit</a></li>
       <li><a href="#myth">The Story in Brief</a></li>
       <li><a href="#approach">The Rabbit-Lined Approach</a></li>
-      <li><a href="#stones">Musubi-ishi, Charms and Omikuji</a></li>
+      <li><a href="#stones">Musubi-ishi, Charms and Fortune Slips (Omikuji)</a></li>
       <li><a href="#hall">The Hall and the Pond</a></li>
       <li><a href="#coast">Hakuto Coast and Oki no Shima</a></li>
       <li><a href="#yazu">Another White Hare Shrine?</a></li>
@@ -111,7 +111,7 @@ main="""<main>
 """+fig('rabbit-sea','Grey granite rabbit sitting upright in profile on a stone post, looking left past a blurred torii and car park toward a pale sea and sky, with a few white pebbles at its feet','A rabbit sitting upright and looking out toward the sea, with a blurred torii and the car park behind','5 December 2010')+"""
     <p>The third sits up in profile and looks out toward the water, with a blurred torii and the car park behind it. Facing the sea suits a story about crossing it, though that is my reading of the pose, not something the shrine says. It also shows how close the shared car park is to the shrine.</p>
 
-    <h2 id="stones">Musubi-ishi, Charms and Omikuji<span class="h2-jp">結び石・お守り</span></h2>
+    <h2 id="stones">Musubi-ishi, Charms and Fortune Slips (Omikuji)<span class="h2-jp">結び石・お守り</span></h2>
     <p>The best-known item is the <em>musubi-ishi</em>, a set of five small white stones, each carved with <span lang="ja">縁</span>. GLTJP says you place them on the torii or on the rabbit statues with a wish, or keep them as a charm. Fun! JAPAN gives a slightly different method: throw one onto the top of the second torii, and take the rest home. Ask at the shrine office if you are unsure which they prefer.</p>
     <p>Fun! JAPAN also lists a heart-shaped rabbit ema, a large rabbit-ear matchmaking omamori and a white-rabbit omikuji. GLTJP confirms that goshuin are available and says the omikuji shaped like a white rabbit are sold at the shrine office. A 2010 Tottori city magazine describes a <em>kishomon</em>, a washi vow sheet in sets of three: one for each partner to take home and the third burned at the shrine. That was reported over a decade ago, so ask whether it is still offered. GLTJP says foreign-language pamphlets are not available, but the shrine has a foreign-language page on its official site (hakutojinja.jp).</p>
 
@@ -182,7 +182,7 @@ main="""<main>
         </a>
         <a class="related-card" href="/culture/omamori-guide/" onclick="trackEvent('click','internal','related_hakuto_to_omamori')">
           <div class="related-card-label">SACRED JAPAN ／ CULTURE</div>
-          <div class="related-card-title">&#127884; Omamori Guide &rarr;</div>
+          <div class="related-card-title">&#127884; Lucky Charms (Omamori) Guide &rarr;</div>
           <div class="related-card-desc">What each type of amulet is for, and how to use it.</div>
         </a>
       </div>

@@ -273,7 +273,7 @@ art={"@context":"https://schema.org","@type":"Article","headline":TITLE,"descrip
  "author":{"@type":"Organization","name":"Sacred Japan","url":"https://sacred-japan.net","description":"Sacred Japan is run by a Japanese national licensed by the government as a National Tour Guide (English), specializing in art and culture."},
  "publisher":{"@type":"Organization","name":"Sacred Japan","url":"https://sacred-japan.net","logo":{"@type":"ImageObject","url":"https://sacred-japan.net/images/logo-512.png"}}}
 s=s[:a]+'<!-- ── STRUCTURED DATA: Article ── -->\n<script type="application/ld+json">\n'+json.dumps(art,ensure_ascii=False,indent=2)+'\n</script>\n\n'+s[b:]
-s=s.replace('{"@type":"ListItem","position":3,"name":"Omamori Guide","item":"https://sacred-japan.net/culture/omamori-guide/"}',f'{{"@type":"ListItem","position":3,"name":"Tea Ceremony Guide","item":"{URL}"}}')
+s=s.replace('{"@type":"ListItem","position":3,"name":"Lucky Charms (Omamori) Guide","item":"https://sacred-japan.net/culture/omamori-guide/"}',f'{{"@type":"ListItem","position":3,"name":"Tea Ceremony Guide","item":"{URL}"}}')
 a=s.index('<!-- ── STRUCTURED DATA: FAQPage'); b=s.index('</script>',a)+len('</script>')
 s=s[:a]+'<!-- ── STRUCTURED DATA: FAQPage ── -->\n<script type="application/ld+json">\n'+faq_ld+'\n</script>'+s[b:]
 # hero + breadcrumb + main

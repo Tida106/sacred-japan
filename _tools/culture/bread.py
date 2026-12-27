@@ -112,7 +112,7 @@ main=f'''<main>
 
     <h2 id="sweet">Sweet Buns<span class="h2-jp">甘いパン</span></h2>
 
-    <h3>Anpan</h3>
+    <h3>Anpan (Sweet Bean Bun)</h3>
     <p>The JNTO article says bread arrived with Portuguese traders in the 16th century, disappeared during the isolation period, and came back in the 19th century as a hard loaf that Japanese customers did not like. Baker Kimura Yasubei adapted it into a soft bun filled with sweet bean paste. {NP} dates the invention to 1874 at Kimuraya, and says the bread was presented to Emperor Meiji in 1875 for an April cherry-blossom outing. {JT} adds that the Ginza shop still uses a salt-pickled cherry blossom topping on its anpan.</p>
     {f_anpan}
     <p>The pair shows the whole idea: a round, shiny bun and, cut open, a dark, smooth filling. Seeds sit on top; to my eye they look like poppy seeds, though Nippon.com mentions sesame as a common topping. Fillings and toppings vary by bakery.</p>

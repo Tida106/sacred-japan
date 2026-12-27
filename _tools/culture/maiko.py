@@ -203,7 +203,7 @@ main = f'''<main>
 
 </main>'''
 
-TITLE = 'Maiko & Geiko Guide: Geisha Differences, Maiko Haaaan!!! and How to Meet One in Kyoto'
+TITLE = 'Maiko & Geiko (Kyoto Geisha) Guide: Geisha Differences, Maiko Haaaan!!! and How to Meet One in Kyoto'
 DESC = "A licensed guide's English guide to maiko and geiko: how they differ from geisha, how to read the collar and obi, Kyoto's five districts, the Miyako Odori, the film Maiko Haaaan!!!, photo rules in Gion and bookable experiences."
 KEYWORDS = 'maiko, geiko, geisha, maiko vs geisha, maiko vs geiko, Gion, Kyoto geisha, Miyako Odori, Maiko Haaaan, geisha tour Kyoto, maiko makeover, Gion photography ban'
 url = finish(S, TITLE, DESC, KEYWORDS, '舞妓', '<em>Maiko</em> &amp; Geiko Guide', '舞妓・芸妓ガイド',

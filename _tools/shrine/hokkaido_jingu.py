@@ -87,7 +87,7 @@ main="""<main>
       <li><a href="#shinmon">The Shinmon Gate in Three Weathers</a></li>
       <li><a href="#halls">Water, Haiden and Roof</a></li>
       <li><a href="#tongu">The Tongu in the City</a></li>
-      <li><a href="#seasons">Hatsumode, Blossoms and the June Festival</a></li>
+      <li><a href="#seasons">New Year Visits (Hatsumode), Blossoms and the June Festival</a></li>
       <li><a href="#getting-there">Getting There</a></li>
       <li><a href="#visit">Visiting Hokkaido Jingu</a></li>
       <li><a href="#faq">Frequently Asked Questions</a></li>
@@ -134,7 +134,7 @@ main="""<main>
 """+fig('tongu','A stone torii with pink banners and white lanterns marked as a tongu, with a small haiden and a chrysanthemum curtain beyond','The torii of the Tongu, Hokkaido Jingu&rsquo;s branch shrine in Sapporo (photographed in 2017)')+"""
     <p>If you do not have time to go out to Maruyama, there is a smaller branch shrine in central Sapporo, called a <em>tongu</em>. The sign reads <span lang="ja">頓宮</span> as I read it. A stone torii stands at the gate, pink banners with wishes line the path, white lanterns hang, and a small haiden with a chrysanthemum curtain waits beyond. It is not a substitute for the main shrine, but it is a quick stop in the city.</p>
 
-    <h2 id="seasons">Hatsumode, Blossoms and the June Festival<span class="h2-jp">季節</span></h2>
+    <h2 id="seasons">New Year Visits (Hatsumode), Blossoms and the June Festival<span class="h2-jp">季節</span></h2>
     <p><strong>New Year.</strong> Hatsumode is the busiest time. The gates open from midnight on 1 January, and the first three days are the most crowded (GLTJP, LIVE JAPAN). LIVE JAPAN suggests going from 4 January. Guides give attendance figures in the hundreds of thousands; I have not found an official count, so treat those as estimates. A parking management fee of &yen;500 applies over this period.</p>
     <p><strong>Blossoms.</strong> The grounds hold roughly 1,100 cherry trees (Ezo-yamazakura, Somei Yoshino and yaezakura) and over 200 plum trees; the best viewing is late April to early May (GLTJP). The plum grove lies between the second torii and the park entrance torii.</p>
     <p><strong>June festival.</strong> The Hokkaido Shrine Festival, also called the Sapporo Festival, runs 14 to 16 June. On the 16th, more than a thousand people in Heian-style costume parade with four mikoshi and several floats from the shrine to central Sapporo (Sapporo Tourism; the number of floats is given as eight or nine depending on the year).</p>
@@ -188,7 +188,7 @@ main="""<main>
         </a>
         <a class="related-card" href="/culture/goshuin-guide/" onclick="trackEvent('click','internal','related_hokkaido_jingu_to_goshuin')">
           <div class="related-card-label">SACRED JAPAN ／ CULTURE</div>
-          <div class="related-card-title">&#128215; Goshuin Guide &rarr;</div>
+          <div class="related-card-title">&#128215; Shrine Stamp (Goshuin) Guide &rarr;</div>
           <div class="related-card-desc">Collecting the shrine stamps.</div>
         </a>
       </div>

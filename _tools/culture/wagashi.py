@@ -134,7 +134,7 @@ main=f'''<main>
       <li><a href="#kintsuba">Kintsuba</a></li>
       <li><a href="#beans">Beans and Mochi: Amanatto and Mame Daifuku</a></li>
       <li><a href="#crackers">Senbei: The Salty-Sweet Crackers</a></li>
-      <li><a href="#snacks">Not Quite Wagashi: Gohei Mochi and Daigaku Imo</a></li>
+      <li><a href="#snacks">Not Quite Traditional Sweets: Gohei Mochi and Daigaku Imo</a></li>
       <li><a href="#faq">Frequently Asked Questions</a></li>
       <li><a href="#final">Final Thoughts</a></li>
     </ol>
@@ -257,7 +257,7 @@ main=f'''<main>
     {f_be}
     <p>A rice cracker with beans, which the Commons file calls <em>beika</em>. It is from 2005, and I have no source on how it is made, so I show it only as a contrast with the wheat cracker above.</p>
 
-    <h2 id="snacks">Not Quite Wagashi: Gohei Mochi and Daigaku Imo<span class="h2-jp">五平餅と大学芋</span></h2>
+    <h2 id="snacks">Not Quite Traditional Sweets: Gohei Mochi and Daigaku Imo<span class="h2-jp">五平餅と大学芋</span></h2>
     <p>Two sweet-and-savory snacks come up in any talk of traditional sweets, and both are closer to street or regional food than to tea-ceremony wagashi. I include them because I was sent good photographs, and I would rather say plainly what they are.</p>
 
     <h3>Gohei Mochi</h3>

@@ -54,7 +54,7 @@ faqs=[
 ("Can I order unusual omamori without visiting?","GLTJP says some popular shrines and temples offer online ordering with mail delivery. Availability depends on the shrine, so check its own website."),
 ("Is a character omamori a real omamori?","One issued at a shrine's counter is, by the shrine's own decision. Tofugu notes that character charms sold at ordinary souvenir shops do not come from a shrine or temple, and that some Shinto and Buddhist organisations disapprove of this. If you want one that has been through the shrine, get it at the shrine's counter."),
 ("Can I give an omamori to someone else?","GLTJP says there is generally no problem giving omamori to someone as a souvenir, and it suggests matching the type to the person's situation and checking first with anyone sensitive about religion. Jeepe suggests saving omamori for someone who has said they want one."),
-("Do omamori expire?","GLTJP says there is no clearly defined expiration date, but the effect is generally considered to last about a year, and many people replace theirs at the New Year shrine visit or at Setsubun. Our complete omamori guide explains how to return one."),
+("Do omamori expire?","GLTJP says there is no clearly defined expiration date, but the effect is generally considered to last about a year, and many people replace theirs at the New Year shrine visit or at Setsubun. Our complete lucky charms (omamori) guide explains how to return one."),
 ]
 faq_html=''.join(f'''      <details class="faq-item">
         <summary>{q}</summary>
@@ -63,24 +63,24 @@ faq_html=''.join(f'''      <details class="faq-item">
 
 ''' for q,a in faqs)
 faq_ld=json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":re.sub(r'<[^>]+>','',a)}} for q,a in faqs]},ensure_ascii=False,indent=2)
-TITLE="Unique Omamori Guide: Wearable Bracelets, Cute Designs and Where to Get Them"
+TITLE="Unique Lucky Charms (Omamori) Guide: Wearable Bracelets, Cute Designs and Where to Get Them"
 DESC="A licensed guide's introduction to unusual omamori: lace and mizuhiki bracelets, Sanrio, panda, ginkgo, IT-chip and shogi charms at Tokyo shrines, with prices, how to receive one and how to give one."
 URL=f"https://sacred-japan.net/culture/{S}/"
 OG="https://sacred-japan.net/images/og/og-culture-unique-omamori.jpg"
 toc=''.join(f'<li><a href="#{k}">{n}</a></li>' for k,n,_,_,_ in wear+quirk)
 main=f'''<main>
 
-  <p style="margin:0 0 28px;padding:12px 16px;border-left:3px solid var(--kin);background:var(--washi);font-size:16px;line-height:1.7;">New to omamori? Start with our {link('/culture/omamori-guide/','complete omamori guide','uomamori_to_guide')}, which covers the kanji, how to choose, and how to return one. This page is about the <strong>unusual ones</strong>.</p>
+  <p style="margin:0 0 28px;padding:12px 16px;border-left:3px solid var(--kin);background:var(--washi);font-size:16px;line-height:1.7;">New to omamori? Start with our {link('/culture/omamori-guide/','complete lucky charms (omamori) guide','uomamori_to_guide')}, which covers the kanji, how to choose, and how to return one. This page is about the <strong>unusual ones</strong>.</p>
 
   <aside class="toc" aria-label="Table of contents">
     <div class="toc-label">TABLE OF CONTENTS ／ 目次</div>
     <div class="toc-title">In This Guide</div>
     <ol>
       <li><a href="#opening">Opening: A Note from the Guide</a></li>
-      <li><a href="#wearable">Wearable Omamori: Bracelets</a></li>
+      <li><a href="#wearable">Wearable Lucky Charms (Omamori): Bracelets</a></li>
       <li><a href="#designs">Unusual Designs</a></li>
       <li><a href="#receive">How to Receive One</a></li>
-      <li><a href="#character">Are Character Charms Real Omamori?</a></li>
+      <li><a href="#character">Are Character Charms Real Lucky Charms (Omamori)?</a></li>
       <li><a href="#giving">Giving One to Someone</a></li>
       <li><a href="#faq">Frequently Asked Questions</a></li>
       <li><a href="#final">Final Thoughts</a></li>
@@ -94,7 +94,7 @@ main=f'''<main>
       <p>These are real shrine charms, and they are cheap enough to try. This guide introduces the ones I could confirm in published sources, mostly in Tokyo, with the price and the nearest station where a source gives them. Designs change and limited editions sell out, so treat each entry as a lead to check on the shrine's own website.</p>
     </section>
 
-    <h2 id="wearable">Wearable Omamori: Bracelets<span class="h2-jp">身につけるお守り</span></h2>
+    <h2 id="wearable">Wearable Lucky Charms (Omamori): Bracelets<span class="h2-jp">身につけるお守り</span></h2>
     <p>The pouch is meant to be carried in a bag or pocket. Bracelet-style charms are meant to be worn, and several Tokyo shrines now make them. {WJ} also mentions strap-type charms sold by a shrine in Kawagoe, in Saitama Prefecture, and a bracelet from a shrine in Dazaifu, Fukuoka Prefecture, though that article is older.</p>
 {cards_w}
     <h2 id="designs">Unusual Designs<span class="h2-jp">個性的なお守り</span></h2>
@@ -118,7 +118,7 @@ main=f'''<main>
       <p style="margin:0;">&#9961;&#65039; <strong>See the shrines in person:</strong> A local guide can take you through the shrine routes and explain what you are looking at. <a href="{VI}" target="_blank" rel="noopener sponsored" onclick="trackEvent('click','affiliate','viator_uomamori_shrine_tour')">Browse Japan shrine tours on Viator &rarr;</a></p>
     </div>
 
-    <h2 id="character">Are Character Charms Real Omamori?<span class="h2-jp">キャラクターお守りについて</span></h2>
+    <h2 id="character">Are Character Charms Real Lucky Charms (Omamori)?<span class="h2-jp">キャラクターお守りについて</span></h2>
     <p>It depends where it came from. The Sanrio, Rilakkuma and panda charms above are listed by {TO} as charms of the shrines themselves. {TF} points out a different case: character omamori that are not sold at shrines or temples, only at regular souvenir shops, and says some Shinto and Buddhist organisations disapprove of this. The practical test is simple. If it was handed to you at the shrine's own counter, the shrine issued it.</p>
     <p>Designs vary widely. {NI} notes that omamori come as pendants, wooden arrows and small figurines as well as the typical purse-like bag. Whatever the shape, a charm is made for a purpose, so even a cute one carries a wish, such as academic success or good relationships. Choose the one whose wish you actually mean.</p>
 
@@ -139,7 +139,7 @@ main=f'''<main>
 {faq_html}    </div>
 
     <h2 id="final">Final Thoughts<span class="h2-jp">むすびに</span></h2>
-    <p>If you want to try one, a bracelet from Asagaya or Asakusa is the easiest to wear, and a Togo or Ueno charm is the cheapest. Before you go, read our {link('/culture/shrine-etiquette/','shrine etiquette guide','uomamori_to_etiquette')} and our {link('/culture/goshuin-guide/','goshuin guide','uomamori_to_goshuin')}, since the charm counter is usually next to the stamp counter.</p>
+    <p>If you want to try one, a bracelet from Asagaya or Asakusa is the easiest to wear, and a Togo or Ueno charm is the cheapest. Before you go, read our {link('/culture/shrine-etiquette/','shrine etiquette guide','uomamori_to_etiquette')} and our {link('/culture/goshuin-guide/','shrine stamp (goshuin) guide','uomamori_to_goshuin')}, since the charm counter is usually next to the stamp counter.</p>
 
     <div class="closing-block">
       <span class="torii">⛩️</span>
@@ -152,7 +152,7 @@ main=f'''<main>
       <div class="related-grid">
         <a class="related-card" href="/culture/omamori-guide/" onclick="trackEvent('click','internal','related_uomamori_to_guide')">
           <div class="related-card-label">SACRED JAPAN ／ GUIDE</div>
-          <div class="related-card-title">&#128220; The Complete Omamori Guide →</div>
+          <div class="related-card-title">&#128220; The Complete Lucky Charms (Omamori) Guide →</div>
           <div class="related-card-desc">The kanji, how to choose, carry and return a charm.</div>
         </a>
         <a class="related-card" href="/guides/tokyo-daijingu/" onclick="trackEvent('click','internal','related_uomamori_to_daijingu')">
@@ -162,7 +162,7 @@ main=f'''<main>
         </a>
         <a class="related-card" href="/culture/goshuin-guide/" onclick="trackEvent('click','internal','related_uomamori_to_goshuin')">
           <div class="related-card-label">SACRED JAPAN ／ GUIDE</div>
-          <div class="related-card-title">&#128209; Goshuin Guide →</div>
+          <div class="related-card-title">&#128209; Shrine Stamp (Goshuin) Guide →</div>
           <div class="related-card-desc">Collecting shrine and temple stamps.</div>
         </a>
       </div>
@@ -179,7 +179,7 @@ tail=tail.replace('<div class="hero-bg-kanji">茶道</div>','<div class="hero-bg
 tail=tail.replace('<h1>The Japanese <em>Tea Ceremony</em> Guide</h1>','<h1>Unique <em>Omamori</em> Guide</h1>')
 tail=tail.replace('<div class="hero-jp">茶道ガイド</div>','<div class="hero-jp">個性的なお守りガイド</div>')
 tail=tail.replace('What Happens, What to Do as a Guest, and Where to Try It','Wearable Bracelets, Cute Designs and Where to Get Them')
-tail=tail.replace('Tea Ceremony Guide','Unique Omamori Guide')
+tail=tail.replace('Tea Ceremony Guide','Unique Lucky Charms (Omamori) Guide')
 tail=tail.replace('guide_tea','guide_uomamori').replace('viator_guide_tea_sticky','viator_guide_uomamori_sticky').replace('japanese+tea+ceremony','Japan+shrine+tour')
 tail=re.sub(r'(<meta name="keywords" content=")[^"]*(")',r'\1omamori, unique omamori, omamori bracelet, wearable omamori, cute omamori, Tokyo shrine charms, Japanese lucky charms, omamori keychain, omamori price, where to get omamori\2',tail)
 exec(tail)

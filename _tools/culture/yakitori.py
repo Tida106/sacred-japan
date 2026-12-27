@@ -59,7 +59,7 @@ faq_html=''.join(f'''      <details class="faq-item">
 
 ''' for q,a in faqs)
 faq_ld=json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]},ensure_ascii=False,indent=2)
-TITLE="Yakitori Guide: Cuts, Salt vs Sauce and How to Order at an Izakaya"
+TITLE="Yakitori Guide: Cuts, Salt vs Sauce and How to Order at an Izakaya (Japanese Pub)"
 DESC="A licensed guide's English introduction to yakitori: the main cuts (negima, tsukune, sasami, seseri and more), salt versus sauce, ordering etiquette at an izakaya and what it costs, with photographs."
 URL=f"https://sacred-japan.net/culture/{S}/"
 OG="https://sacred-japan.net/images/og/og-culture-yakitori.jpg"
@@ -76,7 +76,7 @@ main=f'''<main>
       <li><a href="#what">What Yakitori Is</a></li>
       <li><a href="#cuts">The Cuts to Know</a></li>
       <li><a href="#shio-tare">Salt or Sauce</a></li>
-      <li><a href="#izakaya">At the Izakaya</a></li>
+      <li><a href="#izakaya">At the Izakaya (Japanese Pub)</a></li>
       <li><a href="#faq">Frequently Asked Questions</a></li>
       <li><a href="#final">Final Thoughts</a></li>
     </ol>
@@ -145,7 +145,7 @@ main=f'''<main>
     {f_pork}
     <p>Pork turns up too. Commons says buta-bara (pork belly) skewers are often served at yakitori shops in Kyushu, in prefectures such as Saga and Fukuoka, and the photo is from a charcoal yakitori shop in Kitakyushu. Here the thick pieces alternate with onion on a blue-and-white plate. I cannot tell from the picture whether it is salt or sauce.</p>
 
-    <h2 id="izakaya">At the Izakaya<span class="h2-jp">居酒屋で</span></h2>
+    <h2 id="izakaya">At the Izakaya (Japanese Pub)<span class="h2-jp">居酒屋で</span></h2>
     <p>Yakitori is served at everything from a smoky counter with a handful of seats to a large chain. Prices follow: {TC} lists chef's-choice courses from about 2,980 yen up to more than 13,000 yen, though the article does not date them, while the photo at the top shows single skewers at 176 to 198 yen in 2023.</p>
     {f_shop}
     <p>This is the street front of a chain branch in Osaka, with a bright sign, dark wooden doors and a bicycle at the door. I include it to show what many casual yakitori izakaya look like from the outside, and it is a 2016 photograph, so the signs may have changed.</p>

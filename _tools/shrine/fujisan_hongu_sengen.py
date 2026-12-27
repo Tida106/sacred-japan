@@ -92,10 +92,10 @@ main="""<main>
       <li><a href="#approach">Torii, Water and the Romon</a></li>
       <li><a href="#ema">Ema and the Haiden</a></li>
       <li><a href="#honden">The Two-Storey Honden</a></li>
-      <li><a href="#office">Reception Office and Omamori</a></li>
+      <li><a href="#office">Reception Office and Lucky Charms (Omamori)</a></li>
       <li><a href="#sakura">Sakura and Mt. Fuji</a></li>
       <li><a href="#wakutama">Wakutama Pond</a></li>
-      <li><a href="#nearby">Shiraito Falls and Yakisoba</a></li>
+      <li><a href="#nearby">Shiraito Falls and Fried Noodles (Yakisoba)</a></li>
       <li><a href="#visit">Visiting Fujisan Hongu Sengen Taisha</a></li>
       <li><a href="#faq">Frequently Asked Questions</a></li>
       <li><a href="#final">Before You Go</a></li>
@@ -133,11 +133,11 @@ main="""<main>
 """+fig('honden','The two-storey main hall roof with crossed chigi and rows of katsuogi on the ridge','The two-storey honden, with chigi and katsuogi on the upper roof')+"""
     <p>Walk round and the main hall rises behind the haiden. It has two storeys, one roof stacked above another, which is the shape architects call <em>sengen-zukuri</em> and which you see at Sengen shrines. Crossed chigi and rows of katsuogi decorate the ridge. The main hall is nationally designated; GLTJP calls it an Important Cultural Property, and SoraNews24 notes the two-storey form as a trait of Sengen shrines. If you want to read roofs like this, our """+a('/culture/shrine-architecture/','guide to shrine architecture','architecture')+""" explains chigi and katsuogi.</p>
 
-    <h2 id="office">Reception Office and Omamori<span class="h2-jp">授与所とお守り</span></h2>
+    <h2 id="office">Reception Office and Lucky Charms (Omamori)<span class="h2-jp">授与所とお守り</span></h2>
 """+fig('uketsukesho','The reception office with a purple curtain bearing a white crest and signboards at the windows','The reception office, with a purple curtain bearing the shrine crest in white')+"""
     <p>The reception office is where you ask for amulets and the goshuin. A purple curtain with a white crest hangs over the counter, and signboards at the windows tell you what is offered. Hours are not posted in the photo, so check the official site.</p>
 """+fig('omamori','Two omamori, one with cherry blossoms and Fuji summit characters, the other red with Mt. Fuji','Two omamori: one with cherry blossoms, one in red with Mt. Fuji (photographed in 2008, so current designs may differ)')+"""
-    <p>Two amulets show how the shrine uses its mountain. One carries a cherry-blossom pattern, and the other is red with Fuji on it. They were photographed in 2008, so the current designs may be different. See our """+a('/culture/omamori-guide/','omamori guide','omamori')+""" for what each type is for.</p>
+    <p>Two amulets show how the shrine uses its mountain. One carries a cherry-blossom pattern, and the other is red with Fuji on it. They were photographed in 2008, so the current designs may be different. See our """+a('/culture/omamori-guide/','lucky charms (omamori) guide','omamori')+""" for what each type is for.</p>
 
     <h2 id="sakura">Sakura and Mt. Fuji<span class="h2-jp">桜</span></h2>
 """+fig('shingen','A weeping cherry in full bloom before a vermilion hall, a miko, an ema rack and a sign for the pond','The weeping cherry known as Shingen-zakura in full bloom, with a miko and an ema rack beside it')+"""
@@ -149,7 +149,7 @@ main="""<main>
 """+fig('wakutama','Wakutama Pond with clear water, vermilion bridges, a torii and autumn trees','Wakutama Pond in autumn, with vermilion bridges and a torii')+"""
     <p>Wakutama Pond is the heart of the place. Spring water from Mt. Fuji wells up here, and pilgrims once purified themselves in it before climbing (Yamanashi tourism). The water is so clear that the bottom shows, and red bridges and a torii sit on the bank against autumn trees. It is protected as a Special Natural Monument. The city says the water was believed to calm the mountain, which links the whole shrine back to its origin.</p>
 
-    <h2 id="nearby">Shiraito Falls and Yakisoba<span class="h2-jp">白糸の滝と富士宮やきそば</span></h2>
+    <h2 id="nearby">Shiraito Falls and Fried Noodles (Yakisoba)<span class="h2-jp">白糸の滝と富士宮やきそば</span></h2>
     <p>Fujinomiya is more than the shrine. Shiraito Falls is another water feature of Mt. Fuji, and it is on a different outing from the shrine; plan it as a separate stop by bus or car. It is also part of the World Heritage listing.</p>
 """+fig('shiraito-green','Shiraito Falls in summer, many thin streams falling into a turquoise pool','Shiraito Falls in summer, with many thin streams and a turquoise pool')+"""
     <p>In summer the falls are many thin white threads rather than a single drop, falling into a turquoise pool among green trees. It is cooler and calmer than the shrine on a hot day.</p>
