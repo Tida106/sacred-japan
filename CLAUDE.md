@@ -730,3 +730,4 @@
 - 2026-12-27 ホーム Visitor Etiquette（#etq-sec、スマホ専用 <style id="etq-mobile">）：6カードを番号つき1行リスト（日本語サブ非表示）に圧縮、約1,670→1,320px。PCは変更なし。カード文言のローマ字も英語化（Hand Washing (Temizuya)／03 — Stamps／06 — Charms／Lucky charms (omamori) and fortune slips (omikuji)）。次：Kamidana→Sacred Essentials→Sacred Offerings
 - 2026-12-27 ホーム神棚（#kamidana-sec、スマホ専用 <style id="kamidana-mobile">）：写真を上の細い帯（高さ130px）にして文字を圧縮、約1,410→1,180px。PCは変更なし。次：Sacred Essentials→Sacred Offerings（Notable・Emergency含む）
 - 2026-12-27 ホーム Sacred Essentials（#ess-sec、スマホ専用 <style id="ess-mobile">）：7商品を2列の小カード（写真84px・説明非表示・Amazonボタン）に圧縮、約3,510→1,170px。商品名を「Lucky Charms (Omamori) & Prayer Beads」に。PCは変更なし。次：Sacred Offerings（#off-sec、Notable・Emergency含む）
+- 2026-12-27 ホーム Sacred Offerings（#off-sec直下の6カード、スマホ専用 <style id="off-mobile">）：左に84px正方形写真＋右にタイトルと説明（4行まで省略）の1行リストに圧縮、約3,960→1,280px。PCは変更なし。残り：Notable Offerings（#not-sec 約3,640px）、Emergency Guide（#emergency-sec 約4,240px）
