@@ -728,3 +728,4 @@
 - 2026-12-27 本文のローマ字：_tools/romaji_body.py（冪等）。各ページの最初の1か所だけ「romaji (English)」の形で注釈（例：ema (wooden wish plaques)、shimenawa (sacred rope)、izakaya (Japanese pub)）。すでに括弧説明があるページ・語、リンク内・見出し内・複合語（ema plaques等）は対象外。31ページに適用。omamori／goshuinは本文で説明済みのため対象外。記事ビルダーで再生成したら再実行（既存の注釈は二重にならない）
 - 2026-12-27 ホーム Travel Planning（#plan-sec、スマホ専用 <style id="plan-mobile">）：モデルコース3枚を圧縮（写真3枚の小さい1行・日程は小さい文字で全部残す・ボタン小型）。約4,850→2,410px。PCは変更なし。残り（順番）：Visitor Etiquette→Kamidana→Sacred Essentials→Sacred Offerings（Notable・Emergency含む）
 - 2026-12-27 ホーム Visitor Etiquette（#etq-sec、スマホ専用 <style id="etq-mobile">）：6カードを番号つき1行リスト（日本語サブ非表示）に圧縮、約1,670→1,320px。PCは変更なし。カード文言のローマ字も英語化（Hand Washing (Temizuya)／03 — Stamps／06 — Charms／Lucky charms (omamori) and fortune slips (omikuji)）。次：Kamidana→Sacred Essentials→Sacred Offerings
+- 2026-12-27 ホーム神棚（#kamidana-sec、スマホ専用 <style id="kamidana-mobile">）：写真を上の細い帯（高さ130px）にして文字を圧縮、約1,410→1,180px。PCは変更なし。次：Sacred Essentials→Sacred Offerings（Notable・Emergency含む）
