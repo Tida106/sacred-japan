@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://sacred-japan.net/anime/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -635,6 +635,12 @@
   <url>
     <loc>https://sacred-japan.net/anime/suzume/</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+<url>
+    <loc>https://sacred-japan.net/anime/shingeki-hita/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
