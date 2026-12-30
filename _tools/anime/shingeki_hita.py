@@ -72,7 +72,7 @@ def card(href,label,title,desc):
 
 import os as _os
 _UP='/mnt/user-data/uploads/'
-_SRC={'hita-station-2016':'7b36e83b-image.jpg','nordlingen-aerial-2012':'aad8f927-image.jpg','nordlingen-daniel-view-2025':'66f9baa5-image.jpg','nordlingen-aerial-2016':'8992d2c6-image.jpg'}
+_SRC={'hita-station-2016':'7b36e83b-image.jpg','nordlingen-aerial-2012':'aad8f927-image.jpg','nordlingen-daniel-view-2025':'66f9baa5-image.jpg','nordlingen-aerial-2016':'8992d2c6-image.jpg','oyama-dam':'a2620ed0-image.jpg'}
 _os.makedirs(R+f'/anime/{SLUG}/images',exist_ok=True)
 for _n,_f in _SRC.items():
     _d=R+f'/anime/{SLUG}/images/{_n}'
@@ -94,6 +94,9 @@ FIG={
  'd':('nordlingen-daniel-view-2025','A view from a church tower over the red roofs of Nordlingen, with a street curving through the foreground, a long town wall and a gate tower in the middle distance and green countryside beyond',
    'Photo: Jakub Hałun, '+_lic('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+', 1 May 2025, via '+_lic('https://commons.wikimedia.org/wiki/File:View_from_the_Daniel_tower_of_St._George%27s_Church_in_N%C3%B6rdlingen,_20250501_1242_8359.jpg','Wikimedia Commons')+' (resized)',
    'The view from the Daniel tower of St. George&rsquo;s Church, as titled on Commons, on 1 May 2025. Red roofs fill the foreground, and in the distance a long stretch of town wall curves round the edge of the old town (my reading, with what looks like a gate tower in it). The tower is open to visitors, and this is the viewpoint most guides mention.',760),
+ 'e':('oyama-dam','A tall grey concrete dam wall under an overcast sky, with a narrow chute of white water pouring down the centre into a stone-lined channel, and stepped lawns and young trees on the slope at left',
+   'Photo: &#27827;&#24029;&#19968;&#31561;&#20853; (Kasen Ittohei), '+_lic('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')+', uploaded 2 June 2015, via Wikimedia Commons (resized)',
+   'Oyama Dam seen from below, titled &ldquo;Oyama Dam&rdquo; in the upload. The whole wall is a huge sheet of concrete, with a narrow stream of white water running down its centre into a stone-lined channel, and young trees and lawn steps on the slope beside it. This is the scale the child statues are placed against. No statues are visible in this photo, and the date shown is the Commons upload date, so the park may look different now.',900),
 }
 def fig(k,hero=False):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -140,6 +143,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="dam">Oyama Dam: The Child Trio</h2>
     <p>The best-known spot is at the foot of Oyama Dam. Three bronze statues of the young Eren, Mikasa and Armin stand looking up at the dam wall, recreating the moment in the first chapter when they see the Colossal Titan. They were unveiled in 2020, and Isayama himself attended the ceremony. An augmented-reality app lets you see the Colossal Titan behind the dam through your phone.</p>
+    {fig('e')}
     <p>Sources disagree on the dam&rsquo;s height: the Japan National Tourism Organization and a travel site say 94 m, Anime News Network says 72 m. In either case it is a very large wall, and standing under it is the point. Anime News Network also says that Isayama played by the water near the dam almost every day as a child.</p>
     <p><strong>Getting there.</strong> The official page gives two routes. By bus, take the Hita Bus Tsuetate line from the Hita Bus Terminal to the Nakagawara stop (about 30 minutes, 460 yen one way), then walk about 20 minutes. By taxi, it takes 20 to 30 minutes and costs roughly 3,000 to 4,500 yen. The page warns that the last bus from Nakagawara has no later return, so confirm the timetable. A rental e-bike from the Oku-Hita information centre is another option.</p>
 
