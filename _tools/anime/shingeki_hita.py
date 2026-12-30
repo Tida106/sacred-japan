@@ -14,6 +14,7 @@ FAQ=[
 ("Is the Attack on Titan in HITA Museum free?","Yes, according to Anime News Network and Japanese travel sites. Hours and closing days vary, so check before you go."),
 ("How do I get from Hita Station to Oyama Dam?","The official site gives a Hita Bus Tsuetate-line bus to the Nakagawara stop (about 30 minutes, 460 yen) and then about 20 minutes on foot, or a taxi of 20 to 30 minutes at roughly 3,000 to 4,500 yen. Buses are infrequent, so check the return time before you leave."),
 ("Can I visit Hita without a car?","Yes, but plan it. You can use the bus, taxi or a rental bicycle from the tourist information centre. Hita Station has the Levi statue, and the rest is 20 to 30 minutes away."),
+("Is Nördlingen in Germany really the model for the Wall?","It is a popular fan theory, and German tourism sites repeat it. But a German outlet notes that the author has not confirmed it, so treat it as a look-alike, not an official set."),
 ("Does this guide contain spoilers?","No. It names places and statues and says nothing about the plot."),
 ]
 # head
@@ -68,8 +69,43 @@ def card(href,label,title,desc):
         </a>
 '''
 
+
+import os as _os
+_UP='/mnt/user-data/uploads/'
+_SRC={'hita-station-2016':'7b36e83b-image.jpg','nordlingen-aerial-2012':'aad8f927-image.jpg','nordlingen-daniel-view-2025':'66f9baa5-image.jpg','nordlingen-aerial-2016':'8992d2c6-image.jpg'}
+_os.makedirs(R+f'/anime/{SLUG}/images',exist_ok=True)
+for _n,_f in _SRC.items():
+    _d=R+f'/anime/{SLUG}/images/{_n}'
+    if not _os.path.exists(_d+'.jpg') and _os.path.exists(_UP+_f):
+        _im=Image.open(_UP+_f).convert('RGB')
+        if _im.width>1200: _im=_im.resize((1200,round(_im.height*1200/_im.width)),Image.LANCZOS)
+        _im.save(_d+'.jpg',quality=84); _im.save(_d+'.webp',quality=80)
+def _lic(u,t): return f'<a class="inline-link" href="{u}" target="_blank" rel="noopener">{t}</a>'
+FIG={
+ 'a':('hita-station-2016','The two-storey dark grey building of JR Hita Station under a clear blue sky, with large white letters HITA on a wavy white base in front of the entrance, banners on poles at left and a taxi at right',
+   'Photo: Soramimi, '+_lic('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')+', 31 December 2016, via '+_lic('https://commons.wikimedia.org/wiki/File:Hita_Station_20161231.jpg','Wikimedia Commons')+' (resized)',
+   'JR Hita Station on 31 December 2016, titled &ldquo;Hita station building&rdquo; on Commons. It is a dark, low building with timber slats, and white letters spelling HITA stand in front of the entrance. The banners at left appear to celebrate a local festival (my reading; I cannot read all the text). This is from before the Levi statue was installed in 2021, and I cannot tell which side of the station it shows.',760),
+ 'b':('nordlingen-aerial-2016','An aerial view of the circular old town of Nordlingen, a dense mass of red roofs inside a ring of wall and trees, with a tall church tower near the centre and green and golden fields around it',
+   'Photo: Wolkenkratzer, '+_lic('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')+', 10 July 2016, via Wikimedia Commons (resized)',
+   'Nördlingen from the air in July 2016, titled &ldquo;Nördlingen, aerial photo (2016)&rdquo; on Commons. The old town is almost a perfect circle of red roofs, with the tall tower of the church in the middle and the wall and trees forming the ring. This is the view that fans compare with the walled city in the story.',760),
+ 'c':('nordlingen-aerial-2012','A vertical aerial photograph of Nordlingen showing a round old town packed with red roofs, ringed by green, with fields on the left and a railway line along the right edge',
+   'Photo: Bayerische Vermessungsverwaltung (Bavarian Surveying Administration), '+_lic('https://creativecommons.org/licenses/by-sa/3.0/','CC BY-SA 3.0')+', 2012, via '+_lic('https://commons.wikimedia.org/wiki/File:N%C3%B6rdlingen_Altstadt_Aerial.jpg','Wikimedia Commons')+' (original size)',
+   'A straight-down aerial image of the old town from 2012, supplied by the Bavarian surveying office (www.geodaten.bayern.de). Seen from directly above, the circle is even clearer. The railway line at the right edge runs just outside the old town. The file is small, so I show it at its original size.',837),
+ 'd':('nordlingen-daniel-view-2025','A view from a church tower over the red roofs of Nordlingen, with a street curving through the foreground, a long town wall and a gate tower in the middle distance and green countryside beyond',
+   'Photo: Jakub Hałun, '+_lic('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')+', 1 May 2025, via '+_lic('https://commons.wikimedia.org/wiki/File:View_from_the_Daniel_tower_of_St._George%27s_Church_in_N%C3%B6rdlingen,_20250501_1242_8359.jpg','Wikimedia Commons')+' (resized)',
+   'The view from the Daniel tower of St. George&rsquo;s Church, as titled on Commons, on 1 May 2025. Red roofs fill the foreground, and in the distance a long stretch of town wall curves round the edge of the old town (my reading, with what looks like a gate tower in it). The tower is open to visitors, and this is the viewpoint most guides mention.',760),
+}
+def fig(k,hero=False):
+    n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
+    return f'''<figure style="margin:28px auto;max-width:{mw}px;">
+  <picture><source srcset="/anime/{SLUG}/images/{n}.webp" type="image/webp"><img src="{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" style="width:100%;height:auto;border-radius:6px;display:block;"></picture>
+  <figcaption style="font-size:14px;color:var(--enshu);margin-top:8px;">{credit}</figcaption>
+  <p style="margin-top:10px;">{note}</p>
+</figure>
+'''
+
 def ext(u,t): return f'<a class="inline-link" href="{u}" target="_blank" rel="noopener">{t}</a>'
-toc=[('opening','Introduction'),('why','Why Hita?'),('station','Hita Station and the Levi Statue'),('dam','Oyama Dam: The Child Trio'),('museum','The Free Museum'),('more','Other Spots in Oyama'),('plan','A Practical Day Plan'),('eat','What to Eat'),('respect','Visiting Well'),('faq','FAQ')]
+toc=[('opening','Introduction'),('why','Why Hita?'),('station','Hita Station and the Levi Statue'),('dam','Oyama Dam: The Child Trio'),('museum','The Free Museum'),('more','Other Spots in Oyama'),('plan','A Practical Day Plan'),('eat','What to Eat'),('nordlingen','Beyond Japan: Nördlingen, Germany'),('respect','Visiting Well'),('faq','FAQ')]
 OFF=ext('https://shingeki-hita.com/','the official project site')
 main=f'''<!-- ── MAIN ── -->
 <main>
@@ -99,6 +135,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="station">Hita Station and the Levi Statue</h2>
     <p>The trail starts at JR Hita Station. In the South Plaza, at Motomachi 11-1, a life-size bronze of Captain Levi stands in front of the station. It was unveiled in March 2021 and paid for by fans through crowdfunding. Anime News Network gives its size as 1.52 m and 200 kg, which suits a character known for being short. It is the easiest stop on the whole trail and the busiest with fans.</p>
+{fig('a')}
     <p>The official site says the Attack on Titan Cafe has moved. It is now at Chuo 1-1-16, on the ground floor, near the Chuo-dori bus stop, so older articles that mention the Patria Hita building are out of date. The tourist information centre at the station rents bicycles, and the official pages give prices from 700 yen for three hours.</p>
 
     <h2 id="dam">Oyama Dam: The Child Trio</h2>
@@ -126,6 +163,14 @@ main=f'''<!-- ── MAIN ── -->
     <h2 id="eat">What to Eat</h2>
     <p>A TV Tokyo programme from March 2025 featured two themed dishes: a udon shop&rsquo;s cheese-and-butter dish with three cheese &ldquo;titans&rdquo;, and a pasta shop near the station with a pizza-dough &ldquo;wall&rdquo;. Menus change, so treat these as ideas. The cafe also sells gelato, and Hita is known for its yakisoba.</p>
 
+    <h2 id="nordlingen">Beyond Japan: Nördlingen, Germany</h2>
+    <p>Fans also point to a town in Bavaria. Nördlingen&rsquo;s old town is a ring of red roofs closed in by a complete medieval wall, and it looks remarkably like the walled city of the story. Please treat it as a fan pilgrimage rather than an official one. A German outlet notes that Isayama has never confirmed it, and a Japanese travel magazine says the model has not been officially announced. The Bavarian tourist board&rsquo;s site, on the other hand, says he used the town as a model for Shiganshina. I treat it as a look-alike you can visit, not an official set.</p>
+{fig('b')}{fig('c')}
+    <p>Nördlingen lies inside the Ries crater, which formed about 15 million years ago, according to a Japanese travel site and a travel magazine. The same magazine says it is one of only three places in Germany with intact town walls, though I found that in one source only. A German games site says the whole circuit can be walked along the wall&rsquo;s walkway.</p>
+    <p>The town&rsquo;s tourism head told a German streaming site that anime fans visit the same places as everyone else: the wall, the Daniel tower of St. George&rsquo;s Church and the half-timbered houses. He thinks these were probably the models for the author, which is his guess and not a confirmed fact. He also said that the tower keeper&rsquo;s room has a special guestbook where Attack on Titan fans leave small drawings and messages.</p>
+{fig('d')}
+    <p><strong>Getting there.</strong> I have not checked train times or ticket prices for this trip, so use a German rail timetable and the town&rsquo;s tourist office. It is a side trip for a Europe holiday, not part of the Hita day plan.</p>
+
     <h2 id="respect">Visiting Well</h2>
     <ul>
       <li>Oyama is a residential area. Keep voices low and do not block roads or driveways.</li>
@@ -146,7 +191,7 @@ main=f'''<!-- ── MAIN ── -->
       <div class="faq-answer">{esc(a)}</div>
     </details>
 """ for q,a in FAQ)}    </div>
-    <p style="font-size:15px;">Sources checked on 30 December 2026: {ext('https://shingeki-hita.com/','Attack on Titan in HITA (official)')}, {ext('https://www.japan.travel/en/japans-local-treasures/attack-on-titan-sites-in-hita-city-ita/','Japan National Tourism Organization')}, {ext('https://cdn02.animenewsnetwork.com/feature/2023-04-14/the-real-wall-maria-surveying-hajime-isayama-hometown-for-the-attack-on-hita-tourism-project/.196671','Anime News Network (2023)')}, {ext('https://www.qsr.mlit.go.jp/suishin/story2019/english/07_4.html','Kyushu Regional Development Bureau')}, {ext('https://ontrip.jal.co.jp/kyushu/17621644','JAL')}, {ext('https://www.arukikata.co.jp/tokuhain/259788/','Arukikata (2024)')}, {ext('https://www.tv-tokyo.co.jp/adomachi/backnumber/20250308/145768.html','TV Tokyo')}.</p>
+    <p style="font-size:15px;">Sources checked on 30 December 2026: {ext('https://shingeki-hita.com/','Attack on Titan in HITA (official)')}, {ext('https://www.japan.travel/en/japans-local-treasures/attack-on-titan-sites-in-hita-city-ita/','Japan National Tourism Organization')}, {ext('https://cdn02.animenewsnetwork.com/feature/2023-04-14/the-real-wall-maria-surveying-hajime-isayama-hometown-for-the-attack-on-hita-tourism-project/.196671','Anime News Network (2023)')}, {ext('https://www.qsr.mlit.go.jp/suishin/story2019/english/07_4.html','Kyushu Regional Development Bureau')}, {ext('https://ontrip.jal.co.jp/kyushu/17621644','JAL')}, {ext('https://www.arukikata.co.jp/tokuhain/259788/','Arukikata (2024)')}, {ext('https://www.tv-tokyo.co.jp/adomachi/backnumber/20250308/145768.html','TV Tokyo')}; for Nördlingen: {ext('https://www.joyn.de/bts/serien/attack-on-titan/kulisse-in-deutschland-wie-fans-noerdlingen-entdecken-koennen-4101','Joyn')}, {ext('https://bavaria.travel/stories/noerdlingen/','Bavaria Tourism')}, {ext('https://www.gamepro.de/artikel/attack-on-titan-inspiration-deutsche-stadt,3428389.html','GamePro')}, {ext('https://skyticket.jp/guide/467627/','skyticket')}, {ext('https://www.outlooktraveller.com/experiences/heritage/this-german-village-is-the-inspiration-behind-a-top-rated-anime','Outlook Traveller')}, {ext('https://jw-webmagazine.com/?p=248794','JW Web Magazine')}.</p>
     <div class="closing-block">
       <span class="torii">⛩️</span>
       <p>A pilgrimage to a hometown is quieter than one to a battlefield, and I think it is the better trip.</p>
