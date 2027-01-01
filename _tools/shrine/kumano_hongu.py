@@ -87,6 +87,7 @@ main='''<main>
       <li><a href="#steps">The 158 Steps</a></li>
       <li><a href="#grounds">Inside the Grounds</a></li>
       <li><a href="#crow">The Crow That Guides</a></li>
+      <li><a href="#wa-no-mamori">A Charm Designed by Hirohiko Araki</a></li>
       <li><a href="#torii">The Giant Torii</a></li>
       <li><a href="#visit">Visiting Kumano Hongu Taisha</a></li>
       <li><a href="#faq">Frequently Asked Questions</a></li>
@@ -139,6 +140,10 @@ main='''<main>
     <p>There is also a black Yatagarasu post box on the grounds. NAVITIME says the shrine office sells votive plaques that can be mailed as postcards and will give commemorative stamps to travelers. I suggest buying a plaque and sending one to yourself as a souvenir.</p>
 '''+fig('daikoku','A rounded stone resting among white pebbles','The Daikoku-seki stone, among white pebbles')+'''
     <p>Nearby, a rounded stone sits among white pebbles; the original caption names it Daikoku-seki. I have not been able to verify its significance, so I will only say that it is the sort of quiet detail that rewards a slow look.</p>
+
+    <h2 id="wa-no-mamori">A Charm Designed by Hirohiko Araki<span class="h2-jp">和の守</span></h2>
+    <p>The shrine office sells a protective charm called <em>Wa no Mamori</em> (和の守), made to celebrate the Kumano Kodo and the Santiago de Compostela pilgrimage route in Spain. It was designed by the manga artist Hirohiko Araki, creator of <em>JoJo&rsquo;s Bizarre Adventure</em>. One side shows the Kumano Kodo with a Yatagarasu on a green background, and the other shows a lavender plant and a scallop shell for the Santiago route.</p>
+    <p>According to the shrine&rsquo;s own page, the offering is 2,000 yen, the charm is available at the amulet office at any time, and mail-order is accepted by phone through the shrine office (0735-42-0009). The page mentions no online ordering, end date or stock limit, but I would check by phone before planning a trip around it. The page is in Japanese only: <a class="inline-link" href="https://www.hongutaisha.jp/wanomamori/" target="_blank" rel="noopener" onclick="trackEvent('click','external','guide_kumano_hongu_to_wa_no_mamori')">Wa no Mamori on the Kumano Hongu Taisha site</a>.</p>
 
     <h2 id="torii">The Giant Torii<span class="h2-jp">大斎原の大鳥居</span></h2>
     <p>The giant torii at Oyunohara is 33.9 m tall and 42 m wide and was erected in 2000 (Lonely Planet, Wikipedia). It weighs about 172 tons (JAL travel) and is Japan&rsquo;s largest. Wikipedia and japan.travel say it marks the division between the secular and the spiritual world. I recommend walking down to it after the shrine, not before: you will understand why the shrine used to be there.</p>
