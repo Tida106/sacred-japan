@@ -61,6 +61,23 @@ hero='''<!-- ── HERO ── -->
 </div>
 '''
 def ext(u,t,ev): return f'<a class="inline-link" href="{u}" target="_blank" rel="noopener" onclick="trackEvent(\'click\',\'external\',\'{ev}\')">{t}</a>'
+FIG={
+ 'station':('ushiku-station-east','The east entrance of a railway station under a grey sky, with an arched white entrance and a green JR station sign, a large cream fabric canopy on dark poles, a red-brick paved square with a curved brick bench and lawn, and a tall building at the left with teal lettering',
+   'Photo: &#12375;&#12435;&#12386;, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 13 July 2020, via Wikimedia Commons (resized)',
+   'The east exit of Ushiku Station, as the Japanese Commons description puts it, photographed in July 2020. The sign above the arch reads Ushiku Station, East Entrance. The square in front has a canopy and a curved brick bench. The photo is from 2020, so shops and signs nearby may have changed.',760),
+ 'chateau':('ushiku-chateau-2010','A two-storey red-brick building with white trim, pale green roofs and a cream clock tower, with a white arched entrance reading Chateau D. Kamiya, a paved path leading to it between neat clipped shrubs, and a deep blue sky',
+   'Photo: Wiiii, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 2010, via Wikimedia Commons (resized)',
+   'The Kamiya Chateau in Ushiku, as the Commons description puts it, in 2010. The arch over the entrance carries the name of the founder, Denbei Kamiya, and the clock tower rises at the right. This is the front of the building, not the fountain area mentioned above, and the photo is from 2010, so the garden may look different now.',760),
+}
+def fig(k):
+    n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
+    return f"""<figure style="margin:28px auto;max-width:{mw}px;">
+  <picture><source srcset="/anime/{SLUG}/images/{n}.webp" type="image/webp"><img src="{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" style="width:100%;height:auto;border-radius:6px;display:block;"></picture>
+  <figcaption style="font-size:14px;color:var(--enshu);margin-top:8px;">{credit}</figcaption>
+  <p style="margin-top:10px;">{note}</p>
+</figure>
+"""
+
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
           <div class="related-card-label">{label}</div>
@@ -93,9 +110,11 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="station">Ushiku Station</h2>
     <p>The prefecture&rsquo;s tour starts here. In the episode, the Liella! members begin their trip at Ushiku Station, and Natsumi and Tomari use it on their daily commute. The station is on the JR Joban Line, and the prefecture gives a train time of about an hour from Tokyo Station. I have not checked current timetables.</p>
+{fig('station')}
 
     <h2 id="chateau">Ushiku Chateau</h2>
     <p>Ushiku Chateau is where Tomari is called out and Natsumi declares her resolve, and where the four second-year members sing at the fountain. It was built as Japan&rsquo;s first full-scale winery, founded in 1903 by Denbei Kamiya, and has been a Japan Heritage site since 2020. The prefecture adds that the gift shop holds signatures from the two voice actresses. A visitor centre inside the site has an augmented-reality poster set up with the series, and the city says it opened in September 2025. Hours and prices change, so check the Chateau&rsquo;s own pages.</p>
+{fig('chateau')}
 
     <h2 id="coffee">Nanbu Coffee</h2>
     <p>The lunch stop. The prefecture describes a hamburger lunch plate and a purple sweet-potato smoothie with a coaster, and a collaboration coffee blend that the city sold at a June 2025 event. It also says fans write messages in a notebook kept in the shop. A small shop like this is a good place to practise the etiquette below: order something, and keep the visit short at busy times.</p>
