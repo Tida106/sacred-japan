@@ -100,6 +100,7 @@ main=f'''<!-- ── MAIN ── -->
       <li><a href="#hakodate">Hakodate and Goryokaku</a></li>
       <li><a href="#ainu">Meeting the Real Ainu Culture</a></li>
       <li><a href="#local">Plan Your Trip</a></li>
+      <li><a href="#official-links">Official Links</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ol>
   </aside>
@@ -149,6 +150,14 @@ main=f'''<!-- ── MAIN ── -->
       <a href="https://expedia.com/affiliate?siteid=1&amp;landingPage=https%3A%2F%2Fwww.expedia.com%2FHotel-Search%3Fdestination%3DSapporo%252C%2BHokkaido%252C%2BJapan&amp;camref=1101l5JmFa&amp;creativeref=1011l87782&amp;adref=PZf6lQ77e8" target="_blank" rel="noopener sponsored" onclick="trackEvent('click','affiliate','expedia_anime_goldenkamuy_local')" style="display:inline-block;padding:10px 18px;border-radius:6px;color:#fff;font-weight:600;text-decoration:none;margin:6px 8px 0 0;background:#ff6b6b;">Find Stays in Sapporo →</a>
       <a href="https://www.viator.com/search/Otaru?pid=P00298374&amp;mcid=42383&amp;medium=link&amp;campaign=sacred-japan" target="_blank" rel="noopener sponsored" onclick="trackEvent('click','affiliate','viator_anime_goldenkamuy_local')" style="display:inline-block;padding:10px 18px;border-radius:6px;color:#fff;font-weight:600;text-decoration:none;margin:6px 8px 0 0;background:#c0392b;">Book a Tour from Otaru →</a>
     </div>
+
+        <h2 id="official-links">Official Links</h2>
+    <p>These are the official or public-body pages I checked on 1 January 2027. Most are in Japanese, and hours, prices and campaigns change, so use them to confirm details before you travel.</p>
+    <ul>
+      <li><a class="inline-link" style="color:var(--beni);" href="https://ainu-upopoy.go.jp/" target="_blank" rel="noopener" onclick="trackEvent('click','external','anime_gk_to_upopoy_official')">Upopoy, official site</a> (Japanese, with English). The page I checked showed an adult ticket of &yen;1,200, summer hours of 9:00 to 18:00 and winter hours of 9:00 to 17:00, and a calendar of closed days; it was closed on 31 December 2026.</li>
+      <li><a class="inline-link" style="color:var(--beni);" href="https://www.kangoku.jp/" target="_blank" rel="noopener" onclick="trackEvent('click','external','anime_gk_to_kangoku_official')">Abashiri Prison Museum, official site</a> (Japanese). It listed 9:00 to 17:00 with last admission at 16:00, and &yen;1,500 for adults, &yen;1,000 for high-school students and &yen;750 for younger students. It does not mention the manga.</li>
+      <li>Upopoy&rsquo;s operator, the Foundation for Ainu Culture, ran a &ldquo;Golden Kamuy and Hokkaido&rdquo; collaboration campaign with a stamp rally from 2 September 2025 to 27 February 2026, and described it as a repeat of the previous year&rsquo;s campaign, in a <a class="inline-link" style="color:var(--beni);" href="https://san-tatsu.jp/pressrelease/451857/" target="_blank" rel="noopener" onclick="trackEvent('click','external','anime_gk_to_foundation_pr')">press release</a> (Japanese). That run has ended; check Upopoy&rsquo;s site for any new edition.</li>
+    </ul>
 
     <h2 id="faq">Frequently Asked Questions</h2>
     <div class="faq-stack">
