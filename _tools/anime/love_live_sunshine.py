@@ -61,6 +61,23 @@ hero='''<!-- ── HERO ── -->
 </div>
 '''
 def ext(u,t,ev): return f'<a class="inline-link" href="{u}" target="_blank" rel="noopener" onclick="trackEvent(\'click\',\'external\',\'{ev}\')">{t}</a>'
+FIG={
+ 'hotel':('awashima-hotel-aerial','An aerial view of a steep green island with a pink-and-white hotel with pale green roofs on a lawn-covered point, a small red-and-white lighthouse at the tip, and calm blue water with a few boats around it',
+   'Photo: Awashima Hotel (uploaded by the rights holder), <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, uploaded 30 October 2024, via Wikimedia Commons (resized)',
+   'Awashima seen from the air, with the hotel on its point. The Commons file was uploaded by the hotel itself, and the page does not give the shooting date. Walker Plus names this hotel as the model for the fictional Hotel Ohara.',760),
+ 'island':('awashima-island','A rounded green island rising from calm water with a few patches of red and yellow autumn leaves, rock outcrops at the right end, and low mountains and buildings on the far shore',
+   'Photo: Batholith, public domain (released by the author), 18 May 2010, via Wikimedia Commons (resized)',
+   'Awashima Island seen from the south-east, as the Commons description puts it, in May 2010. The island is a hill of forest rising straight from the bay, and the hotel and marine park sit on its shore. The autumn-coloured patches are as the file shows them, so colours vary by season.',760),
+}
+def fig(k):
+    n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
+    return f'''<figure style="margin:28px auto;max-width:{mw}px;">
+  <picture><source srcset="/anime/{SLUG}/images/{n}.webp" type="image/webp"><img src="{src}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" style="width:100%;height:auto;border-radius:6px;display:block;"></picture>
+  <figcaption style="font-size:14px;color:var(--enshu);margin-top:8px;">{credit}</figcaption>
+  <p style="margin-top:10px;">{note}</p>
+</figure>
+'''
+
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
           <div class="related-card-label">{label}</div>
@@ -93,6 +110,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="uchiura">Uchiura and Awashima</h2>
     <p>Uchiura is the quiet fishing district that the series uses as its heart. The Anime Tourism 88 page names two places here: Awashima Hotel, described as the inspiration for a character&rsquo;s home, and the Frog Museum at Awashima Marine Park, the inspiration for another. Awashima is an island park in the bay, and from its shore you look back over the water to the mainland. I have not checked current hours or the ferry, so confirm both before you go.</p>
+{fig('hotel')}{fig('island')}
     <p>One 2016 blog says the inn used for the heroine&rsquo;s family home is Yasuda-ya, a traditional ryokan that also has a link to the writer Osamu Dazai. That is one blogger&rsquo;s account, so treat it as the fan view rather than an official statement, and check whether the inn takes day visitors before you turn up.</p>
     <p>The Sannoura information centre is the fan hub. A local newspaper&rsquo;s writer describes it as selling stamp books and series goods, with a display of the local stamp badges that have been made, and a parking area where a food truck sometimes stands. It is also a stop in the prefecture&rsquo;s stamp rally, open 9:00 to 17:00 and closed from 29 December to 3 January, according to the event page.</p>
 
