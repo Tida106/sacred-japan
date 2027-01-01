@@ -68,6 +68,12 @@ FIG={
  'chateau':('ushiku-chateau-2010','A two-storey red-brick building with white trim, pale green roofs and a cream clock tower, with a white arched entrance reading Chateau D. Kamiya, a paved path leading to it between neat clipped shrubs, and a deep blue sky',
    'Photo: Wiiii, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 2010, via Wikimedia Commons (resized)',
    'The Kamiya Chateau in Ushiku, as the Commons description puts it, in 2010. The arch over the entrance carries the name of the founder, Denbei Kamiya, and the clock tower rises at the right. This is the front of the building, not the fountain area mentioned above, and the photo is from 2010, so the garden may look different now.',760),
+ 'buddha1':('ushiku-buddha-front','A huge standing bronze Buddha seen from low in front against a pale cloudy sky, with one hand raised palm out and the other lowered with the palm open, standing on a large lotus-petal base above a pale stone building and trees',
+   'Photo: Raweena Perera (name taken from the file name), via <a class="inline-link" href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels</a> (free to use under the Pexels License; resized)',
+   'The Ushiku Daibutsu from the front, looking up from the base. One hand is raised and the other is held low with the palm open, standing on a lotus-petal pedestal. The scale is hard to grasp from a photo: the statue is 120 m including the base, according to the prefecture. The shooting date is not given.',420),
+ 'buddha2':('ushiku-buddha-park','The Great Buddha statue rising above a green park under a bright blue sky with white clouds, with a curved bed of small red flowers on the lawn, picnic tables at the right and a hedge with red-tinged leaves in the foreground',
+   'Photo: Joe Peters (name taken from the file name), via <a class="inline-link" href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels</a> (free to use under the Pexels License; resized)',
+   'The statue seen across its garden grounds. Lawns, flower beds and picnic tables fill the space in front, which is why the site also works as a park. The shooting date is not given, and the flower beds change with the season.',420),
 }
 def fig(k):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -121,6 +127,7 @@ main=f'''<!-- ── MAIN ── -->
 
     <h2 id="buddha">The Great Buddha</h2>
     <p>At the Ushiku Daibutsu, the nine members other than Natsumi and Tomari take a group photo. The statue is 120 m including its pedestal, and the prefecture says it holds the Guinness record for the largest bronze Buddha, set in 1995. The city describes a sutra-copying area, about 3,400 small gilded Buddhas and an exhibition corner inside, and an observation deck at 85 m from which, in good weather, you can see Tokyo Skytree and Mount Fuji. Hours and prices are not on the pages I read, so check the site.</p>
+{fig('buddha1')}{fig('buddha2')}
     <p>For the wider background, our {'<a class="inline-link" href="/culture/what-is-buddhism/">Buddhism guide</a>'} explains what an Amida Buddha is.</p>
 
     <h2 id="shrine">Kashiwada Shrine</h2>
