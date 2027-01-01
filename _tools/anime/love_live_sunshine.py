@@ -179,9 +179,4 @@ for i,t in enumerate(['Love Live! Sunshine!! Pilgrimage:','Numazu, Uchiura and',
     d.text((66,170+i*68),t,font=f,fill=(40,30,35))
 d.text((66,390),'ラブライブ！サンシャイン!!　静岡県沼津市',font=j,fill=(176,48,60))
 im.save(R+f'/images/og/og-anime-{SLUG}.jpg',quality=88)
-# hub tile
-tile=Image.new('RGB',(360,240),(252,228,236)); dd=ImageDraw.Draw(tile)
-ff=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf',26)
-jj=ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc',34)
-dd.text((24,60),'Love Live!',font=ff,fill=(40,30,35)); dd.text((24,98),'Sunshine!!',font=ff,fill=(40,30,35)); dd.text((24,160),'沼津',font=jj,fill=(176,48,60))
-tile.save(R+'/images/anime-hub/love-live-sunshine.webp',quality=82)
+# hub card image is made from an article photo; do not overwrite here

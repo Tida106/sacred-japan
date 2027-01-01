@@ -29,7 +29,7 @@ head=head.replace('anime/golden-kamuy/',f'anime/{SLUG}/').replace('og-anime-gold
 head=head.replace('"datePublished": "2026-11-13"',f'"datePublished": "{DATE}"')
 head=re.sub(r'"dateModified": "[0-9-]+"',f'"dateModified": "{DATE}"',head)
 head=re.sub(r'"headline": "[^"]*"','"headline": '+json.dumps(TITLE),head)
-head=head.replace('"name": "Golden Kamuy"','"name": "Love Live! Sunshine!!"')
+head=head.replace('"name": "Golden Kamuy"','"name": "Love Live! Superstar!!"')
 ld={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in FAQ]}
 done=False
 for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>',head,re.S):
@@ -181,9 +181,4 @@ for i,t in enumerate(['Love Live! Superstar!! Pilgrimage:','Ushiku Station, Chat
     d.text((66,170+i*68),t,font=f,fill=(40,30,35))
 d.text((66,390),'ラブライブ！スーパースター!!　茨城県牛久市',font=j,fill=(176,48,60))
 im.save(R+f'/images/og/og-anime-{SLUG}.jpg',quality=88)
-# hub tile
-tile=Image.new('RGB',(360,240),(252,228,236)); dd=ImageDraw.Draw(tile)
-ff=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf',26)
-jj=ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc',34)
-dd.text((24,60),'Love Live!',font=ff,fill=(40,30,35)); dd.text((24,98),'Superstar!!',font=ff,fill=(40,30,35)); dd.text((24,160),'牛久',font=jj,fill=(176,48,60))
-tile.save(R+'/images/anime-hub/love-live-superstar.webp',quality=82)
+# hub card image is made from an article photo (images/anime-hub/love-live-superstar.webp); do not overwrite here
