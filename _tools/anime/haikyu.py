@@ -45,7 +45,7 @@ hero='''<!-- ── HERO ── -->
     <div class="hero-label">SACRED JAPAN ANIME ／ アニメ聖地</div>
     <h1>Haikyu!! Pilgrimage: <em>Sendai</em> and Karumai</h1>
     <div class="hero-jp">ハイキュー!!　宮城県仙台市・岩手県軽米町</div>
-    <p class="hero-subtitle">City-backed monuments in Sendai, and the small Iwate town fans call the real Karasuno</p>
+    <p class="hero-subtitle">City-backed monuments in Sendai, and the small Iwate town fans link to Karasuno</p>
     <div class="hero-author">
       WRITTEN BY <strong>SACRED JAPAN</strong> ／ LICENSED NATIONAL TOUR GUIDE (ENGLISH)
     </div>
