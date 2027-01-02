@@ -62,18 +62,24 @@ hero='''<!-- ── HERO ── -->
 '''
 def ext(u,t,ev): return f'<a class="inline-link" href="{u}" target="_blank" rel="noopener" onclick="trackEvent(\'click\',\'external\',\'{ev}\')">{t}</a>'
 FIG={
- 'station':('ushiku-station-east','The east entrance of a railway station under a grey sky, with an arched white entrance and a green JR station sign, a large cream fabric canopy on dark poles, a red-brick paved square with a curved brick bench and lawn, and a tall building at the left with teal lettering',
-   'Photo: &#12375;&#12435;&#12386;, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 13 July 2020, via Wikimedia Commons (resized)',
-   'The east exit of Ushiku Station, as the Japanese Commons description puts it, photographed in July 2020. The sign above the arch reads Ushiku Station, East Entrance. The square in front has a canopy and a curved brick bench. The photo is from 2020, so shops and signs nearby may have changed.',760),
- 'chateau':('ushiku-chateau-2010','A two-storey red-brick building with white trim, pale green roofs and a cream clock tower, with a white arched entrance reading Chateau D. Kamiya, a paved path leading to it between neat clipped shrubs, and a deep blue sky',
-   'Photo: Wiiii, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, 2010, via Wikimedia Commons (resized)',
-   'The Kamiya Chateau in Ushiku, as the Commons description puts it, in 2010. The arch over the entrance carries the name of the founder, Denbei Kamiya, and the clock tower rises at the right. This is the front of the building, not the fountain area mentioned above, and the photo is from 2010, so the garden may look different now.',760),
- 'buddha1':('ushiku-buddha-front','A huge standing bronze Buddha seen from low in front against a pale cloudy sky, with one hand raised palm out and the other lowered with the palm open, standing on a large lotus-petal base above a pale stone building and trees',
-   'Photo: Raweena Perera (name taken from the file name), via <a class="inline-link" href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels</a> (free to use under the Pexels License; resized)',
-   'The Ushiku Daibutsu from the front, looking up from the base. One hand is raised and the other is held low with the palm open, standing on a lotus-petal pedestal. The scale is hard to grasp from a photo: the statue is 120 m including the base, according to the prefecture. The shooting date is not given.',420),
- 'buddha2':('ushiku-buddha-park','The Great Buddha statue rising above a green park under a bright blue sky with white clouds, with a curved bed of small red flowers on the lawn, picnic tables at the right and a hedge with red-tinged leaves in the foreground',
-   'Photo: Joe Peters (name taken from the file name), via <a class="inline-link" href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels</a> (free to use under the Pexels License; resized)',
-   'The statue seen across its garden grounds. Lawns, flower beds and picnic tables fill the space in front, which is why the site also works as a park. The shooting date is not given, and the flower beds change with the season.',420),
+ 'arena_out':('kamei-arena-exterior','The front of a beige tile-clad sports hall under a blue sky, with large white lettering reading Kamei Arena Sendai on the wall, a dark entrance canopy with the same name, an orange notice board in front and a bulletin board at the right',
+   'Photo: 広瀬川 (Hirosegawa), <a class="inline-link" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a>, 25 September 2016, via Wikimedia Commons (resized)',
+   'The front of Kamei Arena Sendai (the Sendai City Gymnasium, as the Commons description puts it) in 2016. The entrance is under the dark canopy, and the orange board at the left appears to advertise a children&rsquo;s dodgeball tournament. The photo is from 2016, so the signs will have changed, and the hall is closed for its renovation now.',900),
+ 'arena_in':('kamei-arena-interior','The inside of a large indoor arena with a blue and orange volleyball court in the middle, tiered seating round it, rows of ceiling lights, and flags and pink World Grand Prix banners along the far side',
+   'Photo: Chiba ryo, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 14 July 2017, via Wikimedia Commons (resized)',
+   'The main competition hall (the Commons description says &ldquo;first competition room&rdquo;) set up for an international volleyball event in July 2017. The banners read FIVB World Grand Prix, and the flags hanging on the far wall include Brazil, Japan, Serbia and Thailand. It gives an idea of the scale of the hall. For a normal visit, the hall is closed until the renovation ends.',900),
+ 'museum':('sendai-city-museum','A broad flight of grey stone steps rising to a low, flat-roofed grey stone building with a deep overhang and glass walls, under a deep blue sky with bare winter trees at the right, and purple direction signs at the left',
+   'Photo: 掬茶, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 21 December 2025, via Wikimedia Commons (resized)',
+   'The Sendai City Museum, seen from the foot of the steps in late December. The purple signs at the left appear to give 350 m to the Sendai Ryokusaikan Visitor Center, 360 m to the Sendai International Center and 680 m to International Center Station (subway). I cannot see a monument in this view. The guide I read places the Tsukishima and Yamaguchi monument by the main entrance, and I have not confirmed it on an official page, so check before you go.',900),
+ 'akiu':('akiu-onsen','A hot-spring valley seen from above in autumn, with teal-roofed inn buildings among orange and green trees in the foreground, a thin plume of steam rising from the trees, farmhouses and fields beyond and forested hills in the background',
+   'Photo: 663highland, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 29 October 2021, via Wikimedia Commons (resized)',
+   'Akiu Onsen in Sendai, as the Commons description puts it, with the leaves turning in late October 2021. A thin plume of what looks like steam rises among the trees. This is the hot-spring area that the two-day plan ends in, not the Akiu Sato Center itself. Colours vary from year to year, so treat the date as a guide and not a promise.',900),
+ 'karumai':('karumai-high-school','A four-storey pale school building with a brown roof, seen from a curving driveway, with a large leafy tree in front, clipped shrubs and pines, a lawn, two tall flagpoles, congratulation banners hanging from the balconies and a red notice board at the left',
+   'Photo: Ebiebi2, <a class="inline-link" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, 31 May 2020, via Wikimedia Commons (resized)',
+   'Iwate Prefectural Karumai High School, as the Commons description puts it, in May 2020. The red board at the left appears to say that entry is refused to anyone other than those concerned, signed by the principal. That matches the guide&rsquo;s note that the campus is closed to visitors. Please look at it from the road, and do not go in. Fans link the school to Karasuno, but that is a fan view and not an official statement.',900),
+ 'tokyo':('tokyo-gymnasium','A wide paved plaza in front of a large modern arena with a silver multi-peaked roof like a shell, glass entrance walls with a sign reading Tokyo Metropolitan Gymnasium Main Arena, wide steps at both sides and a glass tower at the right edge, under a deep blue sky',
+   'Photo: MaedaAkihiko, <a class="inline-link" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a>, 10 April 2024, via Wikimedia Commons (resized)',
+   'The entrance side of the main arena of Tokyo Metropolitan Gymnasium in Sendagaya, Tokyo, as the Commons description puts it, on a clear day in April 2024. The silver roof is its best-known feature. Only the building is shown here; what you can go inside depends on the event.',900),
 }
 def fig(k):
     n,alt,credit,note,mw=FIG[k]; src=f'/anime/{SLUG}/images/{n}.jpg'; w,h=Image.open(R+src).size
@@ -122,10 +128,14 @@ main=f'''<!-- ── MAIN ── -->
       <li><strong>Sendai City Museum:</strong> Tsukishima and Yamaguchi, by the main entrance, according to one guide. I have not confirmed it on an official page, so check before you go.</li>
       <li><strong>Akiu Sato Center:</strong> Aone and Futakuchi, in front of the multipurpose hall, unveiled on 10 August 2026. It may be hidden when an event is on.</li>
     </ul>
+    {fig('museum')}
+    {fig('akiu')}
     <p>There are also four manhole cover designs along the road from Tomizawa Station to Kamei Arena, set up on 30 April 2025: Date Tech in green, Aoba Johsai in light blue, Shiratorizawa in purple and Karasuno in orange. One guide says allow 15 to 30 minutes to walk past them.</p>
 
     <h2 id="arena">Kamei Arena</h2>
     <p>The arena is the model for the gymnasium where the Miyagi prefectural tournament is staged in the series. It is a working sports hall near Tomizawa Station. It has been closed for a major renovation since 21 May 2025, and the city plans around March 2027 for the work. One guide gives 15 March 2027 as the planned end, with no delay announced, but that is a single source, so check the official arena page. The arena&rsquo;s car park is for sports users only. Please use the subway, as the city asks, and do not phone the arena about the monument.</p>
+    {fig('arena_out')}
+    {fig('arena_in')}
 
     <h2 id="karumai">Karumai, Iwate</h2>
     <p>Karumai is the small town where Furudate grew up, and fans read its streets into the manga. One guide says Karasuno High School is based on Karumai High School, and that the surroundings were also used as a reference. That is a fan view and not an official statement, so I treat it as &ldquo;said to be&rdquo;. The guides I read list the following places, and they are ordinary daily-life places, so keep that in mind.</p>
@@ -135,10 +145,12 @@ main=f'''<!-- ── MAIN ── -->
       <li><strong>Shops:</strong> a supermarket that fans match to &ldquo;Shimada Mart&rdquo;, and a diner that sells a local dish. One guide names a duck soup as its signature, while others mention a Haikyu!! ramen, so ask at the door.</li>
       <li><strong>Culture centre:</strong> one guide describes a bus waiting room with a manga reading corner, including an English edition, and a bike rental at 500 yen from May to November. Hours and dates may change.</li>
     </ul>
+    {fig('karumai')}
     <p>Karumai is rural. A JR bus runs from Ninohe station, taking about 57 minutes, at 1,070 yen one way, cash only, according to one guide. The timetable has few buses, so plan the return first.</p>
 
     <h2 id="tokyo">Tokyo Gymnasium</h2>
     <p>Karasuno&rsquo;s national tournament, the Spring High, is played at Tokyo Metropolitan Gymnasium in Sendagaya, according to a Mapple feature on the film. The main arena has an arched roof. It is a working sports venue, so what you can see depends on the event.</p>
+    {fig('tokyo')}
 
     <h2 id="plan">A Two-Day Plan</h2>
     <p>This is my own outline, and I have not timed it. The city&rsquo;s own tourism site suggests a two-day route, starting at Tomizawa, moving to Aoba Arena and the museum, and ending at Akiu.</p>
@@ -204,8 +216,7 @@ d.text((66,390),'ハイキュー!!　仙台・軽米町',font=j,fill=(176,48,60)
 im.save(R+f'/images/og/og-anime-{SLUG}.jpg',quality=88)
 # hub card image is made from an article photo (images/anime-hub/love-live-superstar.webp); do not overwrite here
 
-tile=Image.new('RGB',(540,360),(255,236,214)); dd=ImageDraw.Draw(tile)
-ff=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf',40)
-jj=ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc',44)
-dd.text((36,90),'Haikyu!!',font=ff,fill=(40,30,35)); dd.text((36,160),'Sendai & Karumai',font=ff,fill=(40,30,35)); dd.text((36,250),'仙台・軽米',font=jj,fill=(176,48,60))
-tile.save(R+'/images/anime-hub/haikyu.webp',quality=82)
+# hub card image: 3:2 crop of the Kamei Arena exterior photo (keeps the sign in view)
+ph=Image.open(R+f'/anime/{SLUG}/images/kamei-arena-exterior.jpg').convert('RGB')
+cw=round(ph.height*1.5); x0=ph.width-cw
+ph.crop((x0,0,ph.width,ph.height)).resize((540,360),Image.LANCZOS).save(R+'/images/anime-hub/haikyu.webp',quality=82)
