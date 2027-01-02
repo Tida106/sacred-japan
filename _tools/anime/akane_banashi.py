@@ -81,6 +81,17 @@ hero='''<!-- ── HERO ── -->
   Akane-banashi
 </div>
 '''
+def _lk(t,u): return f'<a class="inline-link" href="{u}" target="_blank" rel="noopener">{t}</a>'
+def fgA(k,alt,note,credit):
+    return (f'<figure style="margin:28px auto;max-width:760px;">\n  <picture><source srcset="/anime/{SLUG}/images/{k}.webp" type="image/webp"><img src="/anime/{SLUG}/images/{k}.jpg" alt="{esc(alt)}" width="1200" loading="lazy" style="width:100%;height:auto;border-radius:6px;display:block;"></picture>\n'
+            f'  <figcaption style="font-size:14px;color:var(--enshu);margin-top:8px;">{credit}</figcaption>\n  <p style="margin-top:10px;">{note}</p>\n</figure>')
+F_ASA=fgA('asakusa-engei-hall','Colorful theater front at dusk with tall flags on bamboo poles, red panels with large white crests, glowing square lanterns and red paper lanterns under the eaves and two people in kimono and coat walking past',
+ 'Asakusa Engei Hall on 19 May 2012, the theater FUN! JAPAN links to the series through the rakugo supervisor. The lanterns, flags and lineup board are typical of a Tokyo yose, and this photo is from 2012, so details differ today.',
+ 'Photo: Kakidai, '+_lk('CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/')+', 19 May 2012, via '+_lk('Wikimedia Commons','https://commons.wikimedia.org/w/index.php?search=Asakusa+Engei+Hall&title=Special:MediaSearch&type=image')+' (resized)')
+F_SUE=fgA('suehirotei-front-2017','Front of a wooden-fronted theater with a row of white crest lanterns above a red railing, rows of black-lettered wooden name boards, tall name banners at both ends and a fee and hours board beside the ticket window',
+ 'Shinjuku Suehirotei on 10 June 2017, the yose that one fan guide says inspired the series&rsquo; Yaeitei. That match is a fan reading, not confirmed, but the wooden name boards and lanterns are what a real Tokyo yose looks like.',
+ 'Photo: Nori Norisa (Norisa1), '+_lk('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')+', 10 June 2017, originally on Flickr, via '+_lk('Wikimedia Commons','https://commons.wikimedia.org/w/index.php?search=Shinjuku+Suehirotei+2017&title=Special:MediaSearch&type=image')+' (resized)')
+
 def card(href,label,title,desc):
     return f'''        <a class="related-card" href="{href}">
           <div class="related-card-label">{label}</div>
@@ -141,6 +152,8 @@ main=f'''<!-- ── MAIN ── -->
       <li><strong>Asakusa Engei Hall:</strong> FUN! JAPAN says the rakugo supervisor Hayashiya Kikuhiko often performs there and that the hall holds events with the production staff.</li>
       <li><strong>Shinjuku Suehirotei:</strong> Dengeki Online announced in June 2026 a late-night show there on 9 August with the lead voice actor Anna Nagase and Kikuhiko Hayashiya. I have not confirmed that it took place.</li>
     </ul>
+    {F_ASA}
+    {F_SUE}
     <p>Both are in our rakugo guide&rsquo;s {link('/culture/rakugo/#yose','list of Tokyo&rsquo;s yose','akane_to_rakugo_yose')}, with hours and tickets.</p>
 
     <h2 id="season2">Season 2: The Apprentice Training Arc</h2>
@@ -200,9 +213,5 @@ for i,t in enumerate(['Akane-banashi Guide:','Rakugo Ranks, Real Yose','and Wher
     d.text((66,170+i*68),t,font=f,fill=(40,30,35))
 d.text((66,390),'あかね噺　落語アニメガイド',font=j,fill=(176,48,60))
 im.save(R+f'/images/og/og-anime-{SLUG}.jpg',quality=88)
-tile=Image.new('RGB',(540,360),(255,243,222)); dd=ImageDraw.Draw(tile)
-ff=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf',40)
-jj=ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc',60)
-dd.text((36,80),'Akane-banashi',font=ff,fill=(40,30,35)); dd.text((36,140),'The Rakugo Anime',font=ff,fill=(40,30,35)); dd.text((36,230),'あかね噺',font=jj,fill=(176,48,60))
-tile.save(R+'/images/anime-hub/akane-banashi.webp',quality=82)
+# hub card image is made from an article photo (images/anime-hub/akane-banashi.webp); do not overwrite here
 print('built')

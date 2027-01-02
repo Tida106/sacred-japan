@@ -68,7 +68,38 @@ URL=f"https://sacred-japan.net/culture/{S}/"
 OG="https://sacred-japan.net/images/og/og-culture-rakugo.jpg"
 CALL='<div class="key-callout" style="background:#fff8e6;border-left:4px solid var(--kin);padding:16px 20px;margin:28px 0;border-radius:2px;">'
 
+LA='style="color:var(--enshu);"'
+def lkc(t,u): return f'<a href="{u}" target="_blank" rel="noopener" {LA}>{t}</a>'
+def csearch(q): return 'https://commons.wikimedia.org/w/index.php?search='+q+'&title=Special:MediaSearch&type=image'
+def fg(k,alt,note,credit,hero=False,mw=760):
+    st='margin:0 0 48px;' if hero else f'margin:36px auto;max-width:{mw}px;'
+    ist='width:100%;max-height:420px;object-fit:cover;border-radius:4px;display:block;' if hero else 'width:100%;height:auto;border-radius:4px;display:block;'
+    ld='eager' if hero else 'lazy'
+    return (f'<figure style="{st}">\n      <picture><source srcset="/culture/rakugo/images/{k}.webp" type="image/webp"><img src="/culture/rakugo/images/{k}.jpg" alt="{alt}" loading="{ld}" style="{ist}"></picture>\n'
+            f'      <figcaption style="font-size:13px;color:var(--enshu);margin-top:10px;text-align:center;line-height:1.6;">{credit}</figcaption>\n      <p style="margin-top:10px;">{note}</p>\n    </figure>')
+BS3=lkc('CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/'); BS4=lkc('CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'); B2=lkc('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')
+def cm(q): return lkc('Wikimedia Commons',csearch(q))
+f_hero=fg('suehirotei-evening-2012','Two-storey green-tiled wooden theater at dusk with rows of lit white paper lanterns under the eaves, a wall of black-lettered wooden name boards above the entrance, hanging lantern signs and a small crowd waiting at the door',
+ 'Shinjuku Suehirotei on the evening of 31 October 2012. The Japanese Commons description says the lights had just come on after a two-man show by 柳亭市馬 and 柳家三三, and that the evening program that day was a solo show by 柳家小満ん. The lanterns, the wooden name boards listing the day&rsquo;s performers and the queue at the door are what a yose looks like from the street. A note for your own visit: the 31st of a month is the day after the three ten-day programs, and Suehirotei&rsquo;s site lists the late-month special (<em>yoichikai</em>) among its special performances.',
+ f'Photo: Ogiyoshisan, {BS3}, 31 October 2012 (GFDL also offered; BY-SA 3.0 used), via {cm("Shinjuku+Suehirotei")} (resized)',hero=True)
+f_sh1=fg('shitaya-main-hall','Wooden shrine hall with a curved green copper roof and gold fittings, a red Japanese paper umbrella in front of the steps, tall red banners at each side, stone lion-dog statues and a golden ginkgo tree at the left',
+ 'The main hall of Shitaya Shrine in Ueno, photographed on 20 November 2020. The red banners read &ldquo;celebrating 7-5-3 shrine visits&rdquo; (as I read them), the season when children are taken to shrines, and a ginkgo tree turns gold at the left. A red paper umbrella stands at the steps.',
+ f'Photo: しんぎんぐきゃっと, {BS4}, 20 November 2020, via {cm("Shitaya+Shrine+Ueno")} (resized)',mw=760)
+f_sh2=fg('shitaya-torii','Stone torii gate on a street corner with a shrine hall behind it, stone lanterns at each side, a blue banner at the left and a stone marker at the right, under autumn trees and power lines',
+ 'The approach and stone torii of the same shrine, labelled &ldquo;exterior&rdquo; in the Japanese Commons description, with a ginkgo in autumn color behind. The stone marker at the right appears to read Shitaya Shrine. I could not spot the monument for the birthplace of the yose in either photo, so ask at the shrine or look for it inside the grounds.',
+ f'Photo: しんぎんぐきゃっと, {BS4}, 20 November 2020, via {cm("Shitaya+Shrine")} (resized)',mw=760)
+f_suz=fg('suzumoto-entrance','Theater entrance with a large white paper-screen sign bearing the name in bold black characters, a row of paper lanterns with crests under the canopy, a big drum on a ledge at the right, a stone lion-dog statue with a sacred rope and a visitor entering through glass doors',
+ 'The entrance of Suzumoto Engeijo in Ueno on 21 August 2021. The sign reads the theater&rsquo;s name in bold black characters, a row of lanterns with crests hangs under the canopy a drum sits on the ledge at the right, and a stone lion-dog wearing a sacred rope and paper streamers guards the corner. Pandemic-era notices are still on the wall, so the scene is a little different today.',
+ f'Photo: Bject, {BS4}, 21 August 2021, via {cm("Suzumoto+Engeijo")} (resized)')
+f_asa=fg('asakusa-engei-hall','Colorful theater front at dusk with tall flags on bamboo poles, two red panels with large white crests, glowing square lanterns spelling the theater name, red paper lanterns and green leaf decorations under the eaves, a lineup board and two people in kimono and coat walking past',
+ 'Asakusa Engei Hall on 19 May 2012. Flags on bamboo poles, red panels with white crests and lanterns under the eaves make it the most festive of the four. Some of the lanterns appear to read Sanja Festival, the May festival of Asakusa, which fits the date. The board near the door shows the day&rsquo;s lineup. This photo is from 2012, so signs and banners differ today.',
+ f'Photo: Kakidai, {BS3}, 19 May 2012, via {cm("Asakusa+Engei+Hall")} (resized)')
+f_sue17=fg('suehirotei-front-2017','Front of a wooden-fronted theater with a row of white lanterns with crests above a red railing, rows of black-lettered wooden name boards, tall name banners at both ends and a fee and hours board beside the ticket window',
+ 'The front of Suehirotei on 10 June 2017. Next to the small ticket window (labelled as a ticket office, as I read it) is a fee board with four amounts, from &yen;3,000 down to &yen;2,200; the labels are too small for me to read, and prices have risen since. A second board gives the opening at 11:40, the day show from 12:00 and the evening show 17:00 to 21:00, whereas the official site today lists the evening show at 16:45 to 20:30, so times change too.',
+ f'Photo: Nori Norisa (Norisa1), {B2}, 10 June 2017, originally on Flickr, reviewed for the license on Commons, via {cm("Shinjuku+Suehirotei+2017")} (resized)')
+
 main=f"""<main>
+{f_hero}
 
   <!-- TABLE OF CONTENTS -->
   <aside class="toc" aria-label="Table of contents">
@@ -110,6 +141,9 @@ main=f"""<main>
     <h2 id="history">From a Shrine Yard to the Yose<span class="h2-jp">寄席のはじまり</span></h2>
     <p>Wikipedia traces the direct ancestor of rakugo to humorous tales told by the <em>otogishū</em>, attendants who entertained lords in the Sengoku period (1467-1615). FUN! JAPAN suggests that these storytellers may have kept night-watch soldiers awake. The professional storyteller and the paid theater came later.</p>
     <p>This is where the story touches Sacred Japan. Into Japan Waraku says there is a record of a storyteller, later known as the first Sanshōtei Karaku, taking admission fees to tell comic stories at Shitaya Inari Shrine in Ueno, today's Shitaya Shrine, and that this is regarded as the start of the <em>yose</em>. A stone monument marking the birthplace of the yose stands at the shrine. The Japanese dictionary Nihon Kokugo Daijiten, quoted by Kotobank, calls the first Karaku (1777-1833), a former comb maker, the founder of the Edo yose. The year usually given is 1798, and I take it from the Japanese-language sources above.</p>
+
+    {f_sh1}
+    {f_sh2}
     <p>In the Meiji era, Sanyūtei Enchō refined the art; Into Japan Waraku says he lifted popular entertainment into an art form. By then there were two traditions: Edo (Tokyo) and Kamigata (Kyoto and Osaka), which differ in props and routines. Kyoto Travel notes that many stories told in Tokyo were first imported from Osaka.</p>
     <p>If the shrine link interests you, sumo and kabuki also have shrine roots: see our {link('/culture/sumo/','sumo guide','rakugo_to_sumo_a')} and {link('/culture/kabuki/','kabuki guide','rakugo_to_kabuki_a')}.</p>
 
@@ -143,6 +177,8 @@ main=f"""<main>
       <li><strong>Asakusa Engei Hall:</strong> 1-43-12 Asakusa. Mapple says two rakugo associations perform here in turn, and FUN! JAPAN adds that manzai, paper-cutting and magic share the bill. The official ticket page gives 11:40 to 16:30 and 16:40 to 21:00. {ext(ASK,'Official ticket page (Japanese)','rakugo_official_asakusa')}</li>
       <li><strong>Ikebukuro Engeijō:</strong> in the El Cruze building, 1-23-1 Nishi-Ikebukuro, a three-minute walk from Ikebukuro Station. Hours change with the ten-day block. {ext(IKE,'Site (Japanese)','rakugo_official_ikebukuro')}</li>
     </ul>
+    {f_suz}
+    {f_asa}
     <p>Times and fees are reported differently across sources, so open the official page before you go. The ones I checked are in Japanese only.</p>
     {CALL}
       <strong>Plan your rakugo trip.</strong> Tickets are sold at each theater's window, so I do not link them. For the rest of the trip: <a href="{VI}" target="_blank" rel="noopener sponsored" onclick="trackEvent('click','affiliate','viator_rakugo_local')">browse rakugo and Edo-culture experiences on Viator</a> (I have not tried these, so check the details), or <a href="{EX_TK}" target="_blank" rel="noopener sponsored" onclick="trackEvent('click','affiliate','expedia_rakugo_tokyo')">find a hotel in Tokyo</a>.
@@ -150,6 +186,8 @@ main=f"""<main>
 
     <h2 id="tickets">Tickets and Manners<span class="h2-jp">料金とマナー</span></h2>
     <p>Older guides say a yose ticket costs about &yen;2,000 to &yen;3,000, but prices have risen, so use the theater's own page. The official Asakusa Engei Hall ticket page lists, for a regular program, an adult fee of &yen;3,500, &yen;2,500 from 18:00 and &yen;2,000 from 19:00; students &yen;2,500, &yen;2,000 and &yen;1,500; children &yen;1,500; and &yen;4,000 for an adult at a special program. Suzumoto Engeijō's site notes a fee revision in June 2025. On Suehirotei's page, special programs such as the New Year run cost &yen;4,000 with no evening discount, and on ordinary days it lists evening discounts of &yen;3,000 from about 18:00 and &yen;2,000 after the intermission; I could not find its regular adult fee on the page I read.</p>
+
+    {f_sue17}
     <ul>
       <li><strong>Buying:</strong> at the window on the day. Asakusa says advance reservations are only for groups of 10 or more, and evening-discount tickets are sold on the day only. Seats are usually unassigned, as Ibasen says.</li>
       <li><strong>Staying:</strong> Asakusa has no seat turnover, so you may stay until the end, but re-entry is not allowed.</li>
