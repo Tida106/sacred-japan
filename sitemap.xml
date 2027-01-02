@@ -693,6 +693,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://sacred-japan.net/anime/akane-banashi/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sacred-japan.net/anime/haikyu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -991,6 +997,12 @@
   <url>
     <loc>https://sacred-japan.net/culture/shichi-go-san/</loc>
     <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://sacred-japan.net/culture/rakugo/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sacred-japan.net/culture/noh/</loc>
